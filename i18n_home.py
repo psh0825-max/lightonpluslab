@@ -53,11 +53,15 @@ T = {
     "강의 전사 + 간격반복 복습": ("Lecture transcripts + spaced review", "講義の文字起こし＋間隔反復", "课堂转写 + 间隔重复复习"),
     "게임 두 편은 설치 없이 브라우저에서 바로 플레이": ("Two games play straight in the browser, nothing to install", "ゲーム2本はインストール不要、ブラウザですぐ遊べます", "两款游戏无需安装，浏览器直接玩"),
     "해보기": ("Play", "遊ぶ", "试玩"),
-    "두 스토어에 출시한 앱": ("Apps on both stores", "両ストアで公開中のアプリ", "两大商店上架的应用"),
-    "직접 기획하고 만들어 스토어에 올리고, 사용자 피드백으로 계속 고칩니다. Google Play 8개, App Store 7개 — 다섯은 두 곳에 모두 올라가 있습니다.": (
-        "Planned, built and shipped here, then kept in repair from user feedback. Eight on Google Play, seven on the App Store — five are on both.",
-        "自分たちで企画し、作り、ストアに出し、ユーザーの声で直し続けています。Google Play に8本、App Store に7本 — うち5本は両方にあります。",
-        "自行策划、开发、上架，并依据用户反馈持续修正。Google Play 8 款，App Store 7 款 — 其中 5 款两边都有。"),
+    "직접 기획하고 만들어 스토어에 올리고, 사용자 피드백으로 계속 고칩니다. Google Play 8개, App Store 7개, Chrome Web Store 1개 — 다섯은 Google Play와 App Store에 모두 올라가 있습니다.": (
+        "Planned, built and shipped here, then kept in repair from user feedback. Eight on Google Play, seven on the App Store, one on the Chrome Web Store — five are on both Google Play and the App Store.",
+        "自分たちで企画し、作り、ストアに出し、ユーザーの声で直し続けています。Google Play に8本、App Store に7本、Chrome ウェブストアに1本 — うち5本は Google Play と App Store の両方にあります。",
+        "自行策划、开发、上架，并依据用户反馈持续修正。Google Play 8 款，App Store 7 款，Chrome 应用商店 1 款 — 其中 5 款同时上架 Google Play 和 App Store。"),
+    "Chrome 웹 스토어": ("Chrome Web Store", "Chrome ウェブストア", "Chrome 应用商店"),
+    "내 API 키를 크롬 안에 암호화해 보관하는 금고. 키 5개까지 무료.": (
+        "An encrypted vault for your API keys inside Chrome. Free for up to 5 keys.",
+        "自分の API キーを Chrome 内に暗号化して保管する金庫。5個まで無料。",
+        "在 Chrome 内加密保存你自己的 API 密钥的保险库。最多 5 个密钥免费。"),
     "모모아이 Momoi": ("Momoi", "モモアイ Momoi", "Momoi"),
     "생산성": ("Productivity", "仕事効率化", "效率"),
     "인앱 구매": ("In-app purchases", "アプリ内課金", "应用内购买"),

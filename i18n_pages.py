@@ -33,15 +33,24 @@ T2 = {
     # ---------------------------------------------------------------- products
     "앱 목록 — LightOn Plus Lab | 스토어 앱 & 웹 앱": ("Apps — LightOn Plus Lab | Store apps & web apps", "アプリ一覧 — LightOn Plus Lab | ストアアプリ＆ウェブアプリ", "应用一览 — LightOn Plus Lab | 商店应用与网页应用"),
     "앱 목록 — LightOn Plus Lab": ("Apps — LightOn Plus Lab", "アプリ一覧 — LightOn Plus Lab", "应用一览 — LightOn Plus Lab"),
-    "스토어에 출시한 앱 10종과, 웹에서 바로 쓸 수 있는 앱들입니다. 카드를 누르면 바로 이동합니다.": (
-        "Ten apps on the stores, plus the ones that run straight in a browser. Tap a card to go there.",
-        "ストアに出した10本と、ブラウザですぐ使えるアプリです。カードを押すとそのまま移動します。",
-        "已上架商店的 10 款，以及可在浏览器直接使用的应用。点击卡片即可前往。"),
+    "스토어에 출시한 앱 11종과, 웹에서 바로 쓸 수 있는 앱들입니다. 카드를 누르면 바로 이동합니다.": (
+        "Eleven apps on the stores, plus the ones that run straight in a browser. Tap a card to go there.",
+        "ストアに出した11本と、ブラウザですぐ使えるアプリです。カードを押すとそのまま移動します。",
+        "已上架商店的 11 款，以及可在浏览器直接使用的应用。点击卡片即可前往。"),
     "LightOn Plus Lab이 만든 앱 전체 목록. Google Play·App Store 출시 앱과 웹에서 바로 쓰는 AI 앱들을 카테고리별로 살펴보세요.": (
         "Every app LightOn Plus Lab has built — on Google Play and the App Store, and AI apps that run in a browser, sorted by category.",
         "LightOn Plus Lab が作ったアプリの全一覧。Google Play・App Store のアプリと、ブラウザですぐ使える AI アプリをカテゴリ別に。",
         "LightOn Plus Lab 制作的全部应用。Google Play 与 App Store 上架应用，以及可在浏览器直接使用的 AI 应用，按类别浏览。"),
     "스토어 출시 앱": ("On the stores", "ストア公開アプリ", "商店上架应用"),
+    "개발자 도구 · 무료 · Pro ₩9,900 (1회 인앱 구매)": (
+        "Developer tools · Free · Pro ₩9,900 (one-time in-app purchase)",
+        "開発者ツール · 無料 · Pro ₩9,900（買い切りのアプリ内課金）",
+        "开发者工具 · 免费 · Pro ₩9,900（一次性应用内购买）"),
+    "OpenAI·Anthropic·Google 등 내가 가진 API 키를 마스터 비밀번호로 암호화해 이 브라우저에만 저장합니다. 이름·서비스·태그로 찾아 한 번에 복사하고, 키 5개까지 무료, 더 필요하면 Pro를 한 번만 구매합니다.": (
+        "Encrypt your own API keys for OpenAI, Anthropic, Google and more with a master password and store them only in this browser. Search by name, service or tag and copy in one click. Keep up to 5 keys free; buy Pro once if you need more.",
+        "OpenAI・Anthropic・Google など、自分の API キーをマスターパスワードで暗号化し、このブラウザ内だけに保存します。名前・サービス・タグで検索してワンクリックでコピー。5個まで無料で、もっと必要なら Pro を一度だけ購入できます。",
+        "用主密码加密你自己的 OpenAI、Anthropic、Google 等 API 密钥，仅保存在此浏览器中。按名称、服务或标签查找，一键复制。最多 5 个密钥免费，需要更多时只需一次性购买 Pro。"),
+    "광고 없음 · 추적 없음": ("No ads · No tracking", "広告なし · トラッキングなし", "无广告 · 无追踪"),
     "생산성 · 인앱 구매": ("Productivity · In-app purchases", "仕事効率化 · アプリ内課金", "效率 · 应用内购买"),
     "음악·오디오 · 인앱 구매": ("Music & Audio · In-app purchases", "音楽・オーディオ · アプリ内課金", "音乐与音频 · 应用内购买"),
     "교육 · 인앱 구매": ("Education · In-app purchases", "教育 · アプリ内課金", "教育 · 应用内购买"),
