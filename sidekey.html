@@ -25,6 +25,8 @@
 .sidekey .status{background:var(--accent-tint);padding:20px 24px;border-left:3px solid var(--accent);margin:28px 0}
 .sidekey .prices{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:24px 0}
 .sidekey .price{padding:20px 12px 20px 0}.sidekey .price strong{display:block;font-size:26px;color:var(--ink)}
+.sidekey pre{background:var(--accent-tint);padding:12px 16px;margin:12px 0;overflow-x:auto}
+.sidekey code{font-family:ui-monospace,Consolas,monospace;font-size:15px;color:var(--ink)}
 .sidekey .note{font-size:14px}.sidekey .language-nav{margin-bottom:28px}
 @media(max-width:600px){.sidekey{padding:42px 20px 64px}.sidekey .prices{grid-template-columns:repeat(2,1fr)}}
 </style>
@@ -84,7 +86,12 @@
 <p>Vault contents and your master password are not sent to our licensing server. License verification uses a license key or renewal token and a random browser identifier. Copying puts a key on your device clipboard; clear it after use. Backups are encrypted files you choose to save.</p>
 <p>The extension locks when its popup closes or after five minutes of inactivity. Pro is verified online once a day and works offline for up to 7 days after the last verification. When Pro ends because of a refund, license revocation or verification expiry, existing keys remain readable, editable, copyable and deletable, including keys above the free limit. Encrypted backup and restore remain available. Only adding a new key beyond the free 5-key limit is blocked without active Pro. Keep your own encrypted backups.</p>
 <h3>Favorites, recent copies and optional metadata export</h3>
-<p>Favorites and recent copies are stored only inside your encrypted local vault. Optional MCP export contains metadata only, with no API-key values or master password. It does not inject secrets into another app or provide a live MCP connection.</p>
+<p>Favorites and recent copies are stored only inside your encrypted local vault. Optional MCP export contains metadata only, with no API-key values or master password. It does not inject secrets into another app.</p>
+<h3 id="connect">Connect key names to AI tools</h3>
+<p>Let AI coding tools see which keys you have, so they write code that reads the right environment variable. They see names, services and tags, never key values.</p>
+<ol><li>In Sidekey, click <strong>Export MCP metadata</strong>, choose the entries to share and save the file.</li><li>Open a terminal and run:<pre><code>npx -y sidekey@latest connect</code></pre>This needs <a href="https://nodejs.org/" target="_blank" rel="noopener">Node.js 20 or later</a>.</li><li>Restart your AI app and ask: “Which API keys can you see in Sidekey?”</li></ol>
+<p>The command finds the newest export in your Downloads folder, moves it to a private folder and registers Sidekey with Claude Code, Codex, Claude Desktop and Cursor if they are installed. Existing settings are backed up before any change. Run the same command after each new export. Sidekey runs as a local, read-only MCP server: it opens no network port and never returns key values. Your AI app may send the exported names and tags to its AI provider, so leave out any name or tag that contains a secret.</p>
+<p class="note">The <a href="https://www.npmjs.com/package/sidekey" target="_blank" rel="noopener">sidekey command-line tool</a> is free and open source (MIT). No Pro license is needed to connect.</p>
 <h3>Payments, refunds and support</h3>
 <p>The external checkout page is operated by Polar Software, Inc. (USA) as Merchant of Record and authorized reseller. Polar handles payment, receipts, taxes and refunds. LightOn Plus Lab provides the software license and product support. The extension does not receive card details. After payment, Polar emails your license key, which is also available in Polar’s customer portal. Existing Lemon Squeezy orders remain with their original payment provider.</p>
 <p>You can request a full refund for any reason within 7 days of purchase. Refunds are processed through Polar, and the license is automatically deactivated after a full refund. Mandatory consumer rights are not limited. To request a refund or get help, contact <a href="mailto:support@lightonpluslab.com">support@lightonpluslab.com</a> with your order number or purchase email. Never send API keys or your master password.</p>
@@ -105,7 +112,12 @@
 <p>금고 내용과 마스터 비밀번호는 당사 라이선스 서버로 전송하지 않습니다. 라이선스 확인에는 라이선스 키 또는 갱신 토큰과 무작위 브라우저 식별자를 사용합니다. 복사한 키는 기기의 클립보드에 남으므로 사용 후 지워 주세요. 암호화 백업은 사용자가 선택한 파일로 저장합니다.</p>
 <p>팝업을 닫거나 5분 동안 사용하지 않으면 잠깁니다. Pro 라이선스는 하루에 한 번 온라인으로 확인하며, 마지막 확인 후 최대 7일까지 오프라인으로 Pro를 사용할 수 있습니다. 환불·라이선스 취소·인증 만료로 Pro가 종료되어도 5개를 넘는 기존 키를 포함하여 열람·수정·복사·삭제와 암호화 백업·복원이 가능합니다. 활성 Pro가 없으면 무료 한도 5개를 초과하는 새 키 추가만 제한합니다. 암호화 백업을 별도로 보관해 주세요.</p>
 <h3>즐겨찾기·최근 복사·선택적 메타데이터 내보내기</h3>
-<p>즐겨찾기와 최근 복사 기록은 암호화된 로컬 금고 안에만 저장됩니다. 선택적 MCP 내보내기는 메타데이터만 포함하며 API 키 값과 마스터 비밀번호를 포함하지 않습니다. 다른 앱에 비밀 값을 주입하거나 실시간 MCP 연결을 제공하는 기능은 아닙니다.</p>
+<p>즐겨찾기와 최근 복사 기록은 암호화된 로컬 금고 안에만 저장됩니다. 선택적 MCP 내보내기는 메타데이터만 포함하며 API 키 값과 마스터 비밀번호를 포함하지 않습니다. 다른 앱에 비밀 값을 주입하는 기능은 아닙니다.</p>
+<h3 id="connect-ko">AI 도구에 키 이름 연결하기</h3>
+<p>AI 코딩 도구가 어떤 키가 있는지 알면 올바른 환경 변수를 읽는 코드를 작성합니다. AI 도구에는 이름·서비스·태그만 보이며 키 값은 보이지 않습니다.</p>
+<ol><li>Sidekey에서 <strong>MCP 메타데이터 내보내기</strong>를 누르고, 공유할 항목을 고른 뒤 파일을 저장합니다.</li><li>터미널을 열고 실행합니다:<pre><code>npx -y sidekey@latest connect</code></pre><a href="https://nodejs.org/" target="_blank" rel="noopener">Node.js 20 이상</a>이 필요합니다.</li><li>AI 앱을 다시 시작하고 “Sidekey에서 보이는 API 키가 뭐야?”라고 물어봅니다.</li></ol>
+<p>이 명령은 다운로드 폴더에서 가장 최근 내보낸 파일을 찾아 비공개 폴더로 옮기고, 설치된 Claude Code, Codex, Claude Desktop, Cursor에 Sidekey를 등록합니다. 기존 설정은 바꾸기 전에 백업합니다. 새로 내보낼 때마다 같은 명령을 다시 실행하세요. Sidekey는 로컬 읽기 전용 MCP 서버로 동작하며, 네트워크 포트를 열지 않고 키 값을 반환하지 않습니다. AI 앱이 내보낸 이름과 태그를 AI 제공자에게 보낼 수 있으니, 비밀이 담긴 이름이나 태그는 내보내지 마세요.</p>
+<p class="note"><a href="https://www.npmjs.com/package/sidekey" target="_blank" rel="noopener">sidekey 명령줄 도구</a>는 무료 오픈소스(MIT)입니다. 연결에는 Pro 라이선스가 필요하지 않습니다.</p>
 <h3>결제·환불·지원</h3>
 <p>외부 결제 페이지는 Polar Software, Inc.(미국)가 운영하며, 판매 대행(Merchant of Record) 및 공식 재판매자로서 결제·영수증·세금·환불을 담당합니다. LightOn Plus Lab은 소프트웨어 라이선스와 제품 지원을 제공합니다. 확장 프로그램은 카드 정보를 받지 않습니다. 결제 후 Polar가 이메일로 라이선스 키를 보내며 Polar 고객 포털에서도 확인할 수 있습니다. 기존 Lemon Squeezy 주문은 주문 당시 결제 제공자를 통해 처리합니다.</p>
 <p>구매 후 7일 이내에는 사유와 관계없이 전액 환불합니다. 환불은 Polar를 통해 처리하며, 전액 환불 후 라이선스는 자동으로 비활성화됩니다. 법률상 제한할 수 없는 소비자 권리는 유지됩니다. 환불 요청이나 문의 시 주문번호 또는 구매 이메일을 <a href="mailto:support@lightonpluslab.com">support@lightonpluslab.com</a>으로 보내 주세요. API 키나 마스터 비밀번호는 보내지 마세요.</p>
