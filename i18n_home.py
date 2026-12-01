@@ -53,10 +53,10 @@ T = {
     "강의 전사 + 간격반복 복습": ("Lecture transcripts + spaced review", "講義の文字起こし＋間隔反復", "课堂转写 + 间隔重复复习"),
     "게임 두 편은 설치 없이 브라우저에서 바로 플레이": ("Two games play straight in the browser, nothing to install", "ゲーム2本はインストール不要、ブラウザですぐ遊べます", "两款游戏无需安装，浏览器直接玩"),
     "해보기": ("Play", "遊ぶ", "试玩"),
-    "직접 기획하고 만들어 스토어에 올리고, 사용자 피드백으로 계속 고칩니다. Google Play 8개, App Store 7개, Chrome Web Store 1개 — 다섯은 Google Play와 App Store에 모두 올라가 있습니다.": (
-        "Planned, built and shipped here, then kept in repair from user feedback. Eight on Google Play, seven on the App Store, one on the Chrome Web Store — five are on both Google Play and the App Store.",
-        "自分たちで企画し、作り、ストアに出し、ユーザーの声で直し続けています。Google Play に8本、App Store に7本、Chrome ウェブストアに1本 — うち5本は Google Play と App Store の両方にあります。",
-        "自行策划、开发、上架，并依据用户反馈持续修正。Google Play 8 款，App Store 7 款，Chrome 应用商店 1 款 — 其中 5 款同时上架 Google Play 和 App Store。"),
+    "직접 기획하고 만들어 스토어에 올리고, 사용자 피드백으로 계속 고칩니다. Google Play 8개, App Store 8개, Chrome Web Store 1개 — 다섯은 Google Play와 App Store에 모두 올라가 있습니다.": (
+        "Planned, built and shipped here, then kept in repair from user feedback. Eight on Google Play, eight on the App Store, one on the Chrome Web Store — five are on both Google Play and the App Store.",
+        "自分たちで企画し、作り、ストアに出し、ユーザーの声で直し続けています。Google Play に8本、App Store に8本、Chrome ウェブストアに1本 — うち5本は Google Play と App Store の両方にあります。",
+        "自行策划、开发、上架，并依据用户反馈持续修正。Google Play 8 款，App Store 8 款，Chrome 应用商店 1 款 — 其中 5 款同时上架 Google Play 和 App Store。"),
     "Chrome 웹 스토어": ("Chrome Web Store", "Chrome ウェブストア", "Chrome 应用商店"),
     "내 API 키를 크롬 안에 암호화해 보관하는 금고. 키 5개까지 무료.": (
         "An encrypted vault for your API keys inside Chrome. Free for up to 5 keys.",
@@ -328,12 +328,29 @@ T = {
         "LightOn AI Note's summary screen — a lecture broken into key summary, key points and chapters",
         "LightOn AI ノートの AI 要約画面 — 要点要約・キーポイント・章立てに分かれた講義要約",
         "LightOn AI 笔记的摘要界面 — 分为要点摘要、关键点与章节的课堂整理"),
+    # 님브리아 (2026-12-01)
+    "님브리아 Nimbria": ("Nimbria", "ニンブリア Nimbria", "Nimbria"),
+    "게임 · MOBA": ("Games · MOBA", "ゲーム · MOBA", "游戏 · MOBA"),
+    "Android 준비 중": ("Android coming soon", "Android 準備中", "Android 即将推出"),
+    "신작": ("New", "新作", "新作"),
+    "구름 바다 위 떠도는 섬에서 벌이는 5대5 실시간 MOBA. 영웅 20명 모두 무료, 한 판 약 12분.": ("A real-time 5v5 MOBA on drifting isles above a sea of clouds. All 20 heroes free, about 12 minutes a match.", "雲海に浮かぶ島々で戦う5対5リアルタイムMOBA。ヒーロー20人すべて無料、1試合約12分。", "在云海之上的浮岛间展开的 5v5 实时 MOBA。20 位英雄全部免费，一局约 12 分钟。"),
+    "영웅 20명 · 역할 여섯 · 원소 테마 스킬 60개": ("20 heroes, six roles, 60 elemental skills", "ヒーロー20人・6ロール・属性スキル60種", "20 位英雄、6 种定位、60 个元素技能"),
+    "세 갈래 길과 숲, 두 에픽 몬스터 — 수호 결정을 먼저 깨면 승리": ("Three lanes, a jungle and two epic monsters — break the guardian crystal first to win", "3本のレーンと森、2体のエピックモンスター — 先に守護クリスタルを壊せば勝利", "三条兵线、野区与两只史诗怪物 — 先击碎守护水晶者获胜"),
+    "AI 대전(오프라인) · 온라인 5대5 · 친구와 같은 팀으로 같이 하기": ("Play vs AI offline, online 5v5, or on one team with friends", "AI対戦(オフライン)・オンライン5対5・友達と同じチームで", "离线人机对战、在线 5v5，或与好友同队"),
+    "가입 없이 바로 시작 · 자유 채팅 없음 · 13개 언어": ("No sign-up · no free chat · 13 languages", "登録不要 · 自由チャットなし · 13言語", "无需注册 · 无自由聊天 · 13 种语言"),
+    "님브리아 소개 영상 재생 — 46초, 소리 있음": ("Play the Nimbria trailer — 46 seconds, with sound", "ニンブリアの紹介映像を再生 — 46秒、音あり", "播放 Nimbria 介绍视频 — 46 秒，有声"),
+    "소개 영상 · 0:46": ("Trailer · 0:46", "紹介映像 · 0:46", "介绍视频 · 0:46"),
+    "님브리아": ("Nimbria", "ニンブリア", "Nimbria"),
+    "5대5 MOBA · 무료 · iPhone·iPad": ("5v5 MOBA · Free · iPhone & iPad", "5対5 MOBA · 無料 · iPhone・iPad", "5v5 MOBA · 免费 · iPhone/iPad"),
+    "구름 바다 위 떠도는 섬에서 벌이는 5대5 실시간 MOBA. 영웅 20명 모두 무료로, AI 대전 · 온라인 대전 · 친구와 같이 하기를 즐깁니다. Android는 Google Play 출시 준비 중입니다.": ("A real-time 5v5 MOBA on drifting isles above a sea of clouds. All 20 heroes are free; play against AI, online, or with friends. Android is coming to Google Play.", "雲海に浮かぶ島々で戦う5対5リアルタイムMOBA。ヒーロー20人すべて無料で、AI対戦・オンライン対戦・友達と一緒に遊べます。AndroidはGoogle Playで公開準備中です。", "在云海之上的浮岛间展开的 5v5 实时 MOBA。20 位英雄全部免费，可玩人机对战、在线对战或与好友同玩。Android 版即将登陆 Google Play。"),
 }
 
 
 # JSON-LD 안의 한글 — 영문 페이지에 한국어 구조화 데이터가 남으면
 # 검색 결과 스니펫이 한국어로 나온다. 앱 이름은 실제 App Store 영문 등록명을 쓴다.
 LD = {
+    "님브리아 Nimbria: 5대5 MOBA": ("Nimbria: 5v5 MOBA", "ニンブリア Nimbria: 5対5 MOBA", "Nimbria：5v5 MOBA"),
+    "구름 바다 위 떠도는 섬에서 벌이는 5대5 실시간 모바일 MOBA. 영웅 20명 모두 무료, 가입 없이 바로 시작.": ("A real-time 5v5 mobile MOBA on drifting isles above a sea of clouds. All 20 heroes free, no sign-up.", "雲海に浮かぶ島々で戦う5対5リアルタイムモバイルMOBA。ヒーロー20人すべて無料、登録不要。", "在云海之上的浮岛间展开的 5v5 实时手机 MOBA。20 位英雄全部免费，无需注册。"),
     "라이트온 플러스 랩": ("LightOn Plus Lab", "ライトオン・プラス・ラボ", "LightOn Plus Lab"),
     "경기도": ("Gyeonggi-do", "京畿道", "京畿道"),
     "안양시": ("Anyang-si", "安養市", "安养市"),

@@ -33,10 +33,10 @@ T2 = {
     # ---------------------------------------------------------------- products
     "앱 목록 — LightOn Plus Lab | 스토어 앱 & 웹 앱": ("Apps — LightOn Plus Lab | Store apps & web apps", "アプリ一覧 — LightOn Plus Lab | ストアアプリ＆ウェブアプリ", "应用一览 — LightOn Plus Lab | 商店应用与网页应用"),
     "앱 목록 — LightOn Plus Lab": ("Apps — LightOn Plus Lab", "アプリ一覧 — LightOn Plus Lab", "应用一览 — LightOn Plus Lab"),
-    "스토어에 출시한 앱 11종과, 웹에서 바로 쓸 수 있는 앱들입니다. 카드를 누르면 바로 이동합니다.": (
-        "Eleven apps on the stores, plus the ones that run straight in a browser. Tap a card to go there.",
-        "ストアに出した11本と、ブラウザですぐ使えるアプリです。カードを押すとそのまま移動します。",
-        "已上架商店的 11 款，以及可在浏览器直接使用的应用。点击卡片即可前往。"),
+    "스토어에 출시한 앱 12종과, 웹에서 바로 쓸 수 있는 앱들입니다. 카드를 누르면 바로 이동합니다.": (
+        "Twelve apps on the stores, plus the ones that run straight in a browser. Tap a card to go there.",
+        "ストアに出した12本と、ブラウザですぐ使えるアプリです。カードを押すとそのまま移動します。",
+        "已上架商店的 12 款，以及可在浏览器直接使用的应用。点击卡片即可前往。"),
     "LightOn Plus Lab이 만든 앱 전체 목록. Google Play·App Store 출시 앱과 웹에서 바로 쓰는 AI 앱들을 카테고리별로 살펴보세요.": (
         "Every app LightOn Plus Lab has built — on Google Play and the App Store, and AI apps that run in a browser, sorted by category.",
         "LightOn Plus Lab が作ったアプリの全一覧。Google Play・App Store のアプリと、ブラウザですぐ使える AI アプリをカテゴリ別に。",

@@ -2566,6 +2566,7 @@ PAGE_LASTMOD = {
     "lens.html": "2026-10-22",
     "lens-docs.html": "2026-10-30",
     "momoi.html": "2026-08-13",
+    "nimbria.html": "2026-12-01",
     "lighton-ai-note.html": "2026-08-13",
     "blog.html": "2026-08-13",
     "contact.html": "2026-07-05",
