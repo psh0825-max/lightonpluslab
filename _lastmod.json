@@ -1,11 +1,11 @@
 {
  "": {
-  "date": "2026-11-29",
-  "hash": "18961d8327ebe89dd3a3bb8848295f3d8f1e72e3"
+  "date": "2026-12-22",
+  "hash": "aa2e0a776535b8c9c02989e0e793637183c295aa"
  },
  "about.html": {
-  "date": "2026-11-09",
-  "hash": "e7c0b012529b6860ed01f04aa4317a801076b41e"
+  "date": "2026-12-22",
+  "hash": "37ae1c2ca488ddeb675b731a8f33aceceb6bf3b4"
  },
  "blog-ai-assisted-development.html": {
   "date": "2026-11-02",
@@ -88,8 +88,8 @@
   "hash": "a4b66a5531191d572405b0b5731603e3491be3cd"
  },
  "contact.html": {
-  "date": "2026-11-02",
-  "hash": "986493a2e140e86340e61036989a9b8237697a27"
+  "date": "2026-12-01",
+  "hash": "daeca59de036f0ecd605f73aa1c4acc41f53c0ea"
  },
  "games/core-siege/": {
   "date": "2026-08-15",
@@ -120,8 +120,8 @@
   "hash": "c7208ca26927a2a57b93650792b8d2329a1875ba"
  },
  "lens.html": {
-  "date": "2026-11-11",
-  "hash": "624f8e2dc9f539fc92c97a066e2fc689e32af70f"
+  "date": "2026-12-01",
+  "hash": "2390b2aec7a188192df649dbe5bc01f77ffbd2fb"
  },
  "lighton-ai-note.html": {
   "date": "2026-11-02",
@@ -131,25 +131,41 @@
   "date": "2026-11-02",
   "hash": "5862faea499116973600955e76d0f37cff574e7c"
  },
+ "nimbria.html": {
+  "date": "2026-12-22",
+  "hash": "b5a3c09d26f5f92432203496adef60b0615af35a"
+ },
  "privacy-en.html": {
-  "date": "2026-11-09",
-  "hash": "c8d0e0ff31a8eef4771e73766c28fcd113a1e869"
+  "date": "2026-12-22",
+  "hash": "76dc180d45fe474fb41377be649b1fcbb45da90a"
  },
  "privacy-stone-arena.html": {
   "date": "2026-11-02",
   "hash": "9d11fbd72f8b584c38da08ad1277cb1e9b70f24e"
  },
  "privacy.html": {
-  "date": "2026-11-09",
-  "hash": "06f0dad1abcb1642299ec424839a51b86e8f7863"
+  "date": "2026-12-22",
+  "hash": "518ce7aa28111e2316aab5ce2e0372ee66458729"
  },
  "products.html": {
-  "date": "2026-11-29",
-  "hash": "8ecf261fd6b30fb4f9f435d39e51c2d892bc5347"
+  "date": "2026-12-22",
+  "hash": "ff15d93ffe05318acb8c555a2ac6b109515e9b70"
  },
  "services.html": {
-  "date": "2026-11-02",
-  "hash": "3c49fa68a3f52476f1e2f91240cfd2689fa787ea"
+  "date": "2026-12-01",
+  "hash": "87f99eb98ec6129c855c9e53c8952bb6727cde52"
+ },
+ "sidekey-privacy.html": {
+  "date": "2026-12-22",
+  "hash": "98d503c1ee08cc54e83cdf76c1eb07f77e051cc3"
+ },
+ "sidekey-terms.html": {
+  "date": "2026-12-22",
+  "hash": "e18035f579fd0af4b26b1f902358440d5a7043aa"
+ },
+ "sidekey.html": {
+  "date": "2026-12-02",
+  "hash": "d5653e61da0d3324536cd2dc2c2e4fe6a236e395"
  },
  "terms.html": {
   "date": "2026-11-02",
