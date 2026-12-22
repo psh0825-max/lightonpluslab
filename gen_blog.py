@@ -2578,9 +2578,14 @@ PAGE_LASTMOD = {
     "games/core-siege/": "2026-08-15",
     "games/hole/": "2026-08-15",
     "privacy-stone-arena.html": "2026-09-04",
+    # Sidekey 크롬판은 2026-11-29 Chrome 웹 스토어에 공개됐다(결제는 Polar).
+    "sidekey.html": "2026-12-02",
+    "sidekey-privacy.html": "2026-12-22",   # noindex 를 뗀 날
+    "sidekey-terms.html": "2026-12-22",
 }
 LEGAL_PAGES = {"privacy.html", "privacy-en.html", "terms.html",
-               "privacy-stone-arena.html"}
+               "privacy-stone-arena.html",
+               "sidekey-privacy.html", "sidekey-terms.html"}
 
 # 아직 공개하지 않을 페이지. **여기에만 적으면 된다** —
 # sitemap 제외·noindex 삽입·링크 검사가 자동으로 따라온다.
@@ -2594,9 +2599,6 @@ UNPUBLISHED = {
     "vibe-studio.html": "미완성",
     # 페이지는 남긴다 — Play 등록정보가 접근 가능한 방침 URL을 요구한다.
     "score-studio-privacy.html": "SCORE STUDIO 미출시",
-    # Chrome 웹 스토어 등록 양식이 방침·판매 조건 URL을 요구한다. 판매 시작 시 PAGE_LASTMOD로 옮긴다.
-    "sidekey-privacy.html": "Sidekey 크롬판 미출시",
-    "sidekey-terms.html": "Sidekey 크롬판 미출시",
 }
 
 NOINDEX = '<meta name="robots" content="noindex, nofollow" />'
