@@ -167,6 +167,7 @@ details.adv .grid2{margin-top:10px}
 .chip-none{background:#e8edf3;color:var(--muted)}
 .part .p-note{margin:5px 0 0;font-size:12.8px;color:var(--ink2);line-height:1.5}
 .part .buy{margin-top:8px}
+.buy-wrap .disc-inline{margin:8px 0 0}
 .buy{
   display:inline-flex;align-items:center;gap:6px;text-decoration:none;
   background:var(--accent);color:#fff;font-weight:800;font-size:13px;
@@ -238,7 +239,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
 <body>
 
 <!-- ▼ 대가성 문구: 페이지 첫 부분 고정 (쿠팡 파트너스 필수 표기) -->
-<div class="disclosure" id="disclosure" role="note">
+<div class="disclosure" id="disclosure" role="note" hidden>
   <span class="mark">광고</span><span id="disclosure-text">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
 </div>
 
@@ -262,7 +263,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
 
   <!-- ================= TAB 1 : 수전 교체 판정 ================= -->
   <section id="tab-1">
-    <div class="disc-inline" id="disclosure-inline" role="note">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <div class="disc-inline" id="disclosure-inline" role="note" hidden>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
 
     <div class="card" id="step-mount">
       <h2><span class="step-no">1</span>지금 수전은 어떤 방식인가요?</h2>
@@ -515,7 +516,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
   <!-- ================= TAB 3 : 창틀 모헤어 판정 ================= -->
   <section id="tab-3" hidden>
     <div class="card">
-      <div class="disc-inline" role="note">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+      <div class="disc-inline" role="note" hidden>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
       <h2><span class="step-no">1</span>창틀 모헤어(샷시 틈새 털) 규격을 넣어 주세요</h2>
       <p class="hint">기존 모헤어를 뽑아 잰 값입니다. 0.1mm 단위로 캘리퍼스 실측을 권장합니다 — 베이스 폭 6.4mm와 6.7mm는 0.3mm 차이로 안 들어가거나 빠집니다.</p>
       <div class="grid2">
@@ -641,9 +642,9 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
   <!-- ================= TAB 4 : 싱크대 배수구 거름망·덮개 판정 ================= -->
   <section id="tab-4" hidden>
     <div class="card">
-      <div class="disc-inline" role="note">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+      <div class="disc-inline" role="note" hidden>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
       <h2><span class="step-no">1</span>싱크대 배수구와 거름망 치수를 넣어 주세요</h2>
-      <p class="hint">뚜껑·거름망을 빼고 <b>드러난 둥근 구멍의 내경</b>과, 기존(또는 고르려는) 거름망의 <b>테두리 외경·바구니 외경·깊이</b>를 잽니다. 상품명의 8cm·13.5cm·14.5cm는 단위가 섞여 있어 주의하세요.</p>
+      <p class="hint">거름망을 빼고 <b>배수구 구멍의 안쪽 지름</b>을 잽니다. 새 거름망 치수는 판매처 도면에서 찾으세요. 덮개가 들뜰지도 확인하려면 잘 맞던 기존 거름망의 테두리를 재서 함께 입력하세요.</p>
       <div class="grid2">
         <div class="field">
           <label class="lb" for="dr-struct">배수구 구조</label>
@@ -662,7 +663,8 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
           </div>
           <div class="help">상품명이 cm(14.5cm 등)면 cm를 골라 그대로 입력하세요 — 내부에서 mm로 바꿔 판정합니다.</div>
         </div>
-        <div class="field"><label class="lb" for="dr-rim">테두리 외경 <span class="unit" id="dr-unit-rim">mm</span></label><input type="number" id="dr-rim" value="150" min="1" max="400" step="0.1" inputmode="decimal"><div class="help">싱크대 턱에 걸치는 가장 넓은 윗테두리 끝~끝.</div></div>
+        <div class="field"><label class="lb" for="dr-rim">새 거름망 테두리 외경 <span class="unit" id="dr-unit-rim">mm</span></label><input type="number" id="dr-rim" value="150" min="1" max="400" step="0.1" inputmode="decimal"><div class="help">새 제품 도면에서 가장 넓은 윗테두리의 전체 지름을 확인하세요.</div></div>
+        <div class="field"><label class="lb" for="dr-old-rim">기존 거름망 테두리 외경 (선택) <span class="unit" id="dr-unit-old-rim">mm</span></label><input type="number" id="dr-old-rim" min="1" max="400" step="0.1" inputmode="decimal" placeholder="모르면 비워 두세요" aria-describedby="dr-old-hint"><div class="help" id="dr-old-hint">잘 맞던 거름망의 윗테두리 양 끝을 재세요. 배수구 구멍과는 다른 치수예요.</div></div>
         <div class="field"><label class="lb" for="dr-basket">바구니(몸통) 외경 <span class="unit" id="dr-unit-basket">mm</span></label><input type="number" id="dr-basket" value="138" min="1" max="400" step="0.1" inputmode="decimal"><div class="help">테두리를 <b>제외한</b> 배수구 안으로 들어가는 몸통의 가장 넓은 지름.</div></div>
         <div class="field"><label class="lb" for="dr-depth">바구니 깊이(높이) <span class="unit" id="dr-unit-depth">mm</span></label><input type="number" id="dr-depth" value="50" min="0" max="300" step="0.1" inputmode="decimal"><div class="help">턱에 닿는 받침면~바닥. 비워 두면 깊이 측정 안내가 나옵니다.</div></div>
         <div class="field"><label class="lb" for="dr-hole">배수구 구멍 내경 <span class="unit" id="dr-unit-hole">mm</span></label><input type="number" id="dr-hole" value="145" min="1" max="400" step="0.1" inputmode="decimal"><div class="help">뚜껑·거름망을 뺀 둥근 구멍의 안쪽 지름(선택이지만 실측 권장).</div></div>
@@ -700,7 +702,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
       <details open><summary>162mm·89mm·145mm, 무엇을 재야 하나요?</summary><p>뚜껑과 거름망을 들어내고 <b>드러난 둥근 구멍 안쪽 끝~끝(내경)</b>을 잽니다. 9cm 안팎이면 89mm 소형, 16cm 남짓이면 162mm 대형입니다. 89·110·162mm는 서로 호환되지 않습니다. 뚜껑은 테두리보다 크게 만드는 제품이 있어 뚜껑 지름이 아니라 테두리 안쪽을 재야 합니다.</p></details>
       <details><summary>일체형 심리스 배수구는 왜 다른가요?</summary><p>아티잔 ESD·SD 같은 일체형 심리스 싱크볼은 배수구가 볼과 한 판으로 이어져 제조사 표기에 <b>145Ø·49Ø</b>로 적힙니다. 범용 162Ø/89Ø 거름망·덮개와는 호환되지 않으므로 일체형 전용 거름망·커버를 <b>모델명 기준</b>으로 구매해야 합니다.</p></details>
       <details><summary>테두리 외경과 바구니 외경은 어떻게 다른가요?</summary><p><b>테두리 외경</b>은 싱크대 턱에 걸쳐지는 가장 넓은 윗부분 끝~끝이고, <b>바구니 외경</b>은 테두리를 제외하고 구멍 안으로 들어가는 몸통의 가장 넓은 지름입니다. 테두리가 구멍보다 커야 걸리고(여유 3mm 이상 권장), 바구니는 구멍 내경보다 1mm 이상 작아야 들어갑니다.</p></details>
-      <details><summary>지름이 맞는데 덮개가 들뜨는 이유는?</summary><p>테두리가 구멍 내경보다 2mm 이상 크면(양쪽 1mm씩) 홈 안에 들어가지 못해 덮개가 들뜰 수 있습니다. 예를 들어 기존 143mm인데 145mm 제품을 고른 경우입니다. 홈 내경 여유를 판매처 도면에서 확인하세요.</p></details>
+      <details><summary>지름이 맞는데 덮개가 들뜨는 이유는?</summary><p>거름망이 걸리는 구멍과 테두리가 놓이는 홈은 크기가 다릅니다. 새 테두리가 기존 143mm에서 145mm로 커지면 한쪽마다 1mm의 여유가 더 필요합니다. 지름이 2mm 이상 커지면 홈을 재도록 안내합니다. 실제로 맞는지는 홈의 안쪽 지름과 깊이를 판매처 도면과 비교해 확인하세요.</p></details>
       <details><summary>회전 잠금형 배수구에도 범용 거름망이 맞나요?</summary><p>아니요. 지름이 같아도 잠금 돌기 위치가 달라 범용 스텐 망이 잠기지 않을 수 있습니다. 회전 잠금형(lock)은 원형 잠금 전용 모델을, 고무 패킹·고정 링형은 새 패킹·고정링 포함 모델을 확인하세요.</p></details>
       <details><summary>cm와 mm를 섞어 입력하면 어떻게 되나요?</summary><p>입력 단위를 cm로 고르면 입력값을 10배로 바꿔 판정합니다. mm로 두고 5~20 사이 값을 넣으면 <b>“cm 값을 mm로 입력하신 것 같습니다”</b> 경고가 나오니 단위를 바꾸거나 mm로 다시 넣으세요.</p></details>
     </div>
@@ -714,7 +716,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
             <tr><td>일반 끼움형 대형</td><td>외경 약 160~162mm · 내경 약 145mm</td><td>한국 아파트 사각싱크볼 표준</td></tr>
             <tr><td>일반 끼움형 소형</td><td>89mm 또는 110mm</td><td>원룸·구형·보조볼 — 89·110·162mm 상호 호환 불가</td></tr>
             <tr><td>일체형 심리스</td><td>145Ø · 49Ø</td><td>볼과 배수구가 한 판(아티잔 ESD·SD 등) — 범용 비호환, 전용 모델 구매</td></tr>
-            <tr><td>거름망 치수 대조</td><td>테두리 외경 &gt; 구멍 내경 · 바구니 외경 ≤ 구멍 내경 - 1mm</td><td>테두리 여유 +2mm 이상이면 덮개 들뜸 주의</td></tr>
+            <tr><td>거름망 치수 대조</td><td>테두리 외경 &gt; 구멍 내경 · 바구니 외경 ≤ 구멍 내경 - 1mm</td><td>새 테두리가 기존보다 2mm 이상 크면 안착 홈 실측</td></tr>
           </tbody>
         </table>
       </div>
@@ -750,7 +752,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
   </div>
 
   <footer class="foot">
-    <div class="disc-mini" id="disclosure-foot">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <div class="disc-mini" id="disclosure-foot" hidden>이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
     <p>이 도구는 국내 유통 수전·배수 부속·창호 기밀재·싱크대 배수구 부속의 일반 규격을 정리한 <b>참고용 판정기</b>입니다. 실제 설치 가능 여부는 제품 상세 표기·제조사 설치 안내·현장 상태가 우선합니다. <b>최종 구매 전 판매처 상세 도면의 수치와 대조하세요.</b> 가스·전기·배관 본작업, 고층 바깥창 탈착이 필요한 경우 전문 업체에 의뢰하세요.</p>
     <p>입력한 숫자는 서버로 전송되거나 저장되지 않으며, 이 브라우저 안에서만 계산됩니다. · 라이트온플러스랩</p>
   </footer>
@@ -761,7 +763,7 @@ footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00
 <!-- =====================================================================
      ▼▼▼ 쿠팡 파트너스 설정 — 이 블록만 수정하면 페이지 전체 링크에 반영 ▼▼▼
      - links: 쿠팡 파트너스 사이트에서 만든 간편링크(link.coupang.com/a/...)를
-              품목 키에 넣으면 그 링크가 우선 사용됩니다. (승인 전에도 수동 생성 가능)
+              해당 품목의 queries 기본 검색어와 일치할 때만 사용합니다.
      - partnerId: 파트너스 ID. searchUrlTemplate 이 있으면 {pid}에 자동 치환됩니다.
      - searchUrlTemplate: 파트너스 검색 링크 형식이 확인되면 넣으세요.
               예: "https://link.coupang.com/re/AFFSRP?lptag={pid}&q={query}"
@@ -1237,7 +1239,7 @@ var FaucetCore = (function(){
     addT('pvc_socket', 2, row ? 'need' : 'check', row ? row.nom + ' 커플링(소켓) — 기존 관과 새 트랩을 이어 붙입니다.' : '기존 관의 호칭을 확인한 뒤 같은 호칭의 소켓을 고르세요.', row ? 'PVC 소켓 ' + row.nom : null);
     addT('pvc_elbow45', 1, dir === 'wall' ? 'check' : 'none', dir === 'wall' ? '벽 배수로 방향을 바꿀 때 45° 엘보를 씁니다(급격한 90°보다 막힘이 적음).' : '바닥 배수는 엘보 없이 수직으로 떨어뜨립니다.', row ? 'PVC 45도 엘보 ' + row.nom : null);
     addT('pvc_cement', 1, 'need', 'PVC 전용 본드 — 접합면 물기를 닦고 고루 발라 10~20분 굳히세요.');
-    addT('pvc_cleanout', 1, hasCleanout ? 'none' : 'check', hasCleanout ? '이미 유가(소제구)가 있습니다.' : '막혔을 때 뜯지 않고 청소하려면 소제구(유가)나 분해형 트랩이 편합니다.');
+    addT('pvc_cleanout', 1, hasCleanout ? 'none' : 'check', hasCleanout ? '이미 유가(소제구)가 있습니다.' : '막혔을 때 뜯지 않고 청소하려면 소제구(유가)나 분해형 트랩이 편합니다.', row ? 'PVC 소제구 ' + row.nom : 'PVC 소제구');
     addT('pvc_rubber_ring', 1, 'check', '고무링·패킹 포함 여부를 확인하세요(트랩 구성품에 따라 다름).');
 
     var warnings = [];
@@ -1549,6 +1551,7 @@ var DrainCore = (function(){
     var S = STRUCTS[structure];
     var unit = inp.unit === 'cm' ? 'cm' : 'mm';
     var factor = unit === 'cm' ? 10 : 1;
+    var oldRimRaw = posVal(inp.oldRimOuterMm);
     var rimRaw = posVal(inp.rimOuterMm), basketRaw = posVal(inp.basketOuterMm), depthRaw = posVal(inp.basketDepthMm), holeRaw = posVal(inp.holeInnerMm);
     var fixType = FIX_LABEL[inp.fixType] ? inp.fixType : 'unknown';
     var meshType = MESH_LABEL[inp.meshType] ? inp.meshType : 'any';
@@ -1566,12 +1569,19 @@ var DrainCore = (function(){
     if (!isFinite(holeMm) && !unitSuspect && S.holeDefault) { holeMm = S.holeDefault; holeAssumed = true; }
 
     var hasRim = isFinite(rimMm), hasBasket = isFinite(basketMm), hasHole = isFinite(holeMm) && !unitSuspect;
-    var rimFall = hasHole && hasRim && rimMm <= holeMm;
-    var rimMargin = (hasHole && hasRim) ? round1(rimMm - holeMm) : null;
-    var rimThin = hasHole && hasRim && rimMm > holeMm && rimMargin < 3;
-    var rimLift = hasHole && hasRim && rimMargin >= 2;
-    var basketBlock = hasHole && hasBasket && basketMm > holeMm - 1;
-    var basketGap = (hasHole && hasBasket) ? round1(holeMm - basketMm) : null;
+    var rimFall = !holeAssumed && hasHole && hasRim && rimMm <= holeMm;
+    var rimMargin = (!holeAssumed && hasHole && hasRim) ? round1(rimMm - holeMm) : null;
+    var rimThin = !holeAssumed && hasHole && hasRim && rimMm > holeMm && rimMargin < 3;
+    // The hole supports the rim. Compare two rim diameters for a change in seating clearance.
+    var oldRimMm = isFinite(oldRimRaw) ? round1(oldRimRaw * factor) : null;
+    var oldCmAsMm = unit === 'mm' && oldRimRaw >= 5 && oldRimRaw <= 20;
+    var oldMmAsCm = unit === 'cm' && oldRimRaw > 50;
+    var oldRimInvalid = inp.oldRimOuterMm != null && inp.oldRimOuterMm !== '' &&
+      (oldCmAsMm || oldMmAsCm || oldRimMm === null || oldRimMm < 1 || oldRimMm > 400 || (hasHole && !holeAssumed && oldRimMm <= holeMm));
+    var rimDelta = hasRim && !unitSuspect && !oldRimInvalid && oldRimMm !== null ? round1(rimMm - oldRimMm) : null;
+    var rimLift = rimDelta !== null && rimDelta >= 2 && structure !== 'seamless';
+    var basketBlock = !holeAssumed && hasHole && hasBasket && basketMm > holeMm - 1;
+    var basketGap = (!holeAssumed && hasHole && hasBasket) ? round1(holeMm - basketMm) : null;
     var hardFail = rimFall || basketBlock;
     var lockConflict = fixType === 'lock';
     var rubberWarn = fixType === 'rubberRing';
@@ -1614,19 +1624,26 @@ var DrainCore = (function(){
     else if (structure === 'dropin_large') warnD('ok', '일반 대형(162Ø) 기준 — 외경 약 160~162mm, 내경 약 145mm. 한국 아파트 사각싱크볼 표준 규격입니다.');
     else if (structure === 'dropin_small') warnD('info', '소형(89Ø·110Ø) 기준 — 89·110·162mm는 서로 호환되지 않습니다. 구멍 내경을 실측해 넣으세요.');
     else if (structure === 'unknown') warnD('warn', '배수구 구조 미확인 — 뚜껑·거름망을 들어내고 드러난 둥근 테두리 안쪽 끝~끝(내경)을 줄자로 재세요. 9cm 안팎이면 89mm, 16cm 남짓이면 162mm입니다.');
-    if (holeAssumed) warnD('info', '배수구 구멍 내경 미입력 — ' + S.label + ' 일반 내경 ' + holeMm + 'mm 기준으로 비교했습니다. 실측 내경을 넣으면 더 정확합니다.');
-    if (!unitSuspect) {
+    if (holeAssumed) warnD('info', '배수구 구멍 내경을 입력하면 테두리 걸림과 바구니 삽입을 판정합니다. ' + holeMm + 'mm는 참고값입니다.');
+    if (!unitSuspect && !holeAssumed) {
       if (rimFall) warnD('danger', '테두리 외경 ' + fmtMm(rimMm) + 'mm ≤ 구멍 내경 ' + fmtMm(holeMm) + 'mm — 테두리가 걸치지 못하고 배수구로 빠집니다. 더 큰 테두리 제품을 고르세요.');
       else if (rimThin) warnD('warn', '테두리 걸침 여유가 ' + fmtMm(rimMargin) + 'mm뿐입니다 — 3mm 이상 권장. 여유가 작으면 거름망이 기울거나 빠질 수 있습니다.');
       else if (hasRim && hasHole) warnD('ok', '테두리 걸림 통과 — 테두리 ' + fmtMm(rimMm) + 'mm > 구멍 내경 ' + fmtMm(holeMm) + 'mm (여유 ' + fmtMm(rimMargin) + 'mm).');
       if (basketBlock) warnD('danger', '바구니 외경 ' + fmtMm(basketMm) + 'mm > 구멍 내경 ' + fmtMm(holeMm) + 'mm - 1mm — 몸통이 걸려 들어가지 않습니다. 더 작은 몸통 제품을 고르세요.');
       else if (hasBasket && hasHole) warnD('ok', '바구니 삽입 통과 — 몸통 ' + fmtMm(basketMm) + 'mm ≤ 구멍 내경 ' + fmtMm(holeMm) + 'mm - 1mm (유격 ' + fmtMm(basketGap) + 'mm).');
-      if (rimLift) warnD('warn', '테두리가 구멍 내경보다 ' + fmtMm(rimMargin) + 'mm 큼(+2mm 이상) — 홈 안에 테두리가 들어갈 여유가 있는지 판매처 도면에서 확인하세요. 덮개가 들뜰 수 있습니다.');
+    }
+    if (!unitSuspect && hasRim && !hardFail && structure !== 'seamless') {
+      if (oldCmAsMm) warnD('warn', '기존 테두리 외경에 cm 값을 mm로 입력한 것 같습니다. ' + fmtMm(oldRimRaw) + 'cm라면 ' + fmtMm(oldRimRaw * 10) + 'mm로 입력하세요.');
+      else if (oldMmAsCm) warnD('warn', '기존 테두리 외경에 mm 값을 cm로 입력한 것 같습니다. ' + fmtMm(oldRimRaw) + 'mm라면 ' + fmtMm(oldRimRaw / 10) + 'cm로 입력하세요.');
+      else if (oldRimInvalid) warnD('warn', '기존 테두리 외경과 단위를 확인하세요. 기존 거름망이 걸리려면 테두리가 구멍보다 커야 합니다.');
+      else if (rimDelta === null) warnD('info', '기존 테두리 외경이 없어 덮개 들뜸 비교를 보류했습니다. 기존 거름망이 없으면 홈의 안쪽 지름과 깊이를 판매처 도면과 비교하세요.');
+      else if (rimLift) warnD('warn', '새 테두리가 기존보다 ' + fmtMm(rimDelta) + 'mm 큽니다. 덮개가 들뜰 수 있으니 테두리가 놓이는 홈의 안쪽 지름과 깊이를 확인하세요.');
+      else warnD('info', '기존 테두리 ' + fmtMm(oldRimMm) + 'mm, 새 테두리 ' + fmtMm(rimMm) + 'mm. 실제 안착 여부는 홈의 크기와 깊이도 확인하세요.');
     }
     if (lockConflict) warnD('warn', '회전 잠금형(lock) 배수구인데 범용 스텐 거름망은 단순 얹기형입니다 — 지름이 같아도 잠금 돌기가 안 맞을 수 있으니 원형 잠금 전용 모델을 확인하세요.');
     else if (rubberWarn) warnD('warn', '고무 패킹·고정 링형 — 기존 고무링은 한 번 눌리면 원래대로 돌아오지 않아 새 패킹·고정링 포함 모델을 골라야 할 수 있습니다.');
     else if (fixUnknown) warnD('info', '고정 방식 미확인 — 기존 거름망을 뺄 때 잠금 돌기·고무링·고정링이 있는지 함께 확인하세요.');
-    else warnD('ok', '단순 얹기형(rest) — 턱에 걸쳐지는 테두리 외경과 구멍 안으로 들어가는 바구니 외경만 맞추면 됩니다.');
+    else warnD('info', '단순 얹기형은 테두리가 홈에 놓이고 바구니가 바닥에 닿지 않아야 합니다.');
     if (depthMissing) warnD('warn', '깊이 미입력 — 기존 바구니 깊이(턱에 닿는 받침면~바닥)를 재세요. 깊이가 너무 깊으면 봉수 커버·바닥에 닿아 배수 지연·덮개 들뜸이 생깁니다.');
     else if (!unitSuspect) warnD('info', '깊이 ' + fmtMm(depthMm) + 'mm — 기존 바구니보다 깊으면 배수구 바닥에 닿아 뜰 수 있으니 판매처 도면 깊이와 대조하세요.');
     if (meshType === 'fineMesh') warnD('info', '미세망형 — 작은 찌꺼기까지 걸러주지만 기름때가 끼면 세척이 번거롭습니다.');
@@ -1638,18 +1655,26 @@ var DrainCore = (function(){
     var missingDims = !hasRim || !hasBasket;
     var verdict, headline;
     if (unitSuspect) { verdict = 'check'; headline = cmAsMm ? '단위 확인 — cm 값을 mm로 입력하신 것 같습니다' : '단위 확인 — mm 값을 cm로 입력하신 것 같습니다'; }
-    else if (hardFail) { verdict = 'no'; headline = rimFall ? ('테두리 외경 ' + fmtMm(rimMm) + 'mm ≤ 구멍 내경 ' + fmtMm(holeMm) + 'mm — 거름망이 배수구로 빠져요') : ('바구니 외경 ' + fmtMm(basketMm) + 'mm — 구멍 내경보다 커서 걸려요(안 들어감)'); }
+    else if (hardFail) { verdict = 'no'; headline = rimFall ? ('테두리 외경 ' + fmtMm(rimMm) + 'mm ≤ 구멍 내경 ' + fmtMm(holeMm) + 'mm — 거름망이 배수구로 빠져요') : ('바구니 외경 ' + fmtMm(basketMm) + 'mm — 구멍과의 지름 차이가 1mm 미만이에요'); }
     else if (structure === 'seamless') { verdict = 'check'; headline = '일체형 심리스 배수구 — 범용 162Ø/89Ø 거름망은 비호환, 전용 모델을 확인하세요'; }
     else if (structure === 'unknown') { verdict = 'check'; headline = '배수구 구조 미확인 — 뚜껑·거름망을 빼고 구멍 내경을 재세요'; }
     else if (missingDims) { verdict = 'check'; headline = '테두리 외경과 바구니 외경을 입력해 주세요'; }
+    else if (holeAssumed || !hasHole) { verdict = 'check'; headline = '구멍 안쪽 지름을 재서 넣어 주세요'; }
+    else if (oldCmAsMm || oldMmAsCm) { verdict = 'check'; headline = '기존 거름망의 테두리 단위를 확인하세요 (' + unit + ')'; }
+    else if (oldRimInvalid) { verdict = 'check'; headline = '기존 거름망의 테두리 외경과 입력 단위를 확인하세요'; }
     else if (rimThin) { verdict = 'check'; headline = '테두리 걸침 여유 ' + fmtMm(rimMargin) + 'mm — 3mm 이상 권장' + (rimLift ? ' · 덮개 들뜸 주의' : ' · 조금만 작아도 빠질 수 있어요'); }
     else if (lockConflict) { verdict = 'check'; headline = '회전 잠금형 배수구 — 범용 스텐 거름망은 잠금 돌기가 안 맞을 수 있어요'; }
     else if (depthMissing) { verdict = 'check'; headline = '깊이 미입력 — 기존 바닥 높이를 재서 배수 지연·덮개 들뜸을 확인하세요'; }
-    else if (holeAssumed) { verdict = 'check'; headline = '배수구 내경 미입력 — 일반 내경 ' + holeMm + 'mm 기준으로 비교했어요'; }
+    else if (fixUnknown) { verdict = 'check'; headline = '기존 거름망의 고정 방식을 확인하세요'; }
+    else if (rimLift) { verdict = 'check'; headline = '새 테두리가 ' + fmtMm(rimDelta) + 'mm 커요. 홈의 안쪽 지름을 재세요'; }
+    else if (needCover && rimDelta === null) { verdict = 'check'; headline = '덮개를 고르기 전에 기존 테두리 또는 안착 홈을 재세요'; }
     else if (rubberWarn) { verdict = 'check'; headline = '고무 패킹·고정 링형 — 새 패킹·고정링 포함 모델을 확인하세요'; }
     else if (needCover) { verdict = 'parts'; headline = '거름망 규격 통과 — 덮개·물막이 커버를 함께 고르세요'; }
     else { verdict = 'ok'; headline = '구멍 내경 ' + fmtMm(holeMm) + 'mm — 테두리 걸림·바구니 삽입 모두 통과했어요'; }
 
+    if (verdict === 'check' || verdict === 'no') {
+      parts.forEach(function(p){ if (p.status === 'need') p.status = 'check'; });
+    }
     var summary = [
       { k: '배수구 구조', v: S.label },
       { k: '구멍 내경', v: hasHole ? fmtMm(holeMm) + ' mm' + (holeAssumed ? ' (가정)' : '') : (unitSuspect ? '단위 확인' : '미입력') },
@@ -1678,6 +1703,7 @@ var DrainCore = (function(){
         fixType: fixType, meshType: meshType, needCover: needCover,
         unitSuspect: unitSuspect, cmAsMm: cmAsMm, mmAsCm: mmAsCm,
         rimFall: rimFall, rimThin: rimThin, rimLift: rimLift, basketBlock: basketBlock,
+        oldRimMm: oldRimMm, rimDelta: rimDelta, oldRimInvalid: oldRimInvalid, oldCmAsMm: oldCmAsMm, oldMmAsCm: oldMmAsCm,
         rimMargin: rimMargin, basketGap: basketGap, lockConflict: lockConflict, depthMissing: depthMissing, hardFail: hardFail
       }
     };
@@ -1695,7 +1721,8 @@ function cpLink(key, q){
     return { url: null, sponsored: false, query: q || queries[key] || '' };
   }
   var query = q || queries[key] || key;
-  var custom = links[key];
+  // 고정 링크의 규격과 사용자 입력이 다르면 현재 검색어를 유지합니다.
+  var custom = query === queries[key] && links[key];
   if (custom && /^https?:\/\//i.test(custom)) {
     return { url: custom, sponsored: true, query: query };
   }
@@ -1707,11 +1734,16 @@ function cpLink(key, q){
   return { url: 'https://www.coupang.com/np/search?q=' + encodeURIComponent(query), sponsored: false, query: query };
 }
 
+function partnerNotice(){
+  return (window.CP_CONFIG || {}).disclosureText || '이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+}
+
 function buyButton(key, q){
   var info = cpLink(key, q);
   if (!info.url) return '';
   if (info.sponsored) {
-    return '<a class="buy" data-cp-key="' + esc(key) + '" data-sponsored="1" href="' + esc(info.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 <span class="tag">제휴</span></a>';
+    return '<div class="disc-inline" role="note">' + esc(partnerNotice()) + '</div>' +
+      '<a class="buy" data-cp-key="' + esc(key) + '" data-sponsored="1" href="' + esc(info.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 <span class="tag">제휴</span></a>';
   }
   return '<a class="buy plain" data-cp-key="' + esc(key) + '" data-sponsored="0" href="' + esc(info.url) + '" target="_blank" rel="nofollow noopener">쿠팡에서 보기 <span class="tag">일반 검색</span></a>';
 }
@@ -1724,7 +1756,7 @@ var state = {
   single: { holeMm: 35, deckMm: 20, backWallMm: 120, hoseDistanceMm: 400, hoseNut: 'half', lever: 'unknown', hasBranchTee: false, pullOut: false },
   trap: { direction: 'wall', fixture: 'sink', outerMm: 60, hasExistingTrap: true, hasCleanout: false, doubleTrap: false },
   mohair: { mountType: 'slot', frameType: 'pvc', baseWidthMm: 6.4, pileHeightMm: 7, hasFin: 'none', symptom: ['normal'], sashWidthCm: 80, sashHeightCm: 120, replaceSides: ['vertical2'], sashCount: 1, highFloorOuter: false, packUnit: '10m' },
-  drain: { drainStructure: 'dropin_large', unit: 'mm', rimOuterMm: 150, basketOuterMm: 138, basketDepthMm: 50, holeInnerMm: 145, fixType: 'rest', meshType: 'perforated', needCover: false },
+  drain: { drainStructure: 'dropin_large', unit: 'mm', rimOuterMm: 150, oldRimOuterMm: '', basketOuterMm: 138, basketDepthMm: 50, holeInnerMm: 145, fixType: 'rest', meshType: 'perforated', needCover: false },
   lastResult: null,
   lastTrapResult: null,
   lastMohairResult: null,
@@ -1862,7 +1894,7 @@ function render(){
 
   // 입력 단위 라벨
   var uTxt = state.drain.unit === 'cm' ? 'cm' : 'mm';
-  ['dr-unit-rim','dr-unit-basket','dr-unit-depth','dr-unit-hole'].forEach(function(id){ var el = $(id); if (el) el.textContent = uTxt; });
+  ['dr-unit-rim','dr-unit-old-rim','dr-unit-basket','dr-unit-depth','dr-unit-hole'].forEach(function(id){ var el = $(id); if (el) el.textContent = uTxt; });
 
   var dres = DrainCore.evaluateStrainer(state.drain);
   state.lastDrainResult = dres;
@@ -1926,6 +1958,7 @@ function syncState(){
   d.drainStructure = $('dr-struct').value;
   d.unit = checkedVal('dr-unit', 'mm');
   v = $('dr-rim').value; d.rimOuterMm = (v === '' ? '' : toNum(v, NaN));
+  v = $('dr-old-rim').value; d.oldRimOuterMm = (v === '' ? '' : toNum(v, NaN));
   v = $('dr-basket').value; d.basketOuterMm = (v === '' ? '' : toNum(v, NaN));
   v = $('dr-depth').value; d.basketDepthMm = (v === '' ? '' : toNum(v, NaN));
   v = $('dr-hole').value; d.holeInnerMm = (v === '' ? '' : toNum(v, NaN));
@@ -2028,13 +2061,16 @@ function bindEvents(){
     });
   });
 
-  // 대가성 문구 설정 반영
+  // Keep the site-wide notice in sync with the configured links.
   var cfg = window.CP_CONFIG || {};
-  if (cfg.disclosureText) {
-    $('disclosure-text').textContent = cfg.disclosureText;
-    $('disclosure-foot').textContent = cfg.disclosureText;
-    Array.prototype.forEach.call(document.querySelectorAll('.disc-inline'), function(el){ el.textContent = cfg.disclosureText; });
-  }
+  var hasPartnerLinks = Object.keys(Object.assign({}, cfg.queries, cfg.links)).some(function(key){ return cpLink(key).sponsored; });
+  $('disclosure').hidden = !hasPartnerLinks;
+  $('disclosure-foot').hidden = !hasPartnerLinks;
+  $('disclosure-text').textContent = $('disclosure-foot').textContent = partnerNotice();
+  Array.prototype.forEach.call(document.querySelectorAll('.disc-inline'), function(el){
+    el.hidden = !hasPartnerLinks;
+    el.textContent = partnerNotice();
+  });
 }
 
 /* ============================ 시작 ============================ */
