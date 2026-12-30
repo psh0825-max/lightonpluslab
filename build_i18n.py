@@ -40,7 +40,7 @@ PAGES = ["index.html", "products.html", "lens.html", "about.html", "services.htm
 # 번역본이 없어 모든 언어판이 공유하는 한국어 페이지. 링크에 hreflang 을 달아
 # 목적지가 한국어라고 밝힌다(앵커 글자는 그 언어판 글자이므로 lang 은 달지 않는다).
 KO_ONLY = ["blog.html", "momoi.html", "nimbria.html", "lighton-ai-note.html", "lens-docs.html",
-           "privacy.html", "terms.html"]
+           "privacy.html", "terms.html", "diy/", "recipes/"]
 
 T = dict(T_HOME)
 T.update(T2)

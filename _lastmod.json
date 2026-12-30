@@ -1,7 +1,7 @@
 {
  "": {
-  "date": "2026-12-22",
-  "hash": "aa2e0a776535b8c9c02989e0e793637183c295aa"
+  "date": "2026-12-30",
+  "hash": "44533c27dd991cad95de7be5d759155db114b42f"
  },
  "about.html": {
   "date": "2026-12-22",
@@ -91,6 +91,10 @@
   "date": "2026-12-01",
   "hash": "daeca59de036f0ecd605f73aa1c4acc41f53c0ea"
  },
+ "diy/": {
+  "date": "2026-12-30",
+  "hash": ""
+ },
  "games/core-siege/": {
   "date": "2026-08-15",
   "hash": ""
@@ -148,8 +152,12 @@
   "hash": "518ce7aa28111e2316aab5ce2e0372ee66458729"
  },
  "products.html": {
-  "date": "2026-12-22",
-  "hash": "ff15d93ffe05318acb8c555a2ac6b109515e9b70"
+  "date": "2026-12-30",
+  "hash": "73a3564a24287d2c2a2e932fd18d30d1dddcd598"
+ },
+ "recipes/": {
+  "date": "2026-12-30",
+  "hash": ""
  },
  "services.html": {
   "date": "2026-12-01",

@@ -2577,6 +2577,9 @@ PAGE_LASTMOD = {
     "terms.html": "2026-07-05",
     "games/core-siege/": "2026-08-15",
     "games/hole/": "2026-08-15",
+    # 생활 도구 허브 — 집수리 DIY 규격 판정기, 집밥 레시피 300가지
+    "diy/": "2026-12-30",
+    "recipes/": "2026-12-30",
     "privacy-stone-arena.html": "2026-09-04",
     # Sidekey 크롬판은 2026-11-29 Chrome 웹 스토어에 공개됐다(결제는 Polar).
     "sidekey.html": "2026-12-02",

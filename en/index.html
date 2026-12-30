@@ -126,11 +126,11 @@
 .stack-v{color:var(--ink);font-family:var(--f-sans);font-size:var(--t-sm)}
 
 /* 그 밖의 서비스 */
-.proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:26px}
+.proj-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
 .proj{position:relative;display:block;padding:0;background:none;border:0;border-radius:0;transition:none}
 .proj:hover{transform:none;background:none;border-color:transparent}
 .proj-media{position:relative;margin:0 0 14px;border-radius:8px;overflow:hidden;aspect-ratio:16/10;background:var(--paper-2);border:1px solid var(--rule)}
-.proj-media video{width:100%;height:100%;object-fit:cover;opacity:1;transition:none}
+.proj-media video,.proj-media img{width:100%;height:100%;object-fit:cover;opacity:1;transition:none;display:block}
 .proj:hover .proj-media video{transform:none;opacity:1}
 .proj-media::after{display:none}
 .proj-meta{display:flex;align-items:center;gap:9px;margin-bottom:8px;font-family:var(--f-sans);font-size:var(--t-xs);letter-spacing:0;text-transform:none;color:var(--ink-3)}
@@ -528,6 +528,40 @@
           <div class="proj-name">Receipt AI</div>
         </div>
         <div class="proj-desc">AI OCR that files expenses from one photo — nine categories and a monthly report.</div>
+        <span class="proj-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="proj reveal reveal-d2" href="/diy/" hreflang="ko" style="--proj-accent-text:var(--accent)">
+        <div class="proj-media" aria-hidden="true">
+          <img src="/img/proj-diy.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+        </div>
+        <div class="proj-meta">
+          <span class="proj-tag">Free</span>
+          <span>2026</span>
+        </div>
+        <div class="proj-head">
+          <span class="proj-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.3 2.3-2-2 2.3-2.3z" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </span>
+          <div class="proj-name">Home DIY Fit Checker</div>
+        </div>
+        <div class="proj-desc">Sink faucet, drain trap, window mohair strip and drain strainer. Enter the measurements you take and it tells you whether the part fits and which accessories to buy.</div>
+        <span class="proj-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <a class="proj reveal reveal-d3" href="/recipes/" hreflang="ko" style="--proj-accent-text:var(--accent)">
+        <div class="proj-media" aria-hidden="true">
+          <img src="/img/proj-recipes.jpg" alt="" width="640" height="360" loading="lazy" decoding="async" />
+        </div>
+        <div class="proj-meta">
+          <span class="proj-tag">Free</span>
+          <span>2026</span>
+        </div>
+        <div class="proj-head">
+          <span class="proj-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 12h16a8 8 0 0 1-16 0z" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8c0-1 1-1.5 1-2.5M13 8c0-1 1-1.5 1-2.5" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+          <div class="proj-name">300 Home-Cooked Recipes · Our Family Table</div>
+        </div>
+        <div class="proj-desc">300 Korean home dishes — rice, soups, stews and sides. Portions and a shopping list are worked out for your family size and budget.</div>
         <span class="proj-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       </a>
     </div>

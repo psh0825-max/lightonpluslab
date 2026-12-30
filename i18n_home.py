@@ -206,6 +206,16 @@ T = {
         "AI OCR that files expenses from one photo — nine categories and a monthly report.",
         "写真1枚で経費を自動管理する AI OCR — 9カテゴリ分類と月次レポート。",
         "一张照片自动管理开支的 AI OCR — 九类归档与月度报表。"),
+    "집수리 DIY 규격 판정기": ("Home DIY Fit Checker", "DIY 規格チェッカー", "家居 DIY 规格判定器"),
+    "싱크대 수전·배수 트랩·창틀 모헤어·배수구 거름망. 실측 치수만 넣으면 규격 호환성과 함께 사야 할 부속을 판정합니다.": (
+        "Sink faucet, drain trap, window mohair strip and drain strainer. Enter the measurements you take and it tells you whether the part fits and which accessories to buy.",
+        "シンクの水栓・排水トラップ・窓のモヘア・排水口のゴミ受け。実測値を入れるだけで規格の互換性と買うべき部品を判定します。",
+        "水槽水龙头、排水存水弯、窗框毛条、排水口滤网。只需输入实测尺寸，即可判定规格是否兼容以及需要购买的配件。"),
+    "집밥 레시피 300가지 · 우리집 식탁": ("300 Home-Cooked Recipes · Our Family Table", "家庭料理レシピ300・わが家の食卓", "家常菜谱300道 · 我家餐桌"),
+    "밥·국·찌개·반찬 300가지 한국 가정식. 가족 인원과 예산에 맞춘 재료 분량과 장보기 목록을 자동으로 계산합니다.": (
+        "300 Korean home dishes — rice, soups, stews and sides. Portions and a shopping list are worked out for your family size and budget.",
+        "ごはん・スープ・チゲ・おかず300品の韓国家庭料理。家族の人数と予算に合わせた材料の分量と買い物リストを自動で計算します。",
+        "米饭、汤、炖菜、小菜等300道韩国家常菜。按家庭人数与预算自动计算材料分量和采购清单。"),
     "도시를 삼키며 커지는 구멍. 무한 모드와 2분 러시 — 설치 없이 브라우저에서 바로 플레이.": (
         "A hole that swallows the city and grows. Endless mode and a two-minute rush — plays in the browser.",
         "街を飲み込みながら大きくなる穴。無限モードと2分ラッシュ — ブラウザですぐ。",
