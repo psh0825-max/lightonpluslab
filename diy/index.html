@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>싱크대 수전 교체 호환성·필요 부속 판정기 | 벽붙이·원홀 치수 체크 (2026)</title>
+<meta name="description" content="싱크대 수전을 셀프 교체하기 전에 벽붙이·원홀 설치 방식과 배관 간격·소켓 깊이·상판 두께·구멍 지름·뒤 벽 여유·호스 거리만 넣으면 그대로 교체 가능한지, 편심엘보·연장 니플·변환 어댑터·호스 중 무엇을 함께 사야 하는지 판정합니다. 배수 트랩·유가 규격 판정도 함께 제공합니다.">
+<meta name="keywords" content="싱크대 수전 교체, 벽붙이 수전, 원홀 수전, 편심엘보 15A, 편심 조정 범위, 연장 니플 15A, 긴 편심엘보 40mm, 수전 호스 길이, 3/8 1/2 어댑터, 수전 교체 부속, 배수 트랩 규격, PVC P트랩 50A">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0f2a4a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="싱크대 수전 교체 호환성·필요 부속 판정기">
+<meta property="og:description" content="벽붙이·원홀 설치 방식과 실측 치수만 넣으면 교체 가능 여부와 함께 사야 할 부속을 알려드립니다.">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://lightonpluslab.com/diy/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a4a'/%3E%3Cpath d='M32 12c0 0-13 15-13 25a13 13 0 0 0 26 0c0-10-13-25-13-25z' fill='%2359c2f5'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f2f5f9;
+  --card:#ffffff;
+  --ink:#0d1b2a;
+  --ink2:#27384d;
+  --muted:#5b6b80;
+  --line:#dbe3ee;
+  --line2:#edf1f6;
+  --primary:#0f2a4a;
+  --primary2:#1b4b7a;
+  --accent:#1d4ed8;
+  --accent-soft:#e8f0ff;
+  --ok:#0b6b43;
+  --ok-soft:#e1f5ea;
+  --ok-line:#a8dcc1;
+  --warn:#9a5b04;
+  --warn-soft:#fff4d9;
+  --warn-line:#f0d083;
+  --danger:#b3261e;
+  --danger-soft:#fde8e6;
+  --danger-line:#f0b5b0;
+  --info:#1e4f9c;
+  --info-soft:#e9f1fe;
+  --info-line:#bcd2f6;
+  --radius:16px;
+  --radius-s:11px;
+  --shadow:0 1px 2px rgba(15,23,42,.05), 0 10px 26px rgba(15,23,42,.06);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:16px;
+  line-height:1.6;
+  padding-bottom:calc(28px + env(safe-area-inset-bottom,0px));
+}
+button{font-family:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+
+/* 대가성 문구 — 페이지 첫 부분 고정, 본문보다 크고 다른 색 */
+.disclosure{
+  position:sticky;top:0;z-index:60;
+  background:#fff4d9;border-bottom:2px solid #e9a23b;
+  color:#7a2e00;font-size:15px;font-weight:800;letter-spacing:-.01em;
+  padding:10px 16px;text-align:center;line-height:1.45;
+  box-shadow:0 2px 6px rgba(15,23,42,.08);
+}
+.disclosure .mark{display:inline-block;background:#c2410c;color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;font-size:12.5px;vertical-align:1px}
+
+header.hero{
+  background:linear-gradient(160deg,#0f2a4a 0%,#1b4b7a 100%);
+  color:#fff;padding:26px 0 0;
+}
+header.hero .brand{font-size:12.5px;letter-spacing:.04em;color:#bcd6f0;font-weight:700}
+header.hero h1{font-size:26px;line-height:1.3;margin:8px 0 8px;letter-spacing:-.02em}
+header.hero .sub{margin:0;color:#d7e6f7;font-size:14.5px;max-width:720px}
+.tabs{display:flex;gap:8px;margin-top:18px}
+.tab{
+  flex:1;border:0;border-radius:12px 12px 0 0;padding:12px 10px;cursor:pointer;
+  background:rgba(255,255,255,.14);color:#dceaf8;font-weight:700;font-size:14.5px;
+  border-bottom:3px solid transparent;
+}
+.tab.active{background:var(--bg);color:var(--primary);border-bottom-color:#f59e0b}
+
+main{padding-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;margin:0 0 14px}
+.card h2{font-size:18px;margin:0 0 4px;letter-spacing:-.01em}
+.card h4{font-size:15px;margin:18px 0 8px}
+.card .hint{margin:0 0 12px;color:var(--muted);font-size:13.5px}
+.step-no{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--primary);color:#fff;font-size:13px;font-weight:800;margin-right:6px;vertical-align:1px}
+.ad-slot{min-height:0;margin:0 0 14px}
+.disc-inline{background:#fff4d9;border:1px solid #e9a23b;border-radius:10px;padding:9px 12px;color:#7a2e00;font-weight:800;font-size:13.5px;line-height:1.5;margin:0 0 12px}
+.ad-slot:empty{display:none}
+
+/* 설치 방식 카드 */
+.mount-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.mount-card{
+  text-align:left;background:#f8fafc;border:2px solid var(--line);border-radius:var(--radius-s);
+  padding:12px 13px;cursor:pointer;display:flex;gap:11px;align-items:flex-start;transition:.12s;
+}
+.mount-card:hover{border-color:#9fb6d0}
+.mount-card.active{border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 3px rgba(29,78,216,.12)}
+.mount-card .ico{flex:0 0 46px;width:46px;height:46px;border-radius:10px;background:#0f2a4a;display:flex;align-items:center;justify-content:center}
+.mount-card .ico svg{width:32px;height:32px}
+.mount-card b{display:block;font-size:15px;line-height:1.35}
+.mount-card span{display:block;font-size:12.5px;color:var(--muted);line-height:1.45;margin-top:2px}
+
+/* 판독 도우미 */
+.quiz{background:#f8fafc;border:1px dashed #b8c7da;border-radius:var(--radius-s);padding:13px;margin-top:12px}
+.quiz h5{margin:0 0 6px;font-size:14px}
+.quiz .q{margin:8px 0 4px;font-size:13.5px;font-weight:700;color:var(--ink2)}
+.quiz label{display:block;font-size:13.5px;padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:#fff;margin:5px 0;cursor:pointer}
+.quiz label:has(input:checked){border-color:var(--accent);background:var(--accent-soft);font-weight:700}
+.quiz .btn-row{margin-top:8px}
+
+/* 입력 필드 */
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 16px}
+.field label.lb{display:block;font-size:13.5px;font-weight:700;color:var(--ink2);margin-bottom:4px}
+.field .unit{font-size:12px;color:var(--muted);font-weight:600}
+.field input[type=number],.field select{
+  width:100%;padding:10px 11px;border:1.5px solid #c4d0e0;border-radius:10px;font-size:16px;font-weight:700;color:var(--ink);background:#fff;
+}
+.field input[type=number]:focus,.field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(29,78,216,.14)}
+.field .help{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.4}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip-btn{border:1px solid #c4d0e0;background:#fff;border-radius:999px;padding:4px 10px;font-size:12.5px;cursor:pointer;color:var(--ink2);font-weight:600}
+.chip-btn:hover{background:var(--accent-soft);border-color:var(--accent)}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{display:flex;align-items:center;gap:6px;border:1.5px solid #c4d0e0;border-radius:10px;padding:8px 11px;font-size:13.5px;font-weight:700;cursor:pointer;background:#fff}
+.seg label:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}
+.chk{display:flex;align-items:flex-start;gap:8px;font-size:13.5px;font-weight:600;color:var(--ink2);margin:6px 0;cursor:pointer}
+details.adv{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+details.adv summary{cursor:pointer;font-size:13px;font-weight:700;color:var(--primary2)}
+details.adv .grid2{margin-top:10px}
+.panel{display:none}
+.panel.show{display:block}
+
+/* 결과 */
+.verdict{border-radius:14px;padding:14px 15px;margin-bottom:12px;border:2px solid var(--line);background:#f8fafc}
+.verdict .badge{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.verdict h3{margin:0 0 4px;font-size:19px;line-height:1.35;letter-spacing:-.01em}
+.verdict p{margin:0;font-size:13.5px;color:var(--muted)}
+.verdict-ok{background:var(--ok-soft);border-color:var(--ok-line)}
+.verdict-ok .badge{background:var(--ok);color:#fff}
+.verdict-parts{background:var(--warn-soft);border-color:var(--warn-line)}
+.verdict-parts .badge{background:var(--warn);color:#fff}
+.verdict-check{background:var(--info-soft);border-color:var(--info-line)}
+.verdict-check .badge{background:var(--info);color:#fff}
+.verdict-difficult{background:var(--danger-soft);border-color:var(--danger-line)}
+.verdict-difficult .badge{background:var(--danger);color:#fff}
+
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0 4px}
+.spec-grid .s{background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.spec-grid .s .k{display:block;font-size:11.5px;color:var(--muted);font-weight:700}
+.spec-grid .s .v{display:block;font-size:15.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+
+.part-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.part{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff}
+.part.need{border-color:var(--warn-line);background:#fffaf0}
+.part.none{opacity:.62;background:#f8fafc}
+.part .row1{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.part .nm{font-weight:800;font-size:14.5px}
+.part .qty{font-size:12.5px;color:var(--muted);font-weight:700}
+.chip{font-size:11.5px;font-weight:800;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.chip-need{background:var(--warn);color:#fff}
+.chip-check{background:var(--info-soft);color:var(--info);border:1px solid var(--info-line)}
+.chip-none{background:#e8edf3;color:var(--muted)}
+.part .p-note{margin:5px 0 0;font-size:12.8px;color:var(--ink2);line-height:1.5}
+.part .buy{margin-top:8px}
+.buy{
+  display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  background:var(--accent);color:#fff;font-weight:800;font-size:13px;
+  padding:7px 12px;border-radius:9px;border:0;cursor:pointer;
+}
+.buy:hover{background:#173fb3}
+.buy .tag{background:rgba(255,255,255,.22);border-radius:5px;padding:1px 6px;font-size:10.5px;font-weight:700}
+.buy.plain{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+.buy.plain .tag{background:var(--accent-soft);color:var(--accent)}
+.buy small{font-weight:600;opacity:.85}
+
+.warn-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.warn-list li{font-size:13.3px;line-height:1.5;padding:8px 11px;border-radius:10px;border-left:4px solid var(--line);background:#f8fafc}
+.warn-list li.danger{border-left-color:var(--danger);background:var(--danger-soft);color:#7a1a15;font-weight:700}
+.warn-list li.warn{border-left-color:#d98a00;background:var(--warn-soft);color:#6e4000}
+.warn-list li.info{border-left-color:var(--info);background:var(--info-soft);color:#1b3f7e}
+.warn-list li.ok{border-left-color:var(--ok);background:var(--ok-soft);color:#0b4f33}
+
+details.more{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:10px;background:#fbfcfe}
+details.more summary{cursor:pointer;font-weight:800;font-size:13.5px;color:var(--primary)}
+details.more ul,details.more ol{margin:8px 0 0;padding-left:20px;font-size:13.3px;color:var(--ink2);line-height:1.6}
+.btn-copy{margin-top:12px;border:1.5px solid var(--primary2);background:#fff;color:var(--primary2);font-weight:800;font-size:13.5px;border-radius:10px;padding:9px 14px;cursor:pointer}
+.btn-copy:hover{background:var(--accent-soft)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#0f2a4a;color:#fff;font-size:13.5px;font-weight:700;padding:9px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:.2s;z-index:90}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.placeholder{background:#f8fafc;border:1.5px dashed #b8c7da;border-radius:12px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+/* FAQ·기준 */
+.faq details{border-bottom:1px solid var(--line2);padding:9px 0}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;font-weight:700;font-size:14px;color:var(--ink)}
+.faq p{margin:7px 0 0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+.table-wrap{overflow-x:auto}
+table.ref{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;min-width:520px}
+table.ref th,table.ref td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+table.ref th{background:#f1f5fa;font-weight:800;color:var(--ink2)}
+footer.foot{color:var(--muted);font-size:12.5px;line-height:1.7;padding:6px 2px 24px}
+footer.foot .disc-mini{background:#fff4d9;border:1px solid #e9a23b;color:#7a2e00;font-weight:800;border-radius:10px;padding:9px 12px;margin-bottom:10px;font-size:13px}
+
+@media (max-width:720px){
+  header.hero h1{font-size:21.5px}
+  header.hero .sub{font-size:13.5px}
+  .mount-grid{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .spec-grid{grid-template-columns:repeat(2,1fr)}
+  .card{padding:15px 13px}
+  .disclosure{font-size:13.5px;padding:9px 10px}
+}
+@media print{
+  .disclosure,.tabs,.ad-slot,.btn-copy,.buy{display:none !important}
+  body{background:#fff}
+  .card{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<!-- ▼ 대가성 문구: 페이지 첫 부분 고정 (쿠팡 파트너스 필수 표기) -->
+<div class="disclosure" id="disclosure" role="note">
+  <span class="mark">광고</span><span id="disclosure-text">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">라이트온플러스랩 · 집수리 체크</div>
+    <h1>싱크대 수전 교체, 우리 집은 뭐 사야 할까?</h1>
+    <p class="sub">설치 방식(벽붙이·원홀)과 실측 치수 몇 개만 넣으면 그대로 교체 가능한지, 편심엘보·연장 니플·어댑터·호스 중 무엇을 함께 사야 하는지 판정합니다. 배수 트랩·유가 규격 판정도 함께 제공합니다.</p>
+    <div class="tabs" role="tablist">
+      <button id="tab-btn-1" class="tab active" role="tab" aria-selected="true">① 수전 교체 판정</button>
+      <button id="tab-btn-2" class="tab" role="tab" aria-selected="false">② 배수 트랩·유가 판정</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- AD_SLOT_TOP -->
+  <div id="ad-slot-top" class="ad-slot"></div>
+
+  <!-- ================= TAB 1 : 수전 교체 판정 ================= -->
+  <section id="tab-1">
+    <div class="disc-inline" id="disclosure-inline" role="note">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+
+    <div class="card" id="step-mount">
+      <h2><span class="step-no">1</span>지금 수전은 어떤 방식인가요?</h2>
+      <p class="hint">가장 먼저 설치 방식이 같아야 새 수전이 들어갑니다. 헷갈리면 아래 '모르겠다'를 골라 3가지만 확인해 보세요.</p>
+      <div class="mount-grid" id="mount-grid">
+        <button type="button" class="mount-card" data-mount="wall" id="mount-wall">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="6" width="6" height="36" fill="#8fb3d9"/><path d="M10 18h8a6 6 0 0 1 6 6v2h8v8H16a6 6 0 0 1-6-6z" fill="#59c2f5"/><path d="M10 30h8" stroke="#0f2a4a" stroke-width="2"/><circle cx="34" cy="34" r="3" fill="#f7c948"/></svg>
+          </span>
+          <span><b>벽붙이 (벽수전)</b><span>벽 타일에서 냉·온수 배관 2개가 나오고, 수전 몸통이 벽에 붙어 있다.</span></span>
+        </button>
+        <button type="button" class="mount-card" data-mount="single" id="mount-single">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="30" width="40" height="6" fill="#8fb3d9"/><path d="M24 30V14a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v4h-4v-4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16z" fill="#59c2f5"/><path d="M20 36v6M28 36v6" stroke="#0f2a4a" stroke-width="2.4"/></svg>
+          </span>
+          <span><b>원홀 (상판형)</b><span>싱크대 상판 구멍 하나로 수전이 꽂혀 있고, 하부장 안에서 호스 2개가 내려온다.</span></span>
+        </button>
+        <button type="button" class="mount-card" data-mount="two" id="mount-two">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="30" width="40" height="6" fill="#8fb3d9"/><path d="M14 30V18a4 4 0 0 1 4-4" stroke="#59c2f5" stroke-width="4"/><path d="M34 30V18a4 4 0 0 0-4-4" stroke="#59c2f5" stroke-width="4"/><path d="M14 36v6M34 36v6" stroke="#0f2a4a" stroke-width="2.4"/></svg>
+          </span>
+          <span><b>투홀 (대붙이)</b><span>상판에 구멍이 두 개이고, 온·냉수 손잡이가 따로 떨어져 있다.</span></span>
+        </button>
+        <button type="button" class="mount-card" data-mount="unknown" id="mount-unknown">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="15" stroke="#59c2f5" stroke-width="4"/><path d="M18.5 19a5.5 5.5 0 1 1 8 4.8c-1.6.9-2.5 1.8-2.5 3.7" stroke="#59c2f5" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="33" r="2.2" fill="#f7c948"/></svg>
+          </span>
+          <span><b>모르겠다</b><span>하부장 문을 열고 3가지만 확인하면 바로 갈립니다.</span></span>
+        </button>
+      </div>
+
+      <div class="quiz" id="quiz" hidden>
+        <h5>판독 도우미 — 하부장을 연 상태에서 확인하세요</h5>
+        <div class="q">Q1. 수전 몸통은 어디에 붙어 있나요?</div>
+        <label><input type="radio" name="q-shape" value="wall"> 벽 타일에서 쇠 배관(편심) 2개가 나와 몸통이 벽에 붙어 있다</label>
+        <label><input type="radio" name="q-shape" value="single"> 싱크대 상판 위로 수전이 솟아 있고, 아래로 유연한 호스가 내려간다</label>
+        <label><input type="radio" name="q-shape" value="two"> 상판에 손잡이 또는 구멍이 좌우로 두 개 떨어져 있다</label>
+        <label><input type="radio" name="q-shape" value="unknown"> 잘 모르겠다</label>
+        <div class="q">Q2. 하부장 안에서 수전 쪽으로 내려오는 호스가 있나요?</div>
+        <label><input type="radio" name="q-hose" value="yes"> 네, 호스 2개가 내려와 앵글밸브(작은 밸브)에 연결돼 있다</label>
+        <label><input type="radio" name="q-hose" value="one"> 구멍은 2개인데 호스는 한 곳에만 들어가 있다 (두 번째는 정수기 코크·세제통)</label>
+        <label><input type="radio" name="q-hose" value="no"> 아니요, 벽에서 나온 배관에 수전이 바로 붙어 있다</label>
+        <label><input type="radio" name="q-hose" value="unknown"> 못 찾겠다</label>
+        <div class="btn-row"><button type="button" class="buy" id="quiz-run">판독하기</button> <span id="quiz-result" class="hint" style="display:inline;margin-left:6px"></span></div>
+      </div>
+    </div>
+
+    <div class="card" id="step-dims">
+      <h2><span class="step-no">2</span>실측 치수를 넣어 주세요</h2>
+      <p class="hint">숫자는 제품 상세가 아니라 <b>우리 집에 지금 뚫려 있는 배관·상판을 직접 잰 값</b>입니다. 모르면 비워 두세요 — 기본값으로 계산합니다.</p>
+
+      <!-- 벽붙이 -->
+      <div class="panel" id="panel-wall">
+        <div class="grid2">
+          <div class="field">
+            <label class="lb" for="w-gap">냉·온수 배관 중심 간격 <span class="unit">mm</span></label>
+            <input type="number" id="w-gap" value="150" min="60" max="400" step="1" inputmode="numeric">
+            <div class="chips" data-chips="w-gap"><button type="button" class="chip-btn" data-v="150">표준 150</button><button type="button" class="chip-btn" data-v="140">140</button><button type="button" class="chip-btn" data-v="160">160</button><button type="button" class="chip-btn" data-v="170">170</button></div>
+            <div class="help">기존 수전을 뗀 뒤 두 배관 구멍의 <b>중심에서 중심</b>까지. 왼쪽 구멍 왼끝~오른쪽 구멍 왼끝이 같은 값입니다.</div>
+          </div>
+          <div class="field">
+            <label class="lb" for="w-depth">소켓이 타일면보다 안쪽으로 들어간 깊이 <span class="unit">mm</span></label>
+            <input type="number" id="w-depth" value="0" min="0" max="120" step="1" inputmode="numeric">
+            <div class="chips" data-chips="w-depth"><button type="button" class="chip-btn" data-v="0">거의 같음(0)</button><button type="button" class="chip-btn" data-v="10">10</button><button type="button" class="chip-btn" data-v="20">20</button><button type="button" class="chip-btn" data-v="30">30</button></div>
+            <div class="help">타일을 덧댄 집은 배관 나사면이 타일보다 2~3cm 안쪽에 묻혀 있는 경우가 있습니다.</div>
+          </div>
+        </div>
+        <div class="field" style="margin-top:12px">
+          <label class="lb">새 수전의 편심엘보는 어떻게 할까요?</label>
+          <div class="seg">
+            <label><input type="radio" name="w-mode" id="w-mode-new" value="new" checked> 새 수전에 들어 있는 기본 편심 사용</label>
+            <label><input type="radio" name="w-mode" id="w-mode-keep" value="keep"> 기존 편심은 그대로 두고 몸통만 교체</label>
+          </div>
+        </div>
+        <details class="adv">
+          <summary>새로 살 수전의 편심 조정 범위를 알고 있다면 (대부분 130~170mm)</summary>
+          <div class="grid2">
+            <div class="field"><label class="lb" for="w-adj-min">조정 범위 최소 <span class="unit">mm</span></label><input type="number" id="w-adj-min" value="130" min="100" max="250" step="1" inputmode="numeric"></div>
+            <div class="field"><label class="lb" for="w-adj-max">조정 범위 최대 <span class="unit">mm</span></label><input type="number" id="w-adj-max" value="170" min="100" max="300" step="1" inputmode="numeric"></div>
+          </div>
+          <div class="help" style="margin-top:6px">제품 상세의 '편심 조정 범위' 값을 넣으면 그 값으로 판정합니다. 모르면 130~170 그대로 두세요.</div>
+        </details>
+      </div>
+
+      <!-- 원홀 -->
+      <div class="panel" id="panel-single">
+        <div class="grid2">
+          <div class="field">
+            <label class="lb" for="s-hole">상판 구멍 지름 <span class="unit">mm</span></label>
+            <input type="number" id="s-hole" value="35" min="10" max="80" step="1" inputmode="numeric">
+            <div class="chips" data-chips="s-hole"><button type="button" class="chip-btn" data-v="35">35 (표준)</button><button type="button" class="chip-btn" data-v="32">32</button><button type="button" class="chip-btn" data-v="38">38</button></div>
+          </div>
+          <div class="field">
+            <label class="lb" for="s-deck">상판 두께 <span class="unit">mm</span></label>
+            <input type="number" id="s-deck" value="20" min="0" max="150" step="1" inputmode="numeric">
+            <div class="chips" data-chips="s-deck"><button type="button" class="chip-btn" data-v="3">스테인리스 3</button><button type="button" class="chip-btn" data-v="20">20</button><button type="button" class="chip-btn" data-v="40">40</button><button type="button" class="chip-btn" data-v="50">50</button></div>
+            <div class="help">인조대리석·엔지니어드스톤 상판은 보강 합판까지 더해 40mm를 넘는 경우가 있습니다.</div>
+          </div>
+          <div class="field">
+            <label class="lb" for="s-back">구멍 중심에서 뒤 벽까지 <span class="unit">mm</span></label>
+            <input type="number" id="s-back" value="120" min="0" max="600" step="1" inputmode="numeric">
+            <div class="chips" data-chips="s-back"><button type="button" class="chip-btn" data-v="120">120</button><button type="button" class="chip-btn" data-v="80">80</button><button type="button" class="chip-btn" data-v="60">60</button></div>
+            <div class="help">상단 레버를 뒤로 젖혀 트는 제품은 7~8cm 이하이면 벽에 닿을 수 있습니다.</div>
+          </div>
+          <div class="field">
+            <label class="lb" for="s-hose">앵글밸브 출구 → 수전 본체 연결부 직선 거리 <span class="unit">mm</span></label>
+            <input type="number" id="s-hose" value="400" min="0" max="2500" step="10" inputmode="numeric">
+            <div class="chips" data-chips="s-hose"><button type="button" class="chip-btn" data-v="300">300</button><button type="button" class="chip-btn" data-v="400">400</button><button type="button" class="chip-btn" data-v="600">600</button><button type="button" class="chip-btn" data-v="800">800</button></div>
+            <div class="help">줄자로 두 지점 사이를 직선으로 잰 거리. 호스는 이 거리보다 5~15cm 길게가 적정합니다.</div>
+          </div>
+          <div class="field">
+            <label class="lb" for="s-nut">새 수전 급수호스 끝 너트 규격</label>
+            <select id="s-nut">
+              <option value="half" selected>1/2인치 (국내 표준 · 15A)</option>
+              <option value="three_eighth">3/8인치 (수입·직구 수전에서 흔함)</option>
+              <option value="unknown">모르겠다</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="lb" for="s-lever">레버(손잡이) 위치</label>
+            <select id="s-lever">
+              <option value="unknown" selected>모르겠다 / 아직 안 골랐다</option>
+              <option value="top">상단 후방 레버 (뒤로 젖혀 트는 형)</option>
+              <option value="side">측면 레버 (싱글 레버)</option>
+            </select>
+          </div>
+        </div>
+        <label class="chk" style="margin-top:10px"><input type="checkbox" id="s-branch"> 하부장에 정수기 분기 티(또는 세제 디스펜서 분기)가 있다</label>
+        <label class="chk"><input type="checkbox" id="s-pullout"> 풀아웃(당겨 쓰는) 수전을 고를 예정이다</label>
+      </div>
+
+      <!-- 투홀 -->
+      <div class="panel" id="panel-two">
+        <div class="field">
+          <label class="lb" for="t-two-gap">두 구멍(손잡이) 중심 간격 <span class="unit">mm (선택)</span></label>
+          <input type="number" id="t-two-gap" value="" min="0" max="500" step="1" inputmode="numeric" placeholder="예: 150">
+          <div class="help">투홀(대붙이) 수전은 구멍 간격·손잡이 위치·급수 연결이 모델마다 달라, <b>같은 방식·같은 간격</b> 제품만 그대로 교체할 수 있습니다.</div>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-unknown">
+        <div class="placeholder">위에서 <b>'모르겠다'</b>를 고르면 판독 도우미가 열립니다. 하부장을 열고 Q1·Q2만 보고 <b>판독하기</b>를 눌러 주세요.</div>
+      </div>
+    </div>
+
+    <div class="card" id="step-result">
+      <h2><span class="step-no">3</span>판정 결과</h2>
+      <div id="result" aria-live="polite"></div>
+    </div>
+
+    <div class="card faq" id="faq-1">
+      <h2>자주 묻는 질문</h2>
+      <details open><summary>벽붙이와 원홀, 딱 봐서 어떻게 구분하나요?</summary><p>수전 몸통이 벽 타일에 붙어 있고 양옆에 큰 너트(편심)가 보이면 <b>벽붙이</b>입니다. 싱크대 상판 위로 수전이 솟아 있고 하부장 안으로 유연한 호스 두 개가 내려가면 <b>원홀(상판형)</b>입니다. 상판에 구멍이 두 개여도 두 번째가 정수기 코크·세제통이면 수전은 원홀입니다.</p></details>
+      <details><summary>벽붙이 배관 간격이 150mm가 아니면 수전을 못 사나요?</summary><p>아니요. 대부분의 벽붙이 수전은 편심엘보를 돌려 <b>130~170mm</b> 안팎의 간격을 맞출 수 있습니다(제품 상세의 '편심 조정 범위' 확인). 이 범위를 벗어나면(예: 120mm 또는 180mm) 어떤 벽붙이 제품도 그대로는 맞지 않아 배관 위치 수정이나 원홀 전환이 필요합니다.</p></details>
+      <details><summary>편심엘보와 연장 니플은 언제 필요하나요?</summary><p>배관 나사면이 타일면과 거의 같은 높이면 새 수전에 들어 있는 기본 편심(나사 약 25mm)으로 충분합니다. 소켓이 2cm 안팎 더 들어가 있으면 <b>긴 편심엘보(나사 40mm)</b>가, 3.5cm 넘게 들어가 있으면 <b>15A 연장 니플</b>과 깊은 커버가 필요합니다. 너무 길어도 수전이 벽에서 떠 커버가 뜹니다.</p></details>
+      <details><summary>원홀 수전 호스는 몇 cm를 사야 하나요?</summary><p>앵글밸브 출구에서 수전 본체 연결부까지 직선 거리를 잰 뒤 <b>5~15cm 여유</b>를 더한 길이를 고릅니다. 예를 들어 32cm면 40cm, 60cm면 80cm가 적정합니다. 너무 짧으면 팽팽해져 패킹이 비틀리고, 너무 길면 꺾여 수압이 떨어집니다. 새 수전에 호스가 기본 포함인 경우도 많으니 구성품을 먼저 확인하세요.</p></details>
+      <details><summary>상판 구멍은 35mm인데 어떤 수전이 들어가나요?</summary><p>국내 원홀 주방 수전은 대부분 <b>32~38mm</b> 구멍에 맞게 나옵니다. 구멍 지름보다 문제가 되는 건 <b>상판 두께</b>와 <b>뒤 벽 여유</b>입니다. 상판이 40mm를 넘으면 '최대 설치 두께'가 적힌 제품을 골라야 고정볼트가 모자라지 않습니다.</p></details>
+      <details><summary>수전 교체할 때 테프론 테이프는 어디에 감나요?</summary><p>벽 배관처럼 나사산끼리 부딪혀 막는 <b>테이퍼 나사</b>에만 7~10회 감습니다. 앵글밸브 출구·호스 너트·편심과 몸통 사이는 고무 패킹이 눌려 막는 <b>평행나사</b>라 테프론을 감으면 오히려 새기 쉽습니다.</p></details>
+      <details><summary>벽붙이를 원홀로 바꿀 수 있나요?</summary><p>가능하지만 상판 타공(스테인리스는 홀 펀치, 인조대리석·석재는 코어드릴)과 벽 배관에서 앵글밸브로 내리는 배관 작업이 필요해 셀프 교체 범위를 넘습니다. 설비 업체에 맡기세요.</p></details>
+      <details><summary>교체하다 편심이 안 풀리면?</summary><p>오래된 벽붙이 편심은 고착·부식이 흔합니다. 무리하게 비틀면 벽 속 소켓이 부러져 벽 공사로 번질 수 있으니, 기존 편심은 그대로 두고 몸통만 교체하거나 설비 기사를 부르는 편이 안전합니다.</p></details>
+    </div>
+
+    <div class="card" id="refs-1">
+      <h2>판정 기준과 참고 자료</h2>
+      <div class="table-wrap">
+        <table class="ref">
+          <thead><tr><th>항목</th><th>기준값</th><th>비고</th></tr></thead>
+          <tbody>
+            <tr><td>벽붙이 표준 배관 간격</td><td>150mm</td><td>편심엘보 조정 범위는 제품별 130~170mm 안팎 — 상세 표기 우선</td></tr>
+            <tr><td>벽 배관 연결 규격</td><td>15A (1/2인치)</td><td>편심 벽 쪽 1/2인치 수나사 — 국내 공통</td></tr>
+            <tr><td>편심 나사 길이</td><td>기본 약 25mm / 긴 편심 40mm</td><td>제조사(예: 로얄앤컴퍼니) 부품 안내 기준</td></tr>
+            <tr><td>원홀 상판 구멍</td><td>32~38mm (표준 35mm)</td><td>구멍 지름보다 상판 두께·뒤 공간이 실패 원인</td></tr>
+            <tr><td>상판 두께 경고</td><td>40mm 초과</td><td>인조대리석+보강 합판이면 40mm 넘기 쉬움 — 최대 설치 두께 표기 제품</td></tr>
+            <tr><td>레버 뒤 공간</td><td>80mm 미만이면 측면 레버 권장</td><td>상단 후방 레버는 벽 간섭 가능</td></tr>
+            <tr><td>급수 호스 길이</td><td>직선 거리 + 50~150mm</td><td>시판 규격 30·40·50·60·80·100·120·150·200cm</td></tr>
+            <tr><td>앵글밸브 출구·호스 너트</td><td>1/2인치 (15A) 평행나사 · 패킹 밀봉</td><td>3/8인치 수입 수전은 3/8→1/2 어댑터 2개</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:10px">출처: 국내 수전 설치·부속 안내(제조사 설치 안내·배관 부속 자료)와 2026-12 기준 국내 유통품 일반 규격을 정리한 값입니다. 개별 제품의 조정 범위·최대 설치 두께·허용 지름은 <b>제품 상세 표기와 현장 상태가 우선</b>합니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= TAB 2 : 배수 트랩·유가 판정 ================= -->
+  <section id="tab-2" hidden>
+    <div class="card" id="trap-inputs">
+      <h2><span class="step-no">1</span>배수관과 트랩 상태를 넣어 주세요</h2>
+      <p class="hint">싱크대 아래 배수 냄새·막힘이 걱정될 때, PVC 배수관 <b>외경</b>을 재서 호칭(50A·75A·100A)과 트랩 종류(P/S)를 판정합니다.</p>
+      <div class="grid2">
+        <div class="field">
+          <label class="lb" for="t-dir">배수가 빠지는 방향</label>
+          <select id="t-dir">
+            <option value="wall" selected>벽 쪽 배수구로 나간다 → P트랩</option>
+            <option value="floor">바닥 배수구로 내려간다 → S트랩(U트랩)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lb" for="t-fixture">어디의 배수인가요?</label>
+          <select id="t-fixture">
+            <option value="sink" selected>싱크대·싱크볼</option>
+            <option value="basin">세면대</option>
+            <option value="other">그 밖(청소용 싱크·베란다 등)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="lb" for="t-outer">배수관(또는 기존 트랩) <b>바깥지름</b> <span class="unit">mm</span></label>
+          <input type="number" id="t-outer" value="60" min="20" max="200" step="0.5" inputmode="decimal">
+          <div class="chips" data-chips="t-outer"><button type="button" class="chip-btn" data-v="48">48</button><button type="button" class="chip-btn" data-v="60">60</button><button type="button" class="chip-btn" data-v="76">76</button><button type="button" class="chip-btn" data-v="89">89</button><button type="button" class="chip-btn" data-v="114">114</button></div>
+          <div class="help">줄자·캘리퍼스로 관의 <b>겉지름</b>을 잽니다. 호칭 숫자(50·75·100)는 실제 지름이 아닙니다.</div>
+        </div>
+      </div>
+      <label class="chk" style="margin-top:10px"><input type="checkbox" id="t-existing" checked> 기존 트랩이 이미 달려 있다 (교체 예정)</label>
+      <label class="chk"><input type="checkbox" id="t-cleanout"> 배수관에 청소용 마개(유가·소제구)가 있다</label>
+      <label class="chk"><input type="checkbox" id="t-double"> 트랩을 두 개 겹쳐(이중으로) 달 생각이다</label>
+    </div>
+
+    <div class="card">
+      <h2><span class="step-no">2</span>트랩·유가 판정 결과</h2>
+      <div id="trap-result" aria-live="polite"></div>
+    </div>
+
+    <div class="card faq">
+      <h2>배수 트랩 자주 묻는 질문</h2>
+      <details open><summary>50A·75A·100A 호칭은 실제 몇 mm인가요?</summary><p>호칭은 관을 구분하는 <b>이름</b>이고 실제 치수가 아닙니다. PVC 배수관 기준 외경은 <b>50A≈60mm, 75A≈89mm, 100A≈114mm</b>(65A≈76mm, 40A≈48mm)입니다. 내경은 관 두께에 따라 달라 50A가 약 54mm 안팎입니다. 새 트랩을 사면 기존 관의 <b>외경</b>을 재서 호칭을 맞추고, 커플링(소켓)으로 이어 붙입니다.</p></details>
+      <details><summary>P트랩과 S트랩은 어떻게 고르나요?</summary><p>배수가 <b>벽</b>으로 나가면 P트랩, <b>바닥</b>으로 내려가면 S트랩(U트랩)입니다. 트랩의 목적은 한 곳에 물을 고여(봉수) 하수 냄새를 막는 것이며, 봉수 깊이는 보통 50~100mm를 유지하도록 시공합니다.</p></details>
+      <details><summary>트랩을 두 개 달면 냄새가 더 잘 막히나요?</summary><p>아니요. <b>이중 트랩은 금지</b>입니다. 트랩 두 개 사이에 공기층이 생겨 배수할 때 물이 빠지며 봉수가 깨지고 냄새가 오히려 올라옵니다. 냄새 차단은 하나의 트랩에서만 하세요.</p></details>
+      <details><summary>유가(소제구)는 꼭 필요한가요?</summary><p>배수관이 막혔을 때 트랩을 통째로 뜯지 않고 청소할 수 있어 편합니다. 트랩 하류나 배수관 수평 구간에 소제구(유가)가 있거나, 분해형·청소구가 있는 트랩을 고르면 좋습니다.</p></details>
+      <details><summary>PVC 본드는 얼마나 기다려야 하나요?</summary><p>PVC 전용 본드로 접합한 뒤 보통 10~20분은 손대지 말고, 물을 흘려 쓰기 전 충분히 굳히세요(제품 표기 기준 우선). 접합면의 물기·이물질을 닦은 뒤 본드를 고루 발라야 물이 샙니다.</p></details>
+      <details><summary>세면대도 같은 50A 규격인가요?</summary><p>아닙니다. 세면대는 32~40mm 안팎의 팝업 배수·병트랩이 많아 싱크대 50A와 규격이 다릅니다. 이 도구는 PVC 배수 트랩(40~100A) 기준이며, 세면대는 별도 규격을 확인하세요.</p></details>
+    </div>
+
+    <div class="card">
+      <h2>PVC 배수관 호칭별 치수 (참고)</h2>
+      <div class="table-wrap">
+        <table class="ref">
+          <thead><tr><th>호칭</th><th>외경(약)</th><th>내경(약, VG1)</th><th>주로 쓰는 곳</th></tr></thead>
+          <tbody>
+            <tr><td>40A</td><td>48mm</td><td>43mm</td><td>세면대·소형 배수</td></tr>
+            <tr><td>50A</td><td>60mm</td><td>54mm</td><td>싱크대 배수 표준</td></tr>
+            <tr><td>65A</td><td>76mm</td><td>70mm</td><td>배수 수평관 일부</td></tr>
+            <tr><td>75A</td><td>89mm</td><td>82mm</td><td>큰 싱크대·입상관</td></tr>
+            <tr><td>100A</td><td>114mm</td><td>105mm</td><td>주 배수관·오수관</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:10px">출처: 국내 PVC 배관·이음관 제조사 카탈로그(P-TRAP·DV 이음관 치수표, 2026-12 확인) 기준. 주철·스테인리스·PE 관은 규격 체계가 다르므로 이 표를 적용할 수 없습니다.</p>
+    </div>
+  </section>
+
+  <!-- AD_SLOT_BOTTOM -->
+  <div id="ad-slot-bottom" class="ad-slot"></div>
+
+  <footer class="foot">
+    <div class="disc-mini" id="disclosure-foot">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+    <p>이 도구는 국내 유통 수전·배수 부속의 일반 규격을 정리한 <b>참고용 판정기</b>입니다. 실제 설치 가능 여부는 제품 상세 표기·제조사 설치 안내·현장 상태(배관 부식, 벽 속 소켓, 수압 등)가 우선합니다. 가스·전기·배관 본작업이 필요한 경우 전문 설비 기사에게 의뢰하세요.</p>
+    <p>입력한 숫자는 서버로 전송되거나 저장되지 않으며, 이 브라우저 안에서만 계산됩니다. · 라이트온플러스랩</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast">복사되었습니다</div>
+
+<!-- =====================================================================
+     ▼▼▼ 쿠팡 파트너스 설정 — 이 블록만 수정하면 페이지 전체 링크에 반영 ▼▼▼
+     - links: 쿠팡 파트너스 사이트에서 만든 간편링크(link.coupang.com/a/...)를
+              품목 키에 넣으면 그 링크가 우선 사용됩니다. (승인 전에도 수동 생성 가능)
+     - partnerId: 파트너스 ID. searchUrlTemplate 이 있으면 {pid}에 자동 치환됩니다.
+     - searchUrlTemplate: 파트너스 검색 링크 형식이 확인되면 넣으세요.
+              예: "https://link.coupang.com/re/AFFSRP?lptag={pid}&q={query}"
+              비워 두면 링크가 없는 품목은 일반 쿠팡 검색(제휴 아님)으로 연결됩니다.
+     - ⚠ 클릭 수·전환율·상세 매출 등 실적 수치는 페이지에 표시하지 않습니다(운영정책).
+     ===================================================================== -->
+<script id="cp-partners-config">
+window.CP_CONFIG = {
+  enabled: true,
+  partnerId: "",            // 예: "AFA1234567"
+  searchUrlTemplate: "",    // 예: "https://link.coupang.com/re/AFFSRP?lptag={pid}&q={query}"
+  disclosureText: "이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  links: {
+    /* 수전·부속 */
+    faucet_wall: "",
+    faucet_single: "",
+    faucet_two: "",
+    eccentric_elbow: "",
+    long_eccentric: "",
+    extension_nipple: "",
+    coupling_nipple_20a: "",
+    teflon_tape: "",
+    rubber_packing: "",
+    monkey_wrench: "",
+    faucet_wrench: "",
+    silicone: "",
+    adapter_3_8: "",
+    branch_tee: "",
+    hose_30: "",
+    hose_40: "",
+    hose_50: "",
+    hose_60: "",
+    hose_80: "",
+    hose_100: "",
+    hose_long: "",
+    /* 배수 트랩·유가 */
+    pvc_trap_40: "",
+    pvc_trap_50: "",
+    pvc_trap_65: "",
+    pvc_trap_75: "",
+    pvc_trap_100: "",
+    pvc_socket: "",
+    pvc_elbow45: "",
+    pvc_cement: "",
+    pvc_cleanout: "",
+    pvc_rubber_ring: ""
+  },
+  /* 품목별 검색어 기본값 (필요하면 수정) */
+  queries: {
+    faucet_wall: "벽붙이 주방 수전",
+    faucet_single: "원홀 주방 수전",
+    faucet_two: "투홀 대붙이 수전",
+    eccentric_elbow: "편심엘보 15A",
+    long_eccentric: "긴 편심엘보 40mm 15A",
+    extension_nipple: "15A 연장니플",
+    coupling_nipple_20a: "20A 단니플",
+    teflon_tape: "테프론 테이프",
+    rubber_packing: "수전 고무패킹 1/2",
+    monkey_wrench: "몽키스패너",
+    faucet_wrench: "수전 렌치",
+    silicone: "주방 실리콘",
+    adapter_3_8: "3/8 1/2 변환 어댑터",
+    branch_tee: "급수 분기 티 15A",
+    hose_30: "고압호스 1/2 30cm",
+    hose_40: "고압호스 1/2 40cm",
+    hose_50: "고압호스 1/2 50cm",
+    hose_60: "고압호스 1/2 60cm",
+    hose_80: "고압호스 1/2 80cm",
+    hose_100: "고압호스 1/2 100cm",
+    hose_long: "고압호스 1/2 120cm",
+    pvc_trap_40: "PVC P트랩 40A",
+    pvc_trap_50: "PVC P트랩 50A",
+    pvc_trap_65: "PVC P트랩 65A",
+    pvc_trap_75: "PVC P트랩 75A",
+    pvc_trap_100: "PVC P트랩 100A",
+    pvc_socket: "PVC 소켓 50A",
+    pvc_elbow45: "PVC 45도 엘보 50A",
+    pvc_cement: "PVC 본드",
+    pvc_cleanout: "PVC 소제구 50A",
+    pvc_rubber_ring: "PVC 고무링 패킹"
+  }
+};
+</script>
+
+<script id="app-script">
+(function(){
+'use strict';
+
+/* ============================ 공용 유틸 ============================ */
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+function toNum(v, dflt){
+  if (v === '' || v === null || v === undefined) return dflt;
+  var n = Number(v);
+  return isFinite(n) ? n : dflt;
+}
+function clamp(n, lo, hi){ return Math.min(hi, Math.max(lo, n)); }
+function fmtNum(n){ return (Math.round(n * 10) / 10).toLocaleString('ko-KR'); }
+
+/* ============================ 판정 코어 (순수 함수) ============================ */
+var FaucetCore = (function(){
+  var WALL = {
+    stdGap: 150, adjMin: 130, adjMax: 170,
+    depthOkMax: 15, depthLongMax: 35,
+    nippleSizes: [15, 20, 25, 30, 40, 50, 60]
+  };
+  var SINGLE = {
+    holeStd: 35, holeMin: 32, holeMax: 38, holeSoftMin: 30, holeSoftMax: 45,
+    deckOkMax: 40, deckSoftMax: 50,
+    backWallMin: 80,
+    hoseSizes: [300, 400, 500, 600, 800, 1000, 1200, 1500, 2000],
+    slackMin: 50, slackMax: 200
+  };
+  var HOSE_KEY_BY_MM = {300:'hose_30', 400:'hose_40', 500:'hose_50', 600:'hose_60', 800:'hose_80', 1000:'hose_100'};
+
+  var PVC = [
+    {nom:'40A', num:40, od:48, id:43},
+    {nom:'50A', num:50, od:60, id:54},
+    {nom:'65A', num:65, od:76, id:70},
+    {nom:'75A', num:75, od:89, id:82},
+    {nom:'100A', num:100, od:114, id:105}
+  ];
+  var PVC_TOL = 2.5;
+
+  /* ---- 설치 방식 판독 (모르겠음 → Q1·Q2) ---- */
+  function classifyMount(ans){
+    ans = ans || {};
+    var shape = ans.shape || 'unknown', hose = ans.hose || 'unknown';
+    if (shape === 'wall' || shape === 'single' || shape === 'two') {
+      return { mount: shape, reason: 'Q1에서 방식을 직접 선택했습니다.' };
+    }
+    if (hose === 'yes' || hose === 'one') {
+      return { mount: 'single', reason: '하부장 안으로 호스가 내려와 있어 원홀(상판형) 수전입니다.' };
+    }
+    if (hose === 'no') {
+      return { mount: 'wall', reason: '벽에서 나온 배관에 수전이 바로 붙어 있어 벽붙이(벽수전)입니다.' };
+    }
+    return { mount: 'unknown', reason: 'Q1·Q2 중 하나 이상을 확인해 주세요. (하부장을 열어 호스 유무만 봐도 대부분 갈립니다)' };
+  }
+
+  /* ---- 호스 길이 추천 ---- */
+  function recommendHose(distMm, sizes){
+    var d = Math.max(0, toNum(distMm, 400));
+    var arr = sizes || SINGLE.hoseSizes;
+    var needMin = d + SINGLE.slackMin;
+    var pick = null;
+    for (var i = 0; i < arr.length; i++) { if (arr[i] >= needMin) { pick = arr[i]; break; } }
+    if (pick === null) {
+      var last = arr[arr.length - 1];
+      return { lenMm: last, slackMm: last - d, status: 'short' };
+    }
+    var slack = pick - d;
+    return { lenMm: pick, slackMm: slack, status: slack <= SINGLE.slackMax ? 'ok' : 'long' };
+  }
+
+  /* ---- 벽붙이 판정 ---- */
+  function evaluateWall(inp){
+    inp = inp || {};
+    var gap = toNum(inp.gapMm, WALL.stdGap);
+    var depth = toNum(inp.socketDepthMm, 0);
+    var mode = inp.eccentricMode === 'keep' ? 'keep' : 'new';
+    var adjMin = toNum(inp.adjustMin, WALL.adjMin);
+    var adjMax = toNum(inp.adjustMax, WALL.adjMax);
+    if (adjMax < adjMin) { var t = adjMin; adjMin = adjMax; adjMax = t; }
+    var gapOk = gap >= adjMin && gap <= adjMax;
+    var depthTier = depth <= WALL.depthOkMax ? 'ok' : (depth <= WALL.depthLongMax ? 'long' : 'nipple');
+    var nippleLen = null;
+    if (depthTier === 'nipple') {
+      for (var i = 0; i < WALL.nippleSizes.length; i++) { if (WALL.nippleSizes[i] >= depth - 10) { nippleLen = WALL.nippleSizes[i]; break; } }
+      if (nippleLen === null) nippleLen = WALL.nippleSizes[WALL.nippleSizes.length - 1];
+    }
+
+    var verdict, headline;
+    if (!gapOk) {
+      verdict = 'difficult';
+      headline = '배관 간격 ' + fmtNum(gap) + 'mm — 편심 조정 범위(' + fmtNum(adjMin) + '~' + fmtNum(adjMax) + 'mm) 밖이에요';
+    } else if (depthTier === 'nipple') {
+      verdict = 'parts';
+      headline = '소켓이 깊어요 — 15A 연장 니플(' + nippleLen + 'mm 전후)이 필요해요';
+    } else if (depthTier === 'long') {
+      verdict = 'parts';
+      headline = '소켓이 ' + fmtNum(depth) + 'mm 안쪽 — 긴 편심엘보(40mm)가 필요해요';
+    } else if (mode === 'keep') {
+      verdict = 'check';
+      headline = '기존 편심 유지 — 새 몸통 너트 규격만 대조하면 돼요';
+    } else {
+      verdict = 'ok';
+      headline = '기본 구성 그대로 교체 가능한 조건이에요';
+    }
+
+    var parts = [];
+    function addW(id, qty, status, note, q){
+      parts.push({ id: id, qty: qty, status: status, note: note, q: q || null });
+    }
+    addW('faucet_wall', 1, 'need', '벽붙이(벽수전) 전용 수전 — 원홀·투홀 수전은 장착할 수 없습니다.');
+    if (mode === 'new') {
+      if (depthTier === 'ok') {
+        addW('eccentric_elbow', 2, 'check', '새 수전 기본 구성에 편심 2개가 들어 있는지 확인 — 빠지면 15A 편심엘보를 2개 별매하세요.');
+      } else if (depthTier === 'long') {
+        addW('long_eccentric', 2, 'need', '기본 편심(나사 약 25mm)으로는 커버가 뜹니다. 나사 40mm 긴 편심엘보로 교체하세요.');
+        addW('eccentric_elbow', 2, 'none', '긴 편심엘보로 대체합니다.');
+      } else {
+        addW('extension_nipple', 2, 'need', nippleLen + 'mm 전후 15A 연장 니플 2개 + 깊은 커버(플랜지)를 함께 준비하세요.');
+        addW('eccentric_elbow', 2, 'check', '새 수전의 기본 편심은 그대로 쓰고, 그 앞에 연장 니플을 물립니다.');
+      }
+    } else {
+      addW('eccentric_elbow', 2, 'none', '기존 편심을 그대로 사용합니다.');
+      if (depthTier === 'ok') {
+        addW('coupling_nipple_20a', 1, 'check', '기존 편심과 새 몸통의 나사 방식(암/수)이 반대면 20A 단니플로 변환합니다.');
+      } else if (depthTier === 'long') {
+        addW('long_eccentric', 2, 'check', '기존 편심 나사 길이가 소켓 깊이에 못 미치면 긴 편심(40mm)으로 교체해야 합니다.');
+      } else {
+        addW('extension_nipple', 2, 'check', '기존 편심으로 닿지 않으면 ' + nippleLen + 'mm 연장 니플 + 깊은 커버가 필요합니다.');
+      }
+    }
+    addW('teflon_tape', 1, 'need', '벽 배관(테이퍼) 나사에만 7~10회 감으세요. 호스 너트·패킹에는 감지 않습니다.');
+    addW('rubber_packing', 2, 'check', '새 수전 기본 포함 확인 — 편심과 몸통 사이 패킹이 비뚤어지면 바로 샙니다.');
+    addW('monkey_wrench', 1, 'check', '편심·몸통 너트를 풀고 조이는 기본 공구입니다.');
+
+    var warnings = [];
+    function warnW(level, text){ warnings.push({ level: level, text: text }); }
+    if (!gapOk) {
+      warnW('danger', '배관 중심 간격 ' + fmtNum(gap) + 'mm는 일반 편심 조정 범위(' + fmtNum(adjMin) + '~' + fmtNum(adjMax) + 'mm) 밖입니다. 어떤 벽붙이 수전도 그대로는 맞지 않아 배관 위치 수정이나 원홀 전환(타공+앵글밸브)이 필요합니다 — 설비 업체 상담을 권합니다.');
+    } else if (Math.abs(gap - WALL.stdGap) >= 5) {
+      warnW('warn', '표준 150mm에서 ' + (gap > WALL.stdGap ? '+' : '-') + fmtNum(Math.abs(gap - WALL.stdGap)) + 'mm 벗어났습니다. 편심엘보를 돌려 간격에 맞춥니다(대부분 130~170mm 제품).');
+    }
+    if (depthTier === 'long') {
+      warnW('warn', '소켓이 타일면보다 ' + fmtNum(depth) + 'mm 안쪽입니다 — 기본 편심(나사 약 25mm)으로는 커버가 뜹니다. 긴 편심엘보(40mm) 또는 15A 연장 니플을 준비하세요.');
+    } else if (depthTier === 'nipple') {
+      warnW('warn', '소켓 깊이 ' + fmtNum(depth) + 'mm — 15A 연장 니플(약 ' + nippleLen + 'mm) 2개와 깊은 커버가 필요합니다. 니플만큼 수전이 벽에서 떠 커버가 뜨지 않는지 확인하세요.');
+    }
+    if (mode === 'keep' && depthTier !== 'ok') {
+      warnW('warn', '기존 편심을 유지하려면 나사 길이가 소켓 깊이(' + fmtNum(depth) + 'mm)보다 길어야 합니다. 짧으면 긴 편심이나 연장 니플로 교체하세요.');
+    }
+    if (mode === 'keep') {
+      warnW('info', '새 수전 몸통 너트 규격이 기존 편심과 맞는지 구매 전 대조하세요. 브랜드마다 몸통 쪽 나사 규격이 달라, 안 맞으면 편심까지 교체해야 합니다.');
+    }
+    warnW('info', '정면에서 바라봤을 때 왼쪽이 온수(빨강), 오른쪽이 냉수(파랑)입니다.');
+    warnW('info', '단수: 기존 편심 전면의 일자 홈으로 잠그거나, 없으면 계량기 메인 밸브를 잠급니다.');
+    warnW('info', '조임: 손으로 끝까지 조인 뒤 공구로 1/4~1/2바퀴만 더 조입니다. 과조임은 나사산을 망칩니다.');
+    warnW('danger', '편심이 녹슬어 안 풀리면 힘으로 비틀지 말고 기사님을 부르세요. 벽 속 소켓이 부러지면 벽 공사로 번집니다.');
+
+    var buySpecs = [
+      '편심 조정 범위: ' + fmtNum(adjMin) + '~' + fmtNum(adjMax) + 'mm 안에 ' + fmtNum(gap) + 'mm 포함',
+      '편심 나사 길이: 기본 약 25mm / 긴 편심 40mm' + (depthTier === 'nipple' ? ' (+ 연장 니플 ' + nippleLen + 'mm)' : ''),
+      '벽 연결 규격: 15A (1/2인치)',
+      '커버(플랜지) 깊이: 소켓 깊이(' + fmtNum(depth) + 'mm) 이상'
+    ];
+    var howto = [
+      '기존 수전을 떼기 전에 단수(편심 앞 일자 홈 또는 계량기 메인) 후 잔수를 뺍니다.',
+      '벽 배관 나사(테이퍼)에 테프론을 시계 방향으로 7~10회 감고 편심을 끼웁니다.',
+      '수평계로 좌우 편심 높이를 맞추고 커버(왕)를 벽에 바짝 붙입니다.',
+      '몸통 연결 너트 안에 고무 패킹을 넣고 손으로 조인 뒤 공구로 1/4~1/2바퀴만 조입니다.',
+      '밸브를 반 바퀴씩 천천히 열고 편심·너트에 마른 휴지를 감아 5분 뒤 누수를 확인합니다.'
+    ];
+
+    return {
+      mount: 'wall', verdict: verdict, headline: headline,
+      summary: [
+        { k: '배관 간격', v: fmtNum(gap) + ' mm' },
+        { k: '소켓 깊이', v: fmtNum(depth) + ' mm' },
+        { k: '편심', v: mode === 'keep' ? '기존 유지' : (depthTier === 'long' ? '긴 편심(40mm)' : depthTier === 'nipple' ? '연장 니플' : '기본 편심') }
+      ],
+      parts: parts, warnings: warnings, buySpecs: buySpecs, howto: howto,
+      detail: { gapMm: gap, socketDepthMm: depth, depthTier: depthTier, nippleLen: nippleLen, eccentricMode: mode, gapOk: gapOk, adjMin: adjMin, adjMax: adjMax }
+    };
+  }
+
+  /* ---- 원홀 판정 ---- */
+  function evaluateSingle(inp){
+    inp = inp || {};
+    var hole = toNum(inp.holeMm, SINGLE.holeStd);
+    var deck = toNum(inp.deckMm, 20);
+    var back = toNum(inp.backWallMm, 120);
+    var dist = toNum(inp.hoseDistanceMm, 400);
+    var nut = inp.hoseNut || 'half';
+    var lever = inp.lever || 'unknown';
+    var branch = !!inp.hasBranchTee;
+    var pullOut = !!inp.pullOut;
+
+    var holeStatus = (hole >= SINGLE.holeMin && hole <= SINGLE.holeMax) ? 'ok' : ((hole >= SINGLE.holeSoftMin && hole <= SINGLE.holeSoftMax) ? 'warn' : 'danger');
+    var deckStatus = deck <= SINGLE.deckOkMax ? 'ok' : (deck <= SINGLE.deckSoftMax ? 'warn' : 'danger');
+    var backOk = back >= SINGLE.backWallMin;
+    var leverConflict = !backOk && lever === 'top';
+    var hose = recommendHose(dist);
+
+    var verdict;
+    if (holeStatus === 'danger' || deckStatus === 'danger' || leverConflict || hose.status === 'short') verdict = 'check';
+    else if (nut === 'three_eighth') verdict = 'parts';
+    else if (holeStatus === 'warn' || deckStatus === 'warn' || !backOk || nut === 'unknown') verdict = 'check';
+    else verdict = 'ok';
+
+    var headline;
+    if (verdict === 'ok') headline = '기본 구성 그대로 교체 가능한 조건이에요';
+    else if (verdict === 'parts') headline = '3/8인치 수입 수전·호스 — 변환 어댑터 2개가 필요해요';
+    else if (holeStatus === 'danger') headline = '상판 구멍 ' + fmtNum(hole) + 'mm — 부싱·커버 또는 상판 확인이 필요해요';
+    else if (deckStatus === 'danger') headline = '상판 두께 ' + fmtNum(deck) + 'mm — 최대 설치 두께 표기 제품인지 확인하세요';
+    else if (leverConflict) headline = '뒤 벽 여유 ' + fmtNum(back) + 'mm — 상단 후방 레버는 벽에 닿을 수 있어요';
+    else if (hose.status === 'short') headline = '호스 거리 ' + fmtNum(dist) + 'mm — 2m 호스로도 빠듯해요';
+    else if (holeStatus === 'warn') headline = '상판 구멍 ' + fmtNum(hole) + 'mm — 새 수전의 허용 지름을 확인하세요';
+    else if (deckStatus === 'warn') headline = '상판 두께 ' + fmtNum(deck) + 'mm — 최대 설치 두께 표기를 확인하세요';
+    else if (!backOk) headline = '뒤 벽 여유 ' + fmtNum(back) + 'mm — 측면(싱글) 레버형이 안전해요';
+    else headline = '호스 너트 규격 확인 — 국내 표준은 1/2인치예요';
+
+    var parts = [];
+    function addS(id, qty, status, note, q){ parts.push({ id: id, qty: qty, status: status, note: note, q: q || null }); }
+    addS('faucet_single', 1, 'need', '원홀(상판형) 주방 수전 — 상판 구멍 ' + fmtNum(hole) + 'mm·상판 두께 ' + fmtNum(deck) + 'mm를 허용하는 제품인지 상세 표기를 확인하세요.');
+
+    var cm = Math.round(hose.lenMm / 10);
+    var hoseKey = HOSE_KEY_BY_MM[hose.lenMm] || 'hose_long';
+    var hoseNote;
+    if (hose.status === 'ok') hoseNote = '직선거리 ' + fmtNum(dist) + 'mm → 권장 ' + cm + 'cm (여유 ' + fmtNum(hose.slackMm) + 'mm). 새 수전에 호스가 포함됐는지 먼저 확인하고, 미포함이거나 길이가 다르면 별매하세요.';
+    else if (hose.status === 'long') hoseNote = '가장 가까운 규격이 ' + cm + 'cm이지만 여유가 ' + fmtNum(hose.slackMm) + 'mm로 남습니다 — 완만한 곡선으로 정리하세요.';
+    else hoseNote = '가장 긴 2m 호스로도 여유가 ' + fmtNum(hose.slackMm) + 'mm뿐입니다 — 연장 니플·앵글밸브 위치를 확인하세요.';
+    addS(hoseKey, 2, hose.status === 'short' ? 'need' : 'check', hoseNote, '고압호스 1/2 ' + cm + 'cm');
+
+    if (nut === 'three_eighth') addS('adapter_3_8', 2, 'need', '3/8인치 수전 호스 너트를 1/2인치 앵글밸브에 연결하는 변환 어댑터 2개가 필요합니다.');
+    else if (nut === 'unknown') addS('adapter_3_8', 2, 'check', '앵글밸브 출구는 1/2인치가 표준 — 수전 호스 너트가 1/2인치인지 확인하고, 3/8이면 어댑터가 필요합니다.');
+    else addS('adapter_3_8', 2, 'none', '1/2인치 표준 — 변환 어댑터가 필요 없습니다.');
+
+    if (branch) addS('branch_tee', 1, 'check', '정수기 분기 티를 새 수전 연결부로 옮겨 달아야 합니다 — 1/2인치 분기 티인지 확인하세요.');
+    else addS('branch_tee', 1, 'none', '하부장에 정수기 분기 티가 없습니다.');
+
+    addS('rubber_packing', 2, 'check', '새 수전 호스 너트 안에 고무 패킹이 들어 있는지 확인하세요.');
+    addS('teflon_tape', 1, 'none', '원홀은 패킹 밀봉입니다 — 호스 너트와 앵글밸브 출구에 테프론을 감지 않습니다.');
+    addS('faucet_wrench', 1, 'check', '하부 고정너트 공간이 좁으면 수전 렌치가 편합니다(없으면 워터펌프플라이어).');
+    addS('monkey_wrench', 1, 'check', '앵글밸브 너트를 풀고 조이는 기본 공구입니다.');
+
+    var warnings = [];
+    function warnS(level, text){ warnings.push({ level: level, text: text }); }
+    if (holeStatus === 'danger') warnS('danger', '상판 구멍이 ' + fmtNum(hole) + 'mm — 일반 원홀 수전 허용 범위(32~38mm) 밖입니다. 부싱·데크 커버 또는 상판 확인이 필요합니다.');
+    else if (holeStatus === 'warn') warnS('warn', '상판 구멍 ' + fmtNum(hole) + 'mm — 일반 허용(32~38mm) 경계입니다. 새 수전의 허용 구멍 지름을 확인하세요.');
+    if (deckStatus === 'danger') warnS('danger', '상판 두께 ' + fmtNum(deck) + 'mm — 기본 고정볼트가 모자랄 수 있습니다. 최대 설치 두께 50mm 제품 또는 장볼트 별도 확인이 필요하고, 표기가 없는 저가 수전은 피하세요.');
+    else if (deckStatus === 'warn') warnS('warn', '상판 두께 ' + fmtNum(deck) + 'mm — 기본 고정볼트가 짧을 수 있습니다. 제품 상세의 「최대 설치 두께」(보통 40mm 전후) 표기를 확인하세요.');
+    if (leverConflict) warnS('danger', '뒤 벽까지 ' + fmtNum(back) + 'mm뿐인데 상단 후방 레버형을 고르면 온수 쪽으로 돌 때 레버가 벽에 닿을 수 있습니다. 측면(싱글) 레버형으로 바꾸세요.');
+    else if (!backOk) warnS('warn', '뒤 벽까지 ' + fmtNum(back) + 'mm — 상단 후방 레버형은 벽에 닿을 수 있어 측면(싱글) 레버형이 안전합니다.');
+    if (hose.status === 'long') warnS('warn', '직선거리 ' + fmtNum(dist) + 'mm엔 ' + cm + 'cm가 가장 가깝지만 여유가 ' + fmtNum(hose.slackMm) + 'mm로 남습니다 — 남는 길이는 꺾이지 않게 완만하게 정리하세요.');
+    if (hose.status === 'short') warnS('danger', '직선거리 ' + fmtNum(dist) + 'mm — 가장 긴 2m 호스로도 여유가 ' + fmtNum(hose.slackMm) + 'mm뿐입니다. 연장 니플이나 앵글밸브 위치를 확인하세요.');
+    if (nut === 'three_eighth') warnS('warn', '3/8인치 호스 너트(수입·직구 수전 등) — 3/8→1/2 변환 어댑터 2개를 쓰거나 1/2인치 호스로 교체하세요.');
+    if (nut === 'unknown') warnS('info', '국내 앵글밸브 출구는 1/2인치(15A) 평행나사가 표준입니다 — 수전 호스 너트 규격을 확인하세요.');
+    if (branch) warnS('info', '하부장에 정수기 분기 티가 있으면 교체할 때 그대로 옮겨 달아야 합니다 — 1/2인치 분기 티인지 확인하세요.');
+    if (pullOut) warnS('info', '풀아웃(당겨 쓰는) 수전은 하부장에 U자 호스와 무게추가 들어갈 공간이 필요합니다 — 정수기·음식물처리기와 간섭을 확인하세요.');
+    warnS('info', '왼쪽 호스 = 온수(빨강), 오른쪽 호스 = 냉수(파랑).');
+    warnS('info', '호스 너트는 패킹 밀봉입니다 — 테프론을 감지 말고 손으로 조인 뒤 스패너로 반 바퀴만 더 조이세요.');
+    warnS('info', '상판 구멍 주변을 깨끗이 닦고 실리콘으로 마감하면 흔들림과 물 스밈을 줄입니다.');
+
+    var buySpecs = [
+      '최대 설치 두께: 현재 상판 ' + fmtNum(deck) + 'mm 이상',
+      '허용 구멍 지름: 현재 ' + fmtNum(hole) + 'mm 포함 (일반 32~38mm)',
+      '급수호스: ' + cm + 'cm · 1/2인치 너트' + (nut === 'three_eighth' ? ' (또는 3/8→1/2 어댑터)' : ''),
+      '레버: ' + (!backOk ? '뒤 공간이 좁아 측면(싱글) 레버 권장' : (lever === 'top' ? '상단 후방 레버 가능' : '취향대로 — 뒤 공간 ' + fmtNum(back) + 'mm'))
+    ];
+    var howto = [
+      '하부장 안 앵글밸브를 잠그고 수전을 열어 잔수를 뺍니다(양동이·수건 준비).',
+      '앵글밸브와 호스 너트를 풀고, 상판 아래 고정너트를 풀어 위로 수전을 뽑습니다.',
+      '상판 구멍 주변 물때·실리콘 잔재를 닦고 새 수전의 고무 패드·고정판을 끼웁니다.',
+      '호스를 상판 구멍으로 내려 본체를 세우고, 아래에서 고정너트를 조입니다.',
+      '왼쪽 호스는 온수(빨강)·오른쪽은 냉수(파랑) 앵글밸브에 패킹을 넣고 손으로 조인 뒤 반 바퀴만 더 조입니다.',
+      '밸브를 반 바퀴씩 천천히 열어 연결부를 확인하고, 5분 뒤 마른 휴지로 누수를 다시 봅니다.'
+    ];
+
+    return {
+      mount: 'single', verdict: verdict, headline: headline,
+      summary: [
+        { k: '상판 구멍', v: fmtNum(hole) + ' mm' },
+        { k: '상판 두께', v: fmtNum(deck) + ' mm' },
+        { k: '권장 호스', v: cm + ' cm' }
+      ],
+      parts: parts, warnings: warnings, buySpecs: buySpecs, howto: howto,
+      detail: { holeMm: hole, deckMm: deck, backWallMm: back, hoseDistanceMm: dist, hoseNut: nut, lever: lever, hose: hose, holeStatus: holeStatus, deckStatus: deckStatus, backOk: backOk, branch: branch, pullOut: pullOut }
+    };
+  }
+
+  /* ---- 투홀(대붙이) ---- */
+  function evaluateTwo(inp){
+    inp = inp || {};
+    var parts = [
+      { id: 'faucet_two', qty: 1, status: 'need', note: '투홀(대붙이) 방식 — 두 구멍(손잡이) 간격과 급수 연결이 같은 제품만 그대로 교체할 수 있습니다.', q: null },
+      { id: 'rubber_packing', qty: 2, status: 'check', note: '새 수전 기본 포함 확인.', q: null },
+      { id: 'teflon_tape', qty: 1, status: 'check', note: '벽 배관 나사에 연결하는 방식이면 테프론을 사용합니다.', q: null },
+      { id: 'monkey_wrench', qty: 1, status: 'check', note: '너트를 풀고 조이는 기본 공구입니다.', q: null }
+    ];
+    var warnings = [
+      { level: 'info', text: '상판에 구멍이 두 개여도 두 번째가 정수기 코크·세제통이면 수전은 원홀입니다. 하부장에서 호스가 한 구멍에만 들어가는지 확인하세요.' },
+      { level: 'warn', text: '투홀·대붙이를 원홀로 바꾸려면 상판 타공과 앵글밸브 설치가 필요해 셀프 교체 범위를 넘습니다 — 설비 업체 상담을 권합니다.' },
+      { level: 'info', text: '정면에서 왼쪽 온수(빨강), 오른쪽 냉수(파랑).' }
+    ];
+    return {
+      mount: 'two', verdict: 'check',
+      headline: '투홀(대붙이) — 같은 방식·같은 구멍 간격 제품만 그대로 교체할 수 있어요',
+      summary: [
+        { k: '설치 방식', v: '투홀(대붙이)' },
+        { k: '교체 원칙', v: '동일 방식·간격' }
+      ],
+      parts: parts, warnings: warnings,
+      buySpecs: ['구멍 간격(중심~중심): 구매 전 실측', '구멍 지름 2개: 허용 지름 확인', '급수 연결 규격: 1/2인치 여부 확인', '손잡이 개수·위치: 2홀(대붙이) 일치'],
+      howto: ['단수 후 기존 수전의 급수 연결을 풀고 상판 위로 뽑아냅니다.', '새 수전의 구멍 간격이 실측값과 같은지 대고 맞춥니다.', '패킹·고정너트로 고정하고 급수 호스를 연결합니다.', '밸브를 천천히 열어 누수를 확인합니다.'],
+      detail: {}
+    };
+  }
+
+  /* ---- 배수관 호칭 분류 ---- */
+  function classifyDrainNominal(outerMm){
+    var v = toNum(outerMm, NaN);
+    if (!isFinite(v) || v <= 0) return null;
+    var best = null;
+    for (var i = 0; i < PVC.length; i++) {
+      var diff = Math.abs(v - PVC[i].od);
+      if (diff <= PVC_TOL && (!best || diff < best.diff)) best = { row: PVC[i], diff: diff };
+    }
+    return best ? best.row : null;
+  }
+
+  /* ---- 배수 트랩·유가 판정 ---- */
+  function evaluateTrap(inp){
+    inp = inp || {};
+    var dir = inp.direction === 'floor' ? 'floor' : 'wall';
+    var fixture = inp.fixture || 'sink';
+    var outer = toNum(inp.outerMm, 60);
+    var hasExisting = inp.hasExistingTrap !== false;
+    var hasCleanout = !!inp.hasCleanout;
+    var doubleTrap = !!inp.doubleTrap;
+    var row = classifyDrainNominal(outer);
+    var trapType = dir === 'wall' ? 'P트랩' : 'S트랩(U트랩)';
+
+    var verdict;
+    if (doubleTrap) verdict = 'check';
+    else if (!row) verdict = 'check';
+    else if (fixture === 'basin') verdict = 'check';
+    else verdict = 'parts';
+
+    var headline;
+    if (doubleTrap) headline = '이중 트랩은 금지 — 냄새 차단은 한 곳에서만 하세요';
+    else if (!row) headline = '외경 ' + fmtNum(outer) + 'mm — PVC 표준 호칭(40·50·65·75·100A)과 맞지 않아요';
+    else if (fixture === 'basin') headline = '세면대 배수 — 32~40mm 팝업·병트랩 별도 규격이에요';
+    else headline = row.nom + ' PVC 배수관 — ' + trapType + ' 기준으로 부속을 고르세요';
+
+    var parts = [];
+    function addT(id, qty, status, note, q){ parts.push({ id: id, qty: qty, status: status, note: note, q: q || null }); }
+    var nomNum = row ? row.num : 50;
+    var trapKey = 'pvc_trap_' + nomNum;
+    if (row && ['40','50','65','75','100'].indexOf(String(nomNum)) >= 0) {
+      addT(trapKey, 1, fixture === 'basin' ? 'check' : 'need', row.nom + ' ' + trapType + ' 1개 — 외경 ' + row.od + 'mm 기준(호칭은 이름, 실제 내경은 두께에 따라 다름).', 'PVC ' + trapType.replace('S트랩(U트랩)','S트랩') + ' ' + row.nom);
+    } else {
+      addT('pvc_trap_50', 1, 'check', '호칭을 먼저 확정한 뒤 그 호칭의 트랩을 고르세요. 싱크대 표준은 50A입니다.', 'PVC P트랩 50A');
+    }
+    addT('pvc_socket', 2, row ? 'need' : 'check', row ? row.nom + ' 커플링(소켓) — 기존 관과 새 트랩을 이어 붙입니다.' : '기존 관의 호칭을 확인한 뒤 같은 호칭의 소켓을 고르세요.', row ? 'PVC 소켓 ' + row.nom : null);
+    addT('pvc_elbow45', 1, dir === 'wall' ? 'check' : 'none', dir === 'wall' ? '벽 배수로 방향을 바꿀 때 45° 엘보를 씁니다(급격한 90°보다 막힘이 적음).' : '바닥 배수는 엘보 없이 수직으로 떨어뜨립니다.', row ? 'PVC 45도 엘보 ' + row.nom : null);
+    addT('pvc_cement', 1, 'need', 'PVC 전용 본드 — 접합면 물기를 닦고 고루 발라 10~20분 굳히세요.');
+    addT('pvc_cleanout', 1, hasCleanout ? 'none' : 'check', hasCleanout ? '이미 유가(소제구)가 있습니다.' : '막혔을 때 뜯지 않고 청소하려면 소제구(유가)나 분해형 트랩이 편합니다.');
+    addT('pvc_rubber_ring', 1, 'check', '고무링·패킹 포함 여부를 확인하세요(트랩 구성품에 따라 다름).');
+
+    var warnings = [];
+    function warnT(level, text){ warnings.push({ level: level, text: text }); }
+    if (doubleTrap) warnT('danger', '이중 트랩은 금지입니다. 트랩 두 개 사이에 공기가 갇혀 배수 때 봉수가 깨지고 냄새가 오히려 올라옵니다. 트랩은 하나만(냄새 차단은 한 곳에서만) 두세요.');
+    if (!row) warnT('warn', '측정 외경 ' + fmtNum(outer) + 'mm가 PVC 표준 외경(40A≈48 · 50A≈60 · 65A≈76 · 75A≈89 · 100A≈114mm)과 ±' + PVC_TOL + 'mm 이상 차이납니다. 주철·스테인리스·PE 관은 규격이 다르니 관 재질과 외경을 다시 확인하세요.');
+    else warnT('ok', '외경 ' + fmtNum(outer) + 'mm → ' + row.nom + ' (외경 ' + row.od + 'mm, 내경 약 ' + row.id + 'mm). 호칭 숫자는 실제 치수가 아닙니다.');
+    if (fixture === 'basin') warnT('warn', '세면대는 32~40mm의 팝업 배수·병트랩이 많아 싱크대 50A와 규격이 다릅니다. 세면대 전용 규격을 확인하세요.');
+    if (row && fixture !== 'basin' && row.num < 50) warnT('warn', '싱크대 배수는 보통 50A 이상을 씁니다 — 40A 관이면 규격을 다시 확인하세요.');
+    if (hasExisting) warnT('info', '기존 트랩이 있으면 새 트랩을 겹쳐 달지 말고 기존 것을 떼어낸 뒤 하나로 교체하세요.');
+    warnT('info', '트랩의 봉수(고인 물) 깊이는 보통 50~100mm를 유지하도록 시공합니다.');
+    warnT('info', '배수 방향: 벽으로 나가면 P트랩, 바닥으로 내려가면 S트랩(U트랩)입니다.');
+    warnT('info', 'PVC 본드는 접합 후 10~20분 손대지 말고, 물은 충분히 굳힌 뒤 흘려 보내세요(제품 표기 우선).');
+
+    var buySpecs = [
+      '호칭: ' + (row ? row.nom : '외경 재측정 후 확정') + ' 기준',
+      '트랩 종류: ' + trapType + (dir === 'wall' ? ' (벽 배수)' : ' (바닥 배수)'),
+      '봉수 깊이: 50~100mm 유지',
+      '구성: 트랩 + 소켓 2개 + 본드 (+ 소제구·45° 엘보)'
+    ];
+    var howto = [
+      '트랩 아래에 양동이를 받치고 기존 트랩·소켓을 분리합니다.',
+      '기존 관 끝을 깨끗이 닦고 새 소켓에 PVC 본드를 발라 트랩을 잇습니다.',
+      '배수가 벽이면 45° 엘보로 방향을 맞추고, 높이를 맞춰 봉수가 고이도록 합니다.',
+      '10~20분 굳힌 뒤 물을 흘려 누수와 냄새 차단을 확인합니다.'
+    ];
+
+    return {
+      mount: 'trap', verdict: verdict, headline: headline,
+      summary: [
+        { k: '호칭 판정', v: row ? row.nom : '판정 불가' },
+        { k: '트랩 종류', v: trapType },
+        { k: '배수 외경', v: fmtNum(outer) + ' mm' }
+      ],
+      parts: parts, warnings: warnings, buySpecs: buySpecs, howto: howto,
+      detail: { nominal: row ? row.nom : null, trapType: trapType, direction: dir, outerMm: outer }
+    };
+  }
+
+  return {
+    WALL: WALL, SINGLE: SINGLE, PVC: PVC,
+    classifyMount: classifyMount,
+    recommendHose: recommendHose,
+    evaluateWall: evaluateWall,
+    evaluateSingle: evaluateSingle,
+    evaluateTwo: evaluateTwo,
+    classifyDrainNominal: classifyDrainNominal,
+    evaluateTrap: evaluateTrap,
+    cpLink: cpLink
+  };
+})();
+
+/* ============================ 쿠팡 파트너스 링크 ============================ */
+function cpLink(key, q){
+  var cfg = window.CP_CONFIG || {};
+  var links = cfg.links || {};
+  var queries = cfg.queries || {};
+  if (cfg.enabled === false) {
+    return { url: null, sponsored: false, query: q || queries[key] || '' };
+  }
+  var query = q || queries[key] || key;
+  var custom = links[key];
+  if (custom && /^https?:\/\//i.test(custom)) {
+    return { url: custom, sponsored: true, query: query };
+  }
+  var tpl = cfg.searchUrlTemplate || '';
+  if (tpl && (tpl.indexOf('{pid}') === -1 || cfg.partnerId)) {
+    var url = tpl.replace(/\{query\}/g, encodeURIComponent(query)).replace(/\{pid\}/g, encodeURIComponent(cfg.partnerId || ''));
+    return { url: url, sponsored: true, query: query };
+  }
+  return { url: 'https://www.coupang.com/np/search?q=' + encodeURIComponent(query), sponsored: false, query: query };
+}
+
+function buyButton(key, q){
+  var info = cpLink(key, q);
+  if (!info.url) return '';
+  if (info.sponsored) {
+    return '<a class="buy" data-cp-key="' + esc(key) + '" data-sponsored="1" href="' + esc(info.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 <span class="tag">제휴</span></a>';
+  }
+  return '<a class="buy plain" data-cp-key="' + esc(key) + '" data-sponsored="0" href="' + esc(info.url) + '" target="_blank" rel="nofollow noopener">쿠팡에서 보기 <span class="tag">일반 검색</span></a>';
+}
+
+/* ============================ 상태 ============================ */
+var state = {
+  tab: 1,
+  mount: null,
+  wall: { gapMm: 150, socketDepthMm: 0, eccentricMode: 'new', adjustMin: 130, adjustMax: 170 },
+  single: { holeMm: 35, deckMm: 20, backWallMm: 120, hoseDistanceMm: 400, hoseNut: 'half', lever: 'unknown', hasBranchTee: false, pullOut: false },
+  trap: { direction: 'wall', fixture: 'sink', outerMm: 60, hasExistingTrap: true, hasCleanout: false, doubleTrap: false },
+  lastResult: null
+};
+
+var VERDICT_META = {
+  ok: { label: '그대로 교체 가능', sub: '기본 구성으로 진행할 수 있는 조건입니다. 제품 상세 표기만 한 번 더 확인하세요.' },
+  parts: { label: '부속 추가 필요', sub: '아래 "구매 필요" 부속을 수전과 함께 주문하면 한 번에 끝납니다.' },
+  check: { label: '구매 전 확인 필요', sub: '아래 주의 항목을 먼저 확인하고 제품을 고르세요.' },
+  difficult: { label: '혼자 교체 어려움', sub: '부품 문제가 아니라 배관·상판 작업이 필요해 설비 업체 상담을 권합니다.' }
+};
+var STATUS_CHIP = {
+  need: { cls: 'chip-need', txt: '구매 필요' },
+  check: { cls: 'chip-check', txt: '확인' },
+  none: { cls: 'chip-none', txt: '불필요' }
+};
+
+/* ============================ 결과 렌더 ============================ */
+function renderResultHtml(res, prefix){
+  var P = prefix || '';
+  if (!res){
+    return '<div class="placeholder">① 설치 방식을 고르고 치수를 넣으면 여기에 판정 결과와 <b>함께 사야 할 부속 체크리스트</b>가 나옵니다.</div>';
+  }
+  var meta = VERDICT_META[res.verdict];
+  var html = '';
+  html += '<div class="verdict verdict-' + res.verdict + '" id="' + P + 'verdict-box">';
+  html += '<span class="badge" id="' + P + 'verdict-badge">' + esc(meta.label) + '</span>';
+  html += '<h3 id="' + P + 'result-headline">' + esc(res.headline) + '</h3>';
+  html += '<p>' + esc(meta.sub) + '</p>';
+  html += '</div>';
+
+  html += '<div class="spec-grid">';
+  res.summary.forEach(function(s){ html += '<div class="s"><span class="k">' + esc(s.k) + '</span><span class="v">' + esc(s.v) + '</span></div>'; });
+  html += '</div>';
+
+  html += '<h4>함께 사야 할 부속 <span style="font-weight:600;font-size:12px;color:var(--muted)">— 구매 필요 / 확인 / 불필요</span></h4>';
+  html += '<ul class="part-list" id="' + P + 'part-list">';
+  res.parts.forEach(function(p){
+    var chip = STATUS_CHIP[p.status];
+    var q = p.q || null;
+    html += '<li class="part ' + p.status + '" data-part="' + esc(p.id) + '" data-status="' + p.status + '">';
+    html += '<div class="row1"><span class="chip ' + chip.cls + '">' + chip.txt + '</span><span class="nm">' + esc(partLabel(p.id, q)) + '</span><span class="qty">×' + p.qty + '</span></div>';
+    html += '<p class="p-note">' + esc(p.note) + '</p>';
+    html += '<div class="buy-wrap">' + buyButton(p.id, q) + '</div>';
+    html += '</li>';
+  });
+  html += '</ul>';
+
+  html += '<h4>주의해서 볼 점</h4><ul class="warn-list" id="' + P + 'warn-list">';
+  res.warnings.forEach(function(w){ html += '<li class="' + w.level + '">' + esc(w.text) + '</li>'; });
+  html += '</ul>';
+
+  html += '<details class="more" open><summary>제품 상세에서 확인할 숫자</summary><ul>';
+  res.buySpecs.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
+  html += '</ul></details>';
+
+  html += '<details class="more"><summary>작업 순서 (셀프 교체 시)</summary><ol>';
+  res.howto.forEach(function(t){ html += '<li>' + esc(t) + '</li>'; });
+  html += '</ol></details>';
+
+  html += '<button type="button" class="btn-copy" id="' + P + 'copy-result" data-copy="' + (prefix === 'trap-' ? 'trap' : 'main') + '">판정 결과 복사</button>';
+  return html;
+}
+
+/* 품목 표시 이름 (링크 검색어와 별개인 화면용 라벨) */
+var PART_LABELS = {
+  faucet_wall: '벽붙이(벽수전) 주방 수전', faucet_single: '원홀(상판형) 주방 수전', faucet_two: '투홀(대붙이) 수전',
+  eccentric_elbow: '편심엘보 15A', long_eccentric: '긴 편심엘보 40mm', extension_nipple: '15A 연장 니플',
+  coupling_nipple_20a: '20A 단니플(변환용)', teflon_tape: '테프론 테이프', rubber_packing: '고무 패킹 1/2',
+  monkey_wrench: '몽키스패너', faucet_wrench: '수전 렌치(고정너트용)', silicone: '주방용 실리콘',
+  adapter_3_8: '3/8→1/2 변환 어댑터', branch_tee: '급수 분기 티 15A',
+  hose_30: '고압 호스 1/2" 30cm', hose_40: '고압 호스 1/2" 40cm', hose_50: '고압 호스 1/2" 50cm',
+  hose_60: '고압 호스 1/2" 60cm', hose_80: '고압 호스 1/2" 80cm', hose_100: '고압 호스 1/2" 100cm', hose_long: '고압 호스 1/2" (장거리)',
+  pvc_trap_40: 'PVC P트랩 40A', pvc_trap_50: 'PVC P트랩 50A', pvc_trap_65: 'PVC P트랩 65A', pvc_trap_75: 'PVC P트랩 75A', pvc_trap_100: 'PVC P트랩 100A',
+  pvc_socket: 'PVC 커플링(소켓)', pvc_elbow45: 'PVC 45° 엘보', pvc_cement: 'PVC 전용 본드', pvc_cleanout: 'PVC 소제구(유가)', pvc_rubber_ring: 'PVC 고무링·패킹'
+};
+function partLabel(id, dynamicQ){
+  if (id === 'hose_long' && dynamicQ) return dynamicQ.replace('고압호스', '고압 호스');
+  if (id !== 'hose_long' && id.indexOf('hose_') === 0 && dynamicQ) return dynamicQ.replace('고압호스', '고압 호스');
+  if (id.indexOf('pvc_trap_') === 0 && dynamicQ) return dynamicQ;
+  return PART_LABELS[id] || id;
+}
+
+function currentResult(){
+  if (state.mount === 'wall') return FaucetCore.evaluateWall(state.wall);
+  if (state.mount === 'single') return FaucetCore.evaluateSingle(state.single);
+  if (state.mount === 'two') return FaucetCore.evaluateTwo({});
+  return null;
+}
+
+function render(){
+  // 탭
+  $('tab-1').hidden = state.tab !== 1;
+  $('tab-2').hidden = state.tab !== 2;
+  $('tab-btn-1').classList.toggle('active', state.tab === 1);
+  $('tab-btn-2').classList.toggle('active', state.tab === 2);
+  $('tab-btn-1').setAttribute('aria-selected', state.tab === 1 ? 'true' : 'false');
+  $('tab-btn-2').setAttribute('aria-selected', state.tab === 2 ? 'true' : 'false');
+
+  // 설치 방식 카드
+  Array.prototype.forEach.call(document.querySelectorAll('#mount-grid .mount-card'), function(b){
+    b.classList.toggle('active', b.getAttribute('data-mount') === state.mount);
+  });
+  $('quiz').hidden = state.mount !== 'unknown';
+
+  // 패널
+  ['wall','single','two','unknown'].forEach(function(m){
+    var el = $('panel-' + m);
+    if (el) el.classList.toggle('show', state.mount === m);
+  });
+
+  // 결과
+  var res = currentResult();
+  state.lastResult = res;
+  $('result').innerHTML = renderResultHtml(res, '');
+
+  var tres = FaucetCore.evaluateTrap(state.trap);
+  state.lastTrapResult = tres;
+  $('trap-result').innerHTML = renderResultHtml(tres, 'trap-');
+}
+
+/* ============================ DOM → 상태 동기화 ============================ */
+function syncState(){
+  var v;
+  v = $('w-gap').value; if (v !== '') state.wall.gapMm = toNum(v, 150);
+  v = $('w-depth').value; if (v !== '') state.wall.socketDepthMm = toNum(v, 0);
+  state.wall.eccentricMode = $('w-mode-keep').checked ? 'keep' : 'new';
+  v = $('w-adj-min').value; if (v !== '') state.wall.adjustMin = toNum(v, 130);
+  v = $('w-adj-max').value; if (v !== '') state.wall.adjustMax = toNum(v, 170);
+
+  v = $('s-hole').value; if (v !== '') state.single.holeMm = toNum(v, 35);
+  v = $('s-deck').value; if (v !== '') state.single.deckMm = toNum(v, 20);
+  v = $('s-back').value; if (v !== '') state.single.backWallMm = toNum(v, 120);
+  v = $('s-hose').value; if (v !== '') state.single.hoseDistanceMm = toNum(v, 400);
+  state.single.hoseNut = $('s-nut').value;
+  state.single.lever = $('s-lever').value;
+  state.single.hasBranchTee = $('s-branch').checked;
+  state.single.pullOut = $('s-pullout').checked;
+
+  state.trap.direction = $('t-dir').value;
+  state.trap.fixture = $('t-fixture').value;
+  v = $('t-outer').value; if (v !== '') state.trap.outerMm = toNum(v, 60);
+  state.trap.hasExistingTrap = $('t-existing').checked;
+  state.trap.hasCleanout = $('t-cleanout').checked;
+  state.trap.doubleTrap = $('t-double').checked;
+}
+
+/* ============================ 이벤트 ============================ */
+function showToast(msg){
+  var t = $('toast'); t.textContent = msg || '복사되었습니다'; t.classList.add('show');
+  clearTimeout(showToast._tm);
+  showToast._tm = setTimeout(function(){ t.classList.remove('show'); }, 1600);
+}
+
+function copySummary(which){
+  var isTrap = which === 'trap';
+  var res = isTrap ? state.lastTrapResult : state.lastResult;
+  if (!res) return;
+  var lines = [isTrap ? '[배수 트랩·유가 판정]' : '[싱크대 수전 교체 판정]', '판정: ' + VERDICT_META[res.verdict].label + ' — ' + res.headline, ''];
+  lines.push('함께 사야 할 부속:');
+  res.parts.forEach(function(p){
+    lines.push('- [' + STATUS_CHIP[p.status].txt + '] ' + partLabel(p.id, p.q) + ' ×' + p.qty + ' — ' + p.note);
+  });
+  lines.push('', '주의:');
+  res.warnings.forEach(function(w){ lines.push('- ' + w.text); });
+  var text = lines.join('\n');
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(function(){ showToast('판정 결과가 복사되었습니다'); }, function(){ fallbackCopy(text); });
+  } else fallbackCopy(text);
+}
+function fallbackCopy(text){
+  var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); showToast('판정 결과가 복사되었습니다'); } catch(e) { showToast('복사에 실패했습니다'); }
+  document.body.removeChild(ta);
+}
+
+function bindEvents(){
+  // 탭 전환
+  $('tab-btn-1').addEventListener('click', function(){ state.tab = 1; render(); });
+  $('tab-btn-2').addEventListener('click', function(){ state.tab = 2; render(); });
+
+  // 설치 방식 카드
+  $('mount-grid').addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.mount-card') : null;
+    if (!btn) return;
+    state.mount = btn.getAttribute('data-mount');
+    render();
+  });
+
+  // 판독 도우미
+  $('quiz-run').addEventListener('click', function(){
+    var shapeEl = document.querySelector('input[name="q-shape"]:checked');
+    var hoseEl = document.querySelector('input[name="q-hose"]:checked');
+    var out = FaucetCore.classifyMount({ shape: shapeEl ? shapeEl.value : 'unknown', hose: hoseEl ? hoseEl.value : 'unknown' });
+    $('quiz-result').textContent = out.reason;
+    if (out.mount !== 'unknown') { state.mount = out.mount; render(); }
+  });
+
+  // 입력 변경 (숫자·셀렉트·체크박스·라디오)
+  ['tab-1','tab-2'].forEach(function(id){
+    $(id).addEventListener('input', function(){ syncState(); render(); });
+    $(id).addEventListener('change', function(){ syncState(); render(); });
+  });
+
+  // 빠른 값 칩
+  document.addEventListener('click', function(e){
+    var chip = e.target.closest ? e.target.closest('.chip-btn') : null;
+    if (!chip) return;
+    var box = chip.parentElement;
+    var targetId = box.getAttribute('data-chips');
+    var input = $(targetId);
+    if (!input) return;
+    input.value = chip.getAttribute('data-v');
+    syncState(); render();
+  });
+
+  // 결과 복사 (수전·트랩 공용)
+  ['result','trap-result'].forEach(function(id){
+    $(id).addEventListener('click', function(e){
+      var btn = e.target.closest ? e.target.closest('[data-copy]') : null;
+      if (btn) copySummary(btn.getAttribute('data-copy'));
+    });
+  });
+
+  // 대가성 문구 설정 반영
+  var cfg = window.CP_CONFIG || {};
+  if (cfg.disclosureText) {
+    $('disclosure-text').textContent = cfg.disclosureText;
+    $('disclosure-foot').textContent = cfg.disclosureText;
+    $('disclosure-inline').textContent = cfg.disclosureText;
+  }
+}
+
+/* ============================ 시작 ============================ */
+bindEvents();
+syncState();
+render();
+
+/* 테스트·외부 사용을 위한 노출 (읽기 전용 참고용) */
+window.FaucetCore = FaucetCore;
+window.FaucetApp = {
+  state: state,
+  render: render,
+  syncState: syncState,
+  cpLink: cpLink,
+  getResult: function(){ return state.lastResult; },
+  getTrapResult: function(){ return state.lastTrapResult; }
+};
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "싱크대 수전 교체 호환성·필요 부속 판정기",
+      "url": "https://lightonpluslab.com/diy/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "inLanguage": "ko-KR",
+      "description": "벽붙이·원홀 설치 방식과 배관 간격·소켓 깊이·상판 두께·구멍 지름·호스 거리를 넣어 수전 교체 가능 여부와 필요 부속을 판정합니다. 배수 트랩·유가 규격 판정 포함.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "벽붙이와 원홀 수전은 어떻게 구분하나요?", "acceptedAnswer": { "@type": "Answer", "text": "수전 몸통이 벽 타일에 붙어 있고 양옆에 편심 너트가 보이면 벽붙이, 싱크대 상판 위로 솟아 있고 하부장 안으로 호스 두 개가 내려가면 원홀(상판형)입니다." } },
+        { "@type": "Question", "name": "벽붙이 배관 간격이 150mm가 아니어도 되나요?", "acceptedAnswer": { "@type": "Answer", "text": "대부분의 벽붙이 수전은 편심엘보로 130~170mm 안팎의 간격을 맞출 수 있습니다. 이 범위를 벗어나면 배관 위치 수정이나 원홀 전환이 필요합니다." } },
+        { "@type": "Question", "name": "수전 교체할 때 편심엘보와 연장 니플은 언제 필요하나요?", "acceptedAnswer": { "@type": "Answer", "text": "배관 나사면이 타일면과 비슷하면 기본 편심으로 충분하고, 2cm 안팎 들어가 있으면 긴 편심(40mm), 3.5cm 넘게 들어가 있으면 15A 연장 니플과 깊은 커버가 필요합니다." } },
+        { "@type": "Question", "name": "원홀 수전 급수 호스는 몇 cm를 사야 하나요?", "acceptedAnswer": { "@type": "Answer", "text": "앵글밸브 출구에서 수전 본체 연결부까지 직선 거리에 5~15cm 여유를 더한 길이를 고릅니다." } },
+        { "@type": "Question", "name": "배수 트랩에서 50A 호칭은 실제 몇 mm인가요?", "acceptedAnswer": { "@type": "Answer", "text": "호칭은 이름이며 PVC 배수관 기준 외경은 50A 약 60mm, 75A 약 89mm, 100A 약 114mm입니다. 새 트랩은 기존 관의 외경을 재서 호칭을 맞춥니다." } }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

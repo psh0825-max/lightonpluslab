@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://lightonpluslab.com/sitemap.xml
+Sitemap: https://lightonpluslab.com/diy/sitemap.xml
