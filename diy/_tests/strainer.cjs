@@ -62,7 +62,47 @@ for (const key of keys) {
     assert.equal(u.searchParams.get('q'),config.queries[key]||key);
   }
 }
-const {renderForTest}=context.window;
+const {renderForTest,FaucetCore,MohairCore}=context.window;
+const trap=overrides=>FaucetCore.evaluateTrap({...FaucetApp.state.trap,...overrides});
+const mohair=overrides=>MohairCore.evaluateMohair({...FaucetApp.state.mohair,...overrides});
+const single=hoseDistanceMm=>FaucetCore.evaluateSingle({...FaucetApp.state.single,hoseDistanceMm});
+const wall=overrides=>FaucetCore.evaluateWall({...FaucetApp.state.wall,...overrides});
+const selections=[
+  wall({}),wall({socketDepthMm:20}),wall({socketDepthMm:40}),wall({eccentricMode:'keep'}),
+  ...[200,300,400,500,700,900,1100].map(single),FaucetCore.evaluateTwo({}),
+  ...[48,60,76,89,114].map(outerMm=>trap({outerMm})),
+  mohair({}),mohair({mountType:'adhesive'}),
+  evaluate({}),evaluate({meshType:'fineMesh'}),evaluate({drainStructure:'seamless'})
+];
+const reached=new Set();
+assert.equal(keys.length,43);
+assert.equal(new Set(Object.values(config.links)).size,keys.length);
+assert.equal(config.disclosureText,'이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.');
+for(const selection of selections){
+  const rendered=renderForTest(selection,'');
+  for(const part of selection.parts){
+    const {id,q}=part;
+    if(q && q!==config.queries[id]) continue;
+    const url=config.links[id];
+    assert.match(url,/^https:\/\/link\.coupang\.com\/a\/[a-zA-Z0-9_-]+$/);
+    const at=rendered.indexOf('data-cp-key="'+id+'" data-sponsored="1" href="'+url+'"');
+    assert(at>=0,id);
+    const start=rendered.lastIndexOf('class="buy-wrap"',at);
+    assert(start>=0 && rendered.slice(start,at).includes(config.disclosureText),id);
+    assert(rendered.slice(at,rendered.indexOf('</a>',at)).includes('sponsored nofollow noopener'));
+    reached.add(id);
+  }
+}
+assert.deepEqual(keys.filter(k=>!reached.has(k)),[]);
+for(const selection of [trap({outerMm:71,direction:'floor'}),single(1400),evaluate({rimOuterMm:162})]){
+  for(const part of selection.parts.filter(p=>p.q && p.q!==config.queries[p.id])){
+    const info=FaucetApp.cpLink(part.id,part.q);
+    assert(!info.sponsored);
+    assert.equal(new URL(info.url).searchParams.get('q'),part.q);
+  }
+}
+assert.equal(trap({outerMm:71,direction:'floor'}).parts[0].q,'PVC S트랩');
+console.log('PASS',reached.size,'distinct affiliate buttons with notices across',selections.length,'selections');
 Object.assign(config,{enabled:true,links:{},searchUrlTemplate:''});
 const dummy='https://example.invalid/affiliate-test';
 config.links.strainer_perforated=dummy;
@@ -72,9 +112,6 @@ const row=result.slice(start,result.indexOf('</li>',start));
 assert(row.includes('data-sponsored="1"')&&row.includes('sponsored nofollow noopener'));
 assert(row.indexOf('수수료')>=0 && row.indexOf('수수료')<row.indexOf(dummy));
 assert(result.includes('data-sponsored="0"')&&result.includes('일반 검색'));
-const {FaucetCore,MohairCore}=context.window;
-const trap=overrides=>FaucetCore.evaluateTrap({...FaucetApp.state.trap,...overrides});
-const mohair=overrides=>MohairCore.evaluateMohair({...FaucetApp.state.mohair,...overrides});
 for (const [normal,changed,key,expected] of [
   [evaluate({}),evaluate({rimOuterMm:162}),'strainer_perforated','162mm'],
   [trap({}),trap({direction:'floor'}),'pvc_trap_50','S트랩'],
