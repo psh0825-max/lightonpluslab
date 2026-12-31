@@ -24,6 +24,7 @@ from i18n_home import T as T_HOME, LD, BLOCKS as B_HOME, LANGS, LANG_META
 from i18n_pages import T2, BLOCKS2
 from i18n_more import T3, BLOCKS3
 from i18n_lens import T4, BLOCKS4
+from i18n_2027 import T5, BLOCKS5
 
 SITE = "https://lightonpluslab.com"
 SRC = "_src"
@@ -35,21 +36,27 @@ DEFAULT = "ko"
 ORDER = ["ko", "en", "ja", "zh"]
 
 # 번역하는 페이지. 여기 있는 페이지끼리는 링크도 같은 언어판으로 이어 준다.
-PAGES = ["index.html", "products.html", "lens.html", "about.html", "services.html", "contact.html"]
+PAGES = ["index.html", "products.html", "lens.html", "about.html", "services.html", "contact.html",
+         "lighton-ai-note.html"]
 
 # 번역본이 없어 모든 언어판이 공유하는 한국어 페이지. 링크에 hreflang 을 달아
 # 목적지가 한국어라고 밝힌다(앵커 글자는 그 언어판 글자이므로 lang 은 달지 않는다).
-KO_ONLY = ["blog.html", "momoi.html", "nimbria.html", "lighton-ai-note.html", "lens-docs.html",
+KO_ONLY = ["blog.html", "momoi.html", "nimbria.html", "lens-docs.html",
            "privacy.html", "terms.html", "diy/", "recipes/"]
 
 T = dict(T_HOME)
 T.update(T2)
 T.update(T3)
 T.update(T4)
+T.update(T5)
 BLOCKS = dict(B_HOME)
 BLOCKS.update(BLOCKS2)
 BLOCKS.update(BLOCKS3)
 BLOCKS.update(BLOCKS4)
+BLOCKS.update(BLOCKS5)
+
+# 한국 App Store 에만 있는 앱(영수증AI·노딱AI)
+KR_ONLY_APPS = ["6811583731", "6811623247"]
 
 # 번역본에 남아도 되는 한글 — 언어 이름은 제 글자로 적는 게 맞다
 HANGUL_OK = ["한국어"]
@@ -108,17 +115,69 @@ def _translate_ld(html, i):
     return re.sub(r'<script type="application/ld\+json">(.*?)</script>', one, html, flags=re.S)
 
 
-def _switcher(page, cur, mobile=False):
-    cls = "langsw langsw-m" if mobile else "langsw"
-    out = ['<div class="%s" role="group" aria-label="Language">' % cls]
-    for code in ORDER:
-        m = LANG_META[code]
-        a = ' aria-current="true"' if code == cur else ""
-        label = m["label"] if mobile else m["short"]
-        out.append('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>'
-                   % (_page_url(page, code), m["hreflang"], m["html"], a, label))
-    out.append("</div>")
-    return "".join(out)
+GLOBE = ('<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/>'
+         '<path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></svg>')
+LANG_BLOCK_RE = re.compile(r'[ \t]*<div class="lang(?:sw[^"]*)?"[^>]*>.*?</div>(?:</details></div>)?\n?', re.S)
+
+
+def _switcher(cur, url_of):
+    """머리글의 언어 전환. 넓은 화면은 네 이름을 펼치고, 좁은 화면은 버튼 하나로 접는다.
+
+    둘 다 언어를 제 글자로 적는다 — KO/EN 같은 약어는 회색 작은 글자로 묻혀서
+    영어 사용자가 영어판을 못 찾았다(2026-12-29 제보).
+    """
+    links = "".join('<a href="%s" hreflang="%s" lang="%s"%s>%s</a>'
+                    % (url_of(c), LANG_META[c]["hreflang"], LANG_META[c]["html"],
+                       ' aria-current="true"' if c == cur else "", LANG_META[c]["label"])
+                    for c in ORDER)
+    return ('<div class="lang" role="group" aria-label="Language">'
+            '<span class="lang-row">%s%s</span>'
+            '<details class="lang-pop"><summary>%s<span lang="en">Language</span></summary>'
+            '<div>%s</div></details></div>') % (GLOBE, links, GLOBE, links)
+
+
+def _put_switcher(html, sw):
+    """nav-cta 바로 앞에 넣는다. 이미 있으면 걷어내고 넣어 여러 번 돌려도 같다."""
+    html = LANG_BLOCK_RE.sub("", html)
+    i = html.index('<a class="nav-cta" href=')
+    j = html.rfind("\n", 0, i) + 1
+    return html[:j] + html[j:i] + sw + "\n" + html[j:]
+
+
+def mark_ko_only_pages(skip=()):
+    """번역이 없는 한국어 페이지에도 언어 전환을 둔다 — 목적지는 그 언어의 홈이다.
+
+    영어 홈에서 모모아이 상세나 블로그로 들어온 사람이 돌아갈 길이 없었다.
+    """
+    import glob
+    n = 0
+    for p in sorted(glob.glob("*.html")):
+        if p in PAGES or p in skip:
+            continue
+        html = io.open(p, encoding="utf-8").read()
+        if '<a class="nav-cta" href=' not in html or not re.search(r'<html lang="ko"', html):
+            continue
+        out = _put_switcher(html, _switcher(
+            "ko", lambda c, p=p: ("/" + p) if c == "ko" else "/" + LANG_META[c]["dir"]))
+        if out != html:
+            io.open(p, "w", encoding="utf-8", newline="").write(out)
+        n += 1
+    print("언어 전환  한국어 전용 %d페이지" % n)
+
+
+# 화면 캡처와 영상은 언어마다 파일이 다르다. 원본에는 -ko 를 적고, 여기서 그 언어
+# 파일로 바꾼다. 없으면 영어로 — 일본어판에 한국어 화면이 뜨는 것보다 낫다.
+MEDIA_RE = re.compile(r'((?:img/shots|video)/[\w-]+)-ko\.(webp|mp4)')
+
+
+def _local_media(html, lang):
+    def pick(m):
+        for code in (lang, "en"):
+            f = "%s-%s.%s" % (m.group(1), code, m.group(2))
+            if os.path.exists(f):
+                return f
+        raise SystemExit("i18n(%s): %s 의 번역판 파일이 없다" % (lang, m.group(0)))
+    return MEDIA_RE.sub(pick, html)
 
 
 def _alternates(page):
@@ -148,6 +207,10 @@ def _mark_ko_links(html):
     기본 언어판은 링크를 절대경로로 바꾸지 않으므로 `href="blog.html"` 처럼
     상대형으로 남는다. 두 형태를 다 잡아야 영어판에서도 표시가 붙는다.
     """
+    # 단추에는 글자로도 적는다 — 눌러 보고서야 한국어인 걸 알면 되돌아 나온다
+    for word, tag in (("Details", " (Korean)"), ("詳しく", "（韓国語）"), ("详情", "（韩语）"), ("了解更多", "（韩语）")):
+        html = re.sub(r'(<a class="btn-sm" href="/?(?:%s)"[^>]*>%s)(</a>)' % ("|".join(map(re.escape, KO_ONLY)), word),
+                      r"\1%s\2" % tag, html)
     for p in KO_ONLY:
         html = re.sub(r'href="(/?%s)"(?![^>]*hreflang)' % re.escape(p),
                       r'href="\1" hreflang="ko"', html)
@@ -178,6 +241,9 @@ def _inject_shell(html, page, lang):
             html = html.replace('href="/%s#' % p, 'href="%s#' % tgt)
     if lang != "ko":
         html = _mark_ko_links(html)
+        # 지역을 뺀 주소는 그 나라 App Store 로 열린다. 한국에만 낸 앱은 그대로 둔다.
+        html = re.sub(r"apps\.apple\.com/kr/app/(id(?!%s)\d+)" % "|".join(KR_ONLY_APPS),
+                      r"apps.apple.com/app/\1", html)
         # Lens 앱과 그 가이드는 같은 네 언어를 갖고 있다(en·ja·zh 전부 200 확인).
         # 번역본에서 /ko 로 보내면 읽는 사람이 모르는 글자를 만난다.
         html = html.replace("lens.lightonpluslab.com/guide/ko/",
@@ -185,17 +251,7 @@ def _inject_shell(html, page, lang):
         html = html.replace('lens.lightonpluslab.com/ko"',
                             'lens.lightonpluslab.com/%s"' % lang)
 
-    # 들여쓰기까지 같이 걷어내야 돌릴 때마다 공백 줄이 쌓이지 않는다
-    html = re.sub(r'[ \t]*<div class="langsw[^"]*"[^>]*>.*?</div>\n?', "", html, flags=re.S)
-    cta = '<a class="nav-cta" href='
-    i = html.index(cta)
-    j = html.rfind("\n", 0, i) + 1      # nav-cta 가 있는 줄의 시작
-    indent = html[j:i]
-    html = html[:j] + indent + _switcher(page, lang) + "\n" + html[j:]
-
-    drawer = re.search(r'<a href="[^"]*contact\.html" style="color:var\(--purple\)', html)
-    if drawer:
-        html = html[:drawer.start()] + _switcher(page, lang, mobile=True) + "\n" + html[drawer.start():]
+    html = _put_switcher(html, _switcher(lang, lambda c: _page_url(page, c)))
     return html
 
 
@@ -215,6 +271,7 @@ def build():
                         out = out.replace(koText, tr[lang])
                 out = _translate_ld(out, i)
                 out = _translate_text(out, i)
+                out = _local_media(out, lang)
             out = _inject_shell(out, page, lang)
             out = re.sub(r"\n?<!--(?!\[if).*?-->", "", out, flags=re.S)
             if lang != "ko":

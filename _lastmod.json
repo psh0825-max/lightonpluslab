@@ -1,95 +1,95 @@
 {
  "": {
-  "date": "2026-12-30",
-  "hash": "44533c27dd991cad95de7be5d759155db114b42f"
+  "date": "2026-12-31",
+  "hash": "e9904c4b0e4c77090323fccb7f40259f2d3f5824"
  },
  "about.html": {
-  "date": "2026-12-22",
-  "hash": "37ae1c2ca488ddeb675b731a8f33aceceb6bf3b4"
+  "date": "2026-12-31",
+  "hash": "5c376a8e63378bec4ee23698b65feace5a9398e1"
  },
  "blog-ai-assisted-development.html": {
   "date": "2026-11-02",
-  "hash": "1e2920860468e5d68cbf30abf442311a37f70a73"
+  "hash": "6a728b636b9636d33b3cd592670a8636f30ea2f5"
  },
  "blog-capacitor-plugin-await-hang.html": {
   "date": "2026-11-09",
-  "hash": "eeeb8f6d6dbc5df28d51dd9c76d6db99f7c13a20"
+  "hash": "9a3589fb2b1ceaaeb8ae21eefe3b79bf15b48a0a"
  },
  "blog-flutter-notification-icon-shrink.html": {
   "date": "2026-11-09",
-  "hash": "ec9708afeff503e6f0879ff212c69b0eef02cb56"
+  "hash": "0fc965046495cbd7d205a5f8ff58b413fe70ccf5"
  },
  "blog-flutter-scheduled-notification-missing.html": {
   "date": "2026-11-09",
-  "hash": "9957af84e827541141f1ee9b862bbe54bd00b3bf"
+  "hash": "60978449ee8a678795b3ee56e25b8b9ae7b15db0"
  },
  "blog-live-transcript-follow-scroll.html": {
   "date": "2026-11-09",
-  "hash": "6ce03329093ce28e59d18a0b0c8c09d22ab81b1d"
+  "hash": "9fc6b35f4315bfdf78ace00a378887ca5faf8e22"
  },
  "blog-local-first-apps.html": {
   "date": "2026-11-02",
-  "hash": "728d4d61fa88995ab901a5d3a60212d2736579a1"
+  "hash": "6bec7c1dce13566d0fef48eefa681b0e5d792d92"
  },
  "blog-lyrics-alignment-drift.html": {
   "date": "2026-11-02",
-  "hash": "d3f8f3460a70036bbbddd4b5cbbfcc674e37fae3"
+  "hash": "c895031147b1fc98ad1c36a49a6b4b5a754d700b"
  },
  "blog-momoi-call-summary.html": {
   "date": "2026-11-02",
-  "hash": "f4850ccf0dc00e0259a02eb92bd11b31eb983429"
+  "hash": "fe1904d397b06b5a3ae33c51dcfde708b1002879"
  },
  "blog-mtf-spot-diagram-reading.html": {
   "date": "2026-11-09",
-  "hash": "b59a00cabda673abcd7efbfab1988e82f92e9808"
+  "hash": "c02a61893212d75a51da91863b8d462ad23a4abf"
  },
  "blog-notification-ux.html": {
   "date": "2026-11-02",
-  "hash": "e47a35b61edcd2a078bd4df5c1ab798b204ea952"
+  "hash": "cbacdcc9e5596a74f1832c21f28c0a8e64e35d11"
  },
  "blog-paper-coupon-management.html": {
   "date": "2026-11-02",
-  "hash": "9451ebcf6e9d22c381bd4903e7fbbe8663a5de6c"
+  "hash": "cde035eb403c40de6f37ad9ecfd8fa182cec5350"
  },
  "blog-pdf-lib-korean-font-subset.html": {
   "date": "2026-11-09",
-  "hash": "586bb5a220b8c08cdb9f6458303225b4cc446b76"
+  "hash": "29b0e7f7d665b6eda0eacea670c66c99ca57c18b"
  },
  "blog-play-memory-r8-dex-optimization.html": {
   "date": "2026-11-09",
-  "hash": "245943dc357b8332db987f3d0e7407b4952aade1"
+  "hash": "c0adb62e1b21704d1170997a4bf3b855ad746a93"
  },
  "blog-pwa-vs-native.html": {
   "date": "2026-11-02",
-  "hash": "b5584a7b2ebbac2ea1b5258199e925e3c7916312"
+  "hash": "930d3d53f1b1d12c6137f8b273237b982d30d6a4"
  },
  "blog-samsung-side-key-app-shortcut.html": {
   "date": "2026-11-09",
-  "hash": "fce6a1f7467006e43bb7c7291dfd3efdd64d09e3"
+  "hash": "8d49bfc8fac1f68387219054b42ad3d4976295eb"
  },
  "blog-storekit-test-without-device.html": {
   "date": "2026-11-09",
-  "hash": "a79734fc09c28e39e47355cc69be03efc62bbc0c"
+  "hash": "ec92a4ee218c61272a952e258f4ea1312f8f796a"
  },
  "blog-twa-play-store.html": {
   "date": "2026-11-02",
-  "hash": "00325153787d40e62a3dbec0a7799fc805125442"
+  "hash": "994c7de77411b9daa9a6c6906d1512f60410e888"
  },
  "blog-two-week-mvp.html": {
   "date": "2026-11-02",
-  "hash": "9ade4265cc4b0e954eeeb54af0ceafabd7e4e1cc"
+  "hash": "52ae50c363de797e2fc09303c8c6cf64a874f753"
  },
  "blog-why-summary-is-not-memory.html": {
   "date": "2026-11-02",
-  "hash": "93c9a4edfbf32f11356493bc68e3e50d988a71c4"
+  "hash": "48fa5d3cea620817475bf160514433addab72db9"
  },
  "blog.html": {
   "date": "2026-11-09",
-  "hash": "a4b66a5531191d572405b0b5731603e3491be3cd"
+  "hash": "cb20c5cf46e2e413a11a16c67c2318694a813b4a"
  },
  "contact.html": {
   "date": "2026-12-01",
-  "hash": "daeca59de036f0ecd605f73aa1c4acc41f53c0ea"
+  "hash": "2f492e913f37173d6f4c48a35265c0649f8840f3"
  },
  "diy/": {
   "date": "2026-12-30",
@@ -105,55 +105,55 @@
  },
  "korean-h-sound.html": {
   "date": "2026-12-06",
-  "hash": "5bc709e86f5d8d5349314eda635a2acb7a975e82"
+  "hash": "c452783c000a50f9ba10f6b7cf4eefd3eda4eb68"
  },
  "korean-pronunciation-rules.html": {
   "date": "2026-12-20",
-  "hash": "335e37d45513f68c30493baacae0c31f58bf9620"
+  "hash": "705844ebf2479b46dd6241293714e9ea8c53d3a1"
  },
  "korean-signs-menu.html": {
   "date": "2026-12-20",
-  "hash": "437d2c23189c96564228aab1dc1c037e002e70f1"
+  "hash": "4b1ed719dc9f253ff1d147189a98118b1e02e71b"
  },
  "korean-slang-pronunciation.html": {
   "date": "2026-11-22",
-  "hash": "ea8fc4321dc98e71954c65a820fe1c8fdda46d7e"
+  "hash": "4c8a4b6a929f3d4c45a175c635fe572cfa76b6c8"
  },
  "lens-docs.html": {
   "date": "2026-11-11",
-  "hash": "c7208ca26927a2a57b93650792b8d2329a1875ba"
+  "hash": "bd18e8e848204c92ff874f7a1ad9488dd4c234a3"
  },
  "lens.html": {
   "date": "2026-12-01",
-  "hash": "2390b2aec7a188192df649dbe5bc01f77ffbd2fb"
+  "hash": "d307d8f3ade8b45238c2d6c04dd7b8579b41cf61"
  },
  "lighton-ai-note.html": {
-  "date": "2026-11-02",
-  "hash": "3291e4be9c466cffb66b8e22b0dbae4cd5efc697"
+  "date": "2026-12-31",
+  "hash": "218bcefbedd38478b72395ad9ffb4e68c1145002"
  },
  "momoi.html": {
-  "date": "2026-11-02",
-  "hash": "5862faea499116973600955e76d0f37cff574e7c"
+  "date": "2026-12-31",
+  "hash": "4972316621ad2338a16013964af1b61f4cccde29"
  },
  "nimbria.html": {
   "date": "2026-12-22",
-  "hash": "b5a3c09d26f5f92432203496adef60b0615af35a"
+  "hash": "5a395d34495a1d9f4f0c1846ffe04eadf6f81cf1"
  },
  "privacy-en.html": {
   "date": "2026-12-22",
-  "hash": "76dc180d45fe474fb41377be649b1fcbb45da90a"
+  "hash": "c45c044ea5771d3740d5c2848fb3357334a31160"
  },
  "privacy-stone-arena.html": {
   "date": "2026-11-02",
-  "hash": "9d11fbd72f8b584c38da08ad1277cb1e9b70f24e"
+  "hash": "f2513b1c834dda9a67d90ee3db6bf01da00f2555"
  },
  "privacy.html": {
   "date": "2026-12-22",
-  "hash": "518ce7aa28111e2316aab5ce2e0372ee66458729"
+  "hash": "39298a60a0c00e5d2f334d66ebc5a15c3101d66c"
  },
  "products.html": {
-  "date": "2026-12-30",
-  "hash": "73a3564a24287d2c2a2e932fd18d30d1dddcd598"
+  "date": "2026-12-31",
+  "hash": "24facf5f1304b9fd09a03d84f051aaa25641ba7a"
  },
  "recipes/": {
   "date": "2026-12-30",
@@ -161,22 +161,22 @@
  },
  "services.html": {
   "date": "2026-12-01",
-  "hash": "87f99eb98ec6129c855c9e53c8952bb6727cde52"
+  "hash": "1c5d1b2e165e4e809e3e7c0011c7aaa1eb64b296"
  },
  "sidekey-privacy.html": {
   "date": "2026-12-22",
-  "hash": "98d503c1ee08cc54e83cdf76c1eb07f77e051cc3"
+  "hash": "f3f7c93009b6167dadefdc92bcd9fb76cd196a31"
  },
  "sidekey-terms.html": {
   "date": "2026-12-22",
-  "hash": "e18035f579fd0af4b26b1f902358440d5a7043aa"
+  "hash": "635a91c86b6d0e71a6c31b070f4152775868405b"
  },
  "sidekey.html": {
   "date": "2026-12-02",
-  "hash": "d5653e61da0d3324536cd2dc2c2e4fe6a236e395"
+  "hash": "8385607afd5ce50a91cc3376cad78c2267e41ecd"
  },
  "terms.html": {
   "date": "2026-11-02",
-  "hash": "45500834bb2efd5bab9b5d928350e0533e387b1d"
+  "hash": "bbf945cd5380cc10373c8cc8ea0d61ba3e40da20"
  }
 }
