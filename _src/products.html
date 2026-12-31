@@ -10,7 +10,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:description" content="LightOn Plus Lab이 만든 앱 전체 목록. Google Play·App Store 출시 앱과 웹에서 바로 쓰는 AI 앱들을 카테고리별로 살펴보세요." />
 <meta property="og:url" content="https://lightonpluslab.com/products.html" />
-<meta property="og:image" content="https://lightonpluslab.com/hero-apps.jpg" />
+<meta property="og:image" content="https://lightonpluslab.com/img/og-ko.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://lightonpluslab.com/products.html" />
 <meta name="theme-color" content="#FBFAF8" />
@@ -22,42 +22,24 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-D9LHH5465Q"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-D9LHH5465Q');</script>
 <style>
-.page-hero{padding:72px 0 40px;text-align:center}
-.page-hero .eyebrow{margin-bottom:20px}
-.page-hero h1{font-size:clamp(38px,5vw,64px);font-weight:700;letter-spacing:-.03em;line-height:1.08;margin-bottom:20px}
-.page-hero h1 em{font-style:normal;color:var(--ink)}
-.page-hero p{color:var(--text-3);max-width:52ch;margin:0 auto;font-size:16px;line-height:1.7}
-
-.cat-block{margin-bottom:72px}
-.cat-head{
-  display:flex;align-items:center;gap:14px;
-  padding:0 4px 24px;
-  margin-bottom:24px;
-  border-bottom:1px solid var(--panel-border);
-}
-.cat-ico{
-  width:40px;height:40px;border-radius:10px;
-  display:grid;place-items:center;
-  flex-shrink:0;
-}
-.cat-ico svg{width:18px;height:18px;stroke-width:1.8}
-.cat-ico.mint{background:var(--paper-2);border:1px solid var(--rule-2);color:var(--ink-2)}
-.cat-ico.purple{background:var(--paper-2);border:1px solid var(--rule-2);color:var(--ink-3)}
-.cat-ico.pink{background:var(--paper-2);border:1px solid var(--rule-2);color:var(--accent)}
-.cat-ico.amber{background:var(--paper-2);border:1px solid var(--rule-2);color:var(--ink-2)}
-.cat-ico.cyan{background:var(--paper-2);border:1px solid var(--rule-2);color:var(--ink-2)}
-.cat-title{font-size:18px;font-weight:600;letter-spacing:-.01em;color:var(--text)}
-.cat-count{font-family:var(--f-mono);font-size:12.5px;color:var(--text-3);margin-left:auto}
-
-.app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.page-hero{padding:clamp(36px,5vw,64px) 0 8px}
+.page-hero .eyebrow{display:none}
+.page-hero h1{font-size:clamp(34px,4vw,48px);letter-spacing:-.036em;line-height:1.15;margin-bottom:12px}
+.page-hero p{color:var(--ink-2);font-size:var(--t-lead)}
+.cat-block{margin-bottom:56px}
+.cat-block:last-child{margin-bottom:0}
+.cat-title{font-size:22px;font-weight:700;letter-spacing:-.026em;margin-bottom:16px}
+.cat-block .app-grid.list{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,5vw,64px);margin-top:0}
+.cat-block .app-grid:not(.list){margin-top:0;border-top:0}
+.app-grid:not(.list){display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .app-item{
   position:relative;display:block;
-  padding:26px;
-  border-radius:16px;
+  padding:22px;
+  border-radius:14px;
   background:var(--panel);
   border:1px solid var(--panel-border);
   transition:background .25s,border-color .25s,transform .25s;
-  min-height:180px;
+  
 }
 .app-item:hover{background:var(--panel-hover);border-color:var(--panel-border-hover);transform:translateY(-3px)}
 .app-item[aria-disabled="true"]{opacity:.55;pointer-events:none}
@@ -79,8 +61,8 @@
 .app-top{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
 .app-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 
-@media(max-width:960px){.app-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.app-grid{grid-template-columns:1fr}}
+@media(max-width:960px){.app-grid:not(.list){grid-template-columns:1fr 1fr}.cat-block .app-grid.list{grid-template-columns:1fr}}
+@media(max-width:560px){.app-grid:not(.list){grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -99,7 +81,7 @@
 <a href="about.html">Studio</a>
 <a href="contact.html">Contact</a>
 </nav>
-    <a class="nav-cta" href="contact.html">Launch Lab
+    <a class="nav-cta" href="contact.html">제작 의뢰
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
     <button class="hamburger" id="hamburger" aria-label="메뉴" aria-expanded="false">
@@ -114,7 +96,7 @@
 <a href="blog.html">Blog</a>
 <a href="about.html">Studio</a>
 <a href="contact.html">Contact</a>
-<a href="contact.html" style="color:var(--purple);font-weight:600">Launch Lab →</a>
+<a href="contact.html" style="color:var(--purple);font-weight:600">제작 의뢰 →</a>
 </nav>
 
 <main id="main">
@@ -122,96 +104,42 @@
 <section class="page-hero">
   <div class="wrap">
     <span class="eyebrow reveal">Work</span>
-    <h1 class="reveal reveal-d1">AI 앱을 <em>카테고리</em>별로</h1>
-    <p class="reveal reveal-d2">스토어에 출시한 앱 12종과, 웹에서 바로 쓸 수 있는 앱들입니다. 카드를 누르면 바로 이동합니다.</p>
+    <h1 class="reveal reveal-d1">전체 앱</h1>
+    <p class="reveal reveal-d2">스토어에 출시한 앱 14개와 설치 없이 웹에서 바로 쓰는 서비스입니다.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
 
-    <!-- 스토어 출시 앱 -->
     <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4z" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="cat-title">스토어 출시 앱</div>
-        <div class="cat-count">04 APPS</div>
-      </div>
-      <div class="app-grid">
-        <div class="app-item reveal">
-          <div class="app-top"><img class="app-icon" src="img/app-sidekey.png" alt="" width="40" height="40" loading="lazy" /><div style="flex:1;min-width:0"><div class="app-row" style="margin-bottom:6px"><div class="app-name">Sidekey</div><span class="app-mark play">Chrome</span></div><div class="app-price">개발자 도구 · 무료 · Pro ₩9,900 (1회 인앱 구매)</div></div></div>
-          <div class="app-desc">OpenAI·Anthropic·Google 등 내가 가진 API 키를 마스터 비밀번호로 암호화해 이 브라우저에만 저장합니다. 이름·서비스·태그로 찾아 한 번에 복사하고, 키 5개까지 무료, 더 필요하면 Pro를 한 번만 구매합니다.</div>
-          <div class="app-price">광고 없음 · 추적 없음</div>
-          <div class="app-links"><a class="btn-sm" href="https://chromewebstore.google.com/detail/cdpkpdhbdakdhgnifnakcaegoaoalndf" target="_blank" rel="noopener">Chrome 웹 스토어</a><a class="btn-sm" href="sidekey.html">자세히</a></div>
-        </div>
-        <div class="app-item reveal">
-          <div class="app-top"><img class="app-icon" src="img/app-momoi.png" alt="" width="40" height="40" loading="lazy" /><div style="flex:1;min-width:0"><div class="app-row" style="margin-bottom:6px"><div class="app-name">모모아이 Momoi</div><span class="app-mark play">Play</span></div><div class="app-price">생산성 · 인앱 구매</div></div></div>
-          <div class="app-desc">통화·회의 녹음을 올리면 AI가 전사·요약·액션 아이템을 만들고, 통화 속 일정은 캘린더에 자동 등록합니다. 화자별 전사와 스크린샷 분석까지.</div>
-          <div class="app-links"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.momoi.twa" target="_blank" rel="noopener">Google Play</a><a class="btn-sm" href="https://momoi.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a><a class="btn-sm" href="momoi.html">자세히</a></div>
-        </div>
-        <div class="app-item reveal">
-          <div class="app-top"><img class="app-icon" src="img/app-songbit.png" alt="" width="40" height="40" loading="lazy" /><div style="flex:1;min-width:0"><div class="app-row" style="margin-bottom:6px"><div class="app-name">송빗 Songbit</div><span class="app-mark play">Play</span></div><div class="app-price">음악·오디오 · 인앱 구매</div></div></div>
-          <div class="app-desc">장르·분위기·키워드만 고르면 AI가 가사부터 보컬 완곡까지 만들어 줍니다. 음색과 곡 언어(한국어·한+영·영어)를 고를 수 있고, 첫 가입 시 무료 크레딧을 제공합니다.</div>
-          <div class="app-links"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.songbit" target="_blank" rel="noopener">Google Play</a><a class="btn-sm" href="https://songbit.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a></div>
-        </div>
-        <div class="app-item reveal">
-          <div class="app-top"><img class="app-icon" src="img/app-ainote.png" alt="" width="40" height="40" loading="lazy" /><div style="flex:1;min-width:0"><div class="app-row" style="margin-bottom:6px"><div class="app-name">라이트온 AI 노트</div><span class="app-mark play">Play</span></div><div class="app-price">교육 · 인앱 구매</div></div></div>
-          <div class="app-desc">강의를 녹음하면 정밀 모드가 화자를 구분해 전사하고, AI가 요약·플래시카드·퀴즈를 만들어 간격반복(SRS)으로 복습시켜 줍니다. 노트는 기기에 암호화 저장됩니다.</div>
-          <div class="app-links"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.ailecturenote" target="_blank" rel="noopener">Google Play</a><a class="btn-sm" href="lighton-ai-note.html">자세히</a></div>
-        </div>
+      <h2 class="cat-title reveal">스토어 출시 앱</h2>
+      <div class="app-grid list">
+    <article class="appc reveal"><img class="appc-icon" src="img/app-momoi.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">모모아이 Momoi</h3><p class="appc-one">회의를 녹음하면 요약, 결정 사항, 담당자별 할 일이 남습니다. 마감 전날에는 먼저 알려 줍니다.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.momoi.twa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6831541203" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="https://momoi.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a> <a class="btn-sm" href="momoi.html">자세히</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-songbit.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">송빗 Songbit</h3><p class="appc-one">장르만 고르면 가사부터 보컬까지 들어간 노래 한 곡이 나옵니다.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.songbit" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6808511106" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="https://songbit.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-ainote.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">라이트온 AI 노트</h3><p class="appc-one">강의와 회의를 말하는 대로 받아 적고, 요약과 복습 카드로 이어 줍니다.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.ailecturenote" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6807350318" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="lighton-ai-note.html">자세히</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/nimbria/icon.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">님브리아 Nimbria</h3><p class="appc-one">구름 위 섬에서 벌이는 5대5 실시간 대전. 한 판은 12분쯤 걸립니다.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.nimbria" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6838188507" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="nimbria.html">자세히</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-saybetter.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">SayBetter AI</h3><p class="appc-one">중요한 대화를 앞두고 AI와 먼저 말해 보는 연습 코치.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.saybetter" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6808524488" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-couponbook.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">쿠폰북</h3><p class="appc-one">종이 쿠폰·도장판·이용권을 한곳에. 회원가입 없이 내 폰에만 저장됩니다.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.couponbook.twa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6811589324" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="https://coupon.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-hangullab.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">Hangul Lab</h3><p class="appc-one">외국인을 위한 한글 읽기 앱. 마흔 글자를 획순과 소리로 익힙니다.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.hangullab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-gananda.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">가나다 놀이</h3><p class="appc-one">아기 호랑이 호야와 자음·모음부터 낱말까지. 소리와 획순으로 배우는 유아 한글.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.gananda.play" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6811583409" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-receipt.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">영수증AI</h3><p class="appc-one">영수증 사진 한 장으로 가게, 금액, 항목을 읽어 월별 지출로 정리합니다.</p><div class="appc-acts"><a class="btn-sm" href="https://apps.apple.com/kr/app/id6811583731" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="https://receipt.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-noddak.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">노딱AI</h3><p class="appc-one">주정차 과태료 통지서를 찍으면 이의신청 가능성을 살피고 신청서 초안을 씁니다.</p><div class="appc-acts"><a class="btn-sm" href="https://apps.apple.com/kr/app/id6811623247" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="https://noddak.lightonpluslab.com" target="_blank" rel="noopener">웹에서 쓰기</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-stonearena.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">돌맹이 아레나</h3><p class="appc-one">오목·알까기·바둑·장기·체스를 한 앱에. 컴퓨터 10단계와 2인 대국.</p><div class="appc-acts"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.shpark.stone_arena" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.2a1 1 0 0 0-.6.9v17.8a1 1 0 0 0 .6.9l9.7-9.8zM14.7 10.6 5.5 1.6l11.2 6.4zM5.5 22.4l9.2-9 2 2zM18.1 9.1l3.4 1.9a1.2 1.2 0 0 1 0 2l-3.4 2-2.5-2.5z"/></svg>Google Play</a> <a class="btn-sm" href="https://apps.apple.com/kr/app/id6807355792" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-towerdefense.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">타워 디펜스</h3><p class="appc-one">한 번 사면 끝나는 정통 타워 디펜스. 광고가 없고 인터넷 없이도 됩니다.</p><div class="appc-acts"><a class="btn-sm" href="https://apps.apple.com/kr/app/id6811584152" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-coresiege.jpg" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">CORE SIEGE</h3><p class="appc-one">사방에서 몰려오는 적으로부터 코어를 지키는 웨이브 디펜스.</p><div class="appc-acts"><a class="btn-sm" href="https://apps.apple.com/kr/app/id6811583075" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.02-2.4 1.96-3.55 2.05-3.6-1.12-1.63-2.86-1.86-3.48-1.89-1.48-.15-2.89.87-3.64.87-.75 0-1.91-.85-3.14-.83-1.61.02-3.1.94-3.93 2.38-1.68 2.91-.43 7.22 1.2 9.58.8 1.16 1.75 2.45 3 2.4 1.21-.05 1.66-.78 3.12-.78 1.46 0 1.87.78 3.14.76 1.3-.02 2.12-1.17 2.91-2.33.92-1.34 1.3-2.64 1.32-2.7-.03-.01-2.53-.97-2.55-3.84zM14.63 5.1c.66-.8 1.11-1.92.99-3.03-.95.04-2.11.63-2.79 1.43-.61.71-1.15 1.85-1.01 2.94 1.06.08 2.15-.54 2.81-1.34z"/></svg>App Store</a> <a class="btn-sm" href="games/core-siege/">브라우저에서 바로</a></div></div></article>
+    <article class="appc reveal"><img class="appc-icon" src="img/app-sidekey.png" alt="" width="52" height="52" loading="lazy" decoding="async" /><div class="appc-body"><h3 class="appc-name">Sidekey</h3><p class="appc-one">API 키를 크롬 안에 암호화해 보관하는 금고. 키 5개까지 무료.</p><div class="appc-acts"><a class="btn-sm" href="https://chromewebstore.google.com/detail/cdpkpdhbdakdhgnifnakcaegoaoalndf" target="_blank" rel="noopener">Chrome 웹 스토어</a> <a class="btn-sm" href="sidekey.html">자세히</a></div></div></article>
       </div>
     </div>
 
-    <!-- 업무 관리 -->
     <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="5" width="18" height="15" rx="2" stroke-width="1.8"/><path d="M8 3v4M16 3v4M3 10h18" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-        <div class="cat-title">업무 관리</div>
-        <div class="cat-count">01 APP</div>
-      </div>
+      <h2 class="cat-title reveal">웹에서 바로 쓰는 서비스</h2>
       <div class="app-grid">
-        <a class="app-item reveal" href="https://momoi.lightonpluslab.com" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">모모아이 Momoi — 웹</div><span class="app-mark live">Live</span></div>
-          <div class="app-desc">통화 녹음 → AI가 요약·할 일·일정 자동 추출. AI 인박스 + 캘린더 + PWA.</div>
-          <div class="app-price">Google Play 앱은 위 출시 앱 섹션에서 받을 수 있습니다.</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- AI 생산성 -->
-    <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/></svg></div>
-        <div class="cat-title">AI 생산성</div>
-        <div class="cat-count">06 APPS</div>
-      </div>
-      <div class="app-grid">
-        <a class="app-item reveal" href="https://ai-contract-analyzer-693521645262.asia-northeast3.run.app" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">AI 계약분석</div><span class="app-mark soon">Soon</span></div>
-          <div class="app-desc">계약서 업로드 → AI 법률 전문가가 독소조항·위험요소·수정사항을 분석합니다.</div>
-          <div class="app-price">무료 3회 · 베이직 ₩4,900 · 프로 ₩9,900</div>
-        </a>
-        <a class="app-item reveal reveal-d1" href="https://receipt.lightonpluslab.com" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">영수증 AI</div><span class="app-mark live">Live</span></div>
-          <div class="app-desc">사진 한 장으로 경비 자동 관리. AI OCR + 9개 카테고리 분류 + 월별 리포트.</div>
-          <div class="app-price">무료 월 10회 · 월간 ₩2,900 · 연간 ₩23,900</div>
-        </a>
         <a class="app-item reveal reveal-d2" href="https://law-transcript.lightonpluslab.com" target="_blank" rel="noopener">
           <div class="app-row"><div class="app-name">녹취록AI — 법원 제출용 녹취록</div><span class="app-mark live">Live</span></div>
           <div class="app-desc">통화 녹음 업로드 → AI가 화자 분리·타임스탬프·법원 제출 서식까지 자동 정리.</div>
           <div class="app-price">크레딧 충전식 · ₩4,900부터</div>
         </a>
-      </div>
-    </div>
-
-    <!-- 교육 & 성장 -->
-    <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 10l-10-5L2 10l10 5 10-5z" stroke-width="1.6" stroke-linejoin="round"/><path d="M6 12v5a4 4 0 0 0 4 4h4a4 4 0 0 0 4-4v-5" stroke-width="1.6"/></svg></div>
-        <div class="cat-title">교육 &amp; 성장</div>
-        <div class="cat-count">03 APPS</div>
-      </div>
-      <div class="app-grid">
         <a class="app-item reveal" href="https://math-tutor-693521645262.asia-northeast3.run.app" target="_blank" rel="noopener">
           <div class="app-row"><div class="app-name">수학친구</div><span class="app-mark free">Free</span></div>
           <div class="app-desc">AI 수학 과외 선생님. 초등~수능까지 단계별 문제풀이 + 사진 촬영 해설.</div>
@@ -219,84 +147,6 @@
         <a class="app-item reveal reveal-d1" href="https://bible-search-693521645262.asia-northeast3.run.app" target="_blank" rel="noopener">
           <div class="app-row"><div class="app-name">말씀찾기</div><span class="app-mark free">Free</span></div>
           <div class="app-desc">마음을 말하면 AI가 성경 구절을 찾아줍니다. 음성 검색 + 31,088절 전문.</div>
-        </a>
-        <a class="app-item reveal reveal-d2" href="lighton-ai-note.html">
-          <div class="app-row"><div class="app-name">라이트온 AI 노트</div><span class="app-mark play">Play</span></div>
-          <div class="app-desc">강의를 녹음하면 정밀 모드가 화자를 구분해 전사하고, AI가 요약·플래시카드·퀴즈를 만들어 간격반복(SRS)으로 복습시켜 줍니다.</div>
-          <div class="app-price">무료 설치 · 인앱 구매 · Google Play 출시</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- 게임 -->
-    <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="7" width="20" height="11" rx="4" stroke-width="1.7"/><path d="M7 11v3M5.5 12.5h3M16 12h.01M18.5 14h.01" stroke-width="1.7" stroke-linecap="round"/></svg></div>
-        <div class="cat-title">게임</div>
-        <div class="cat-count">03 GAMES</div>
-      </div>
-      <div class="app-grid">
-        <div class="app-item reveal">
-          <div class="app-top"><img class="app-icon" src="img/nimbria/icon.png" alt="" width="40" height="40" loading="lazy" /><div style="flex:1;min-width:0"><div class="app-row" style="margin-bottom:6px"><div class="app-name">님브리아 Nimbria</div><span class="app-mark play">Play</span></div><div class="app-price">5대5 MOBA · 무료 · Android·iOS</div></div></div>
-          <div class="app-desc">구름 바다 위 떠도는 섬에서 벌이는 5대5 실시간 MOBA. 영웅 20명 모두 무료로, AI 대전 · 온라인 대전 · 친구와 같이 하기를 즐깁니다.</div>
-          <div class="app-links"><a class="btn-sm" href="https://play.google.com/store/apps/details?id=com.lightonpluslab.nimbria" target="_blank" rel="noopener">Google Play</a><a class="btn-sm" href="https://apps.apple.com/kr/app/id6838188507" target="_blank" rel="noopener">App Store</a><a class="btn-sm" href="nimbria.html">자세히</a></div>
-        </div>
-        <a class="app-item reveal" href="games/core-siege/">
-          <div class="app-row"><div class="app-name">CORE SIEGE</div><span class="app-mark live">Play now</span></div>
-          <div class="app-desc">바스티온-7의 코어를 지키는 타워 디펜스. 터렛 5종, 보스 웨이브, 아레나 5종.</div>
-          <div class="app-price">브라우저에서 바로 플레이 · 설치 불필요</div>
-        </a>
-        <a class="app-item reveal reveal-d1" href="games/hole/">
-          <div class="app-row"><div class="app-name">HOLE</div><span class="app-mark live">Play now</span></div>
-          <div class="app-desc">도시를 삼키며 커지는 구멍. 무한 모드와 120초 러시, 도시 이벤트와 마일스톤.</div>
-          <div class="app-price">브라우저에서 바로 플레이 · 설치 불필요</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- 키즈 & 가족 -->
-    <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="4" stroke-width="1.6"/><path d="M4 20c0-4 4-7 8-7s8 3 8 7" stroke-width="1.6" stroke-linecap="round"/></svg></div>
-        <div class="cat-title">키즈 &amp; 가족</div>
-        <div class="cat-count">01 APP</div>
-      </div>
-      <div class="app-grid">
-        <a class="app-item reveal" href="https://hangul-app.vercel.app" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">한글이랑 놀자</div><span class="app-mark free">Free</span></div>
-          <div class="app-desc">어린이 한글 학습 앱. 공룡·로봇 테마, 음성+터치, GPT 대화 지원.</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- 멀티미디어 -->
-    <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 17V6l12-3v11M9 17a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM21 14a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
-        <div class="cat-title">멀티미디어 &amp; 크리에이티브</div>
-        <div class="cat-count">01 APP</div>
-      </div>
-      <div class="app-grid">
-        <a class="app-item reveal" href="https://songbit.lightonpluslab.com" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">SongBit — AI 뮤직 스튜디오</div><span class="app-mark paid">Paid</span></div>
-          <div class="app-desc">장르·분위기만 고르면 AI가 작사부터 보컬 곡까지 2~3분 만에 완성. 악보·뮤직비디오 생성, MP3 다운로드·공유 지원.</div>
-          <div class="app-price">충전식 · ₩5,000 (11곡) · ₩10,000 (23곡) · ₩30,000 (70곡) · 앱은 Google Play</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- 생활 & 반려동물 -->
-    <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 18c-4 0-6-3-6-6 0-1.5 1-3 2-3.5 1 1 2 2 2 4 0-1 1-3 2-4 1-1 3 1 3 3.5 0 3-2 6-3 6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="6" r="1.5"/><circle cx="17" cy="6" r="1.5"/><circle cx="5" cy="11" r="1.5"/><circle cx="19" cy="11" r="1.5"/></svg></div>
-        <div class="cat-title">생활 &amp; 반려동물</div>
-        <div class="cat-count">04 APPS</div>
-      </div>
-      <div class="app-grid">
-        <a class="app-item reveal" href="https://coupon.lightonpluslab.com" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">쿠폰북 — 내 쿠폰 지갑</div><span class="app-mark live">Live</span></div>
-          <div class="app-desc">카페 도장판(횟수)·금액권(잔액)을 등록해 남은 횟수와 잔액 관리. 만료 D-7·3·1 알림 + 매장 근처 도착 알림 + 지도. 데이터는 전부 내 기기에만 저장.</div>
-          <div class="app-price">무료 · Google Play · App Store · 웹</div>
         </a>
         <a class="app-item reveal reveal-d1" href="https://meongnyang.lightonpluslab.com" target="_blank" rel="noopener">
           <div class="app-row"><div class="app-name">멍냥로그 — 반려동물 일기</div><span class="app-mark live">Live</span></div>
@@ -313,21 +163,30 @@
           <div class="app-desc">밥·국·찌개·반찬 300가지 한국 가정식. 가족 인원과 예산에 맞춘 재료 분량과 장보기 목록을 자동으로 계산합니다.</div>
           <div class="app-price">무료 · 설치 없이 웹에서 바로</div>
         </a>
+        <a class="app-item reveal" href="https://hangul-app.vercel.app" target="_blank" rel="noopener">
+          <div class="app-row"><div class="app-name">한글이랑 놀자</div><span class="app-mark free">Free</span></div>
+          <div class="app-desc">어린이 한글 학습 앱. 공룡·로봇 테마, 음성+터치, GPT 대화 지원.</div>
+        </a>
+        <a class="app-item reveal" href="https://ai-contract-analyzer-693521645262.asia-northeast3.run.app" target="_blank" rel="noopener">
+          <div class="app-row"><div class="app-name">AI 계약분석</div><span class="app-mark soon">Soon</span></div>
+          <div class="app-desc">계약서 업로드 → AI 법률 전문가가 독소조항·위험요소·수정사항을 분석합니다.</div>
+          <div class="app-price">무료 3회 · 베이직 ₩4,900 · 프로 ₩9,900</div>
+        </a>
       </div>
     </div>
 
-    <!-- 스마트 시티 & 생활정보 -->
     <div class="cat-block">
-      <div class="cat-head reveal">
-        <div class="cat-ico mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 17h14M6 13l1-6h10l1 6M6 13v4M18 13v4M8 17v2M16 17v2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="cat-title">스마트 시티 &amp; 생활정보</div>
-        <div class="cat-count">01 APP</div>
-      </div>
+      <h2 class="cat-title reveal">브라우저 게임</h2>
       <div class="app-grid">
-        <a class="app-item reveal" href="https://noddak.lightonpluslab.com" target="_blank" rel="noopener">
-          <div class="app-row"><div class="app-name">노딱 — 주정차 위반 AI</div><span class="app-mark live">Live</span></div>
-          <div class="app-desc">딱지 사진 한 장이면 10초 안에 위반 내용·항소 가능성·법적 근거를 분석하고 이의신청서까지 자동 작성. 로그인 없이 사용, 사진은 저장하지 않음.</div>
-          <div class="app-price">크레딧 ₩500/회 · 5회 ₩2,000 · 10회 ₩3,500 · Pro 월 ₩3,900 무제한</div>
+        <a class="app-item reveal" href="games/core-siege/">
+          <div class="app-row"><div class="app-name">CORE SIEGE</div><span class="app-mark live">Play now</span></div>
+          <div class="app-desc">바스티온-7의 코어를 지키는 타워 디펜스. 터렛 5종, 보스 웨이브, 아레나 5종.</div>
+          <div class="app-price">브라우저에서 바로 플레이 · 설치 불필요</div>
+        </a>
+        <a class="app-item reveal reveal-d1" href="games/hole/">
+          <div class="app-row"><div class="app-name">HOLE</div><span class="app-mark live">Play now</span></div>
+          <div class="app-desc">도시를 삼키며 커지는 구멍. 무한 모드와 120초 러시, 도시 이벤트와 마일스톤.</div>
+          <div class="app-price">브라우저에서 바로 플레이 · 설치 불필요</div>
         </a>
       </div>
     </div>

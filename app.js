@@ -108,6 +108,39 @@
     });
   })();
 
+  /* -------- 세로 광고 — 화면 위에 띄워 재생한다 -------- */
+  (function(){
+    document.addEventListener('click', function(e){
+      var btn = e.target.closest ? e.target.closest('.vpill') : null;
+      if(!btn) return;
+      var src = btn.getAttribute('data-video');
+      if(typeof HTMLDialogElement === 'undefined'){ location.href = src; return; }
+      var box = document.createElement('dialog');
+      box.className = 'vbox';
+      box.setAttribute('aria-label', btn.textContent.trim());
+      var v = document.createElement('video');
+      v.src = src; v.controls = true; v.autoplay = true;
+      v.setAttribute('playsinline','');
+      var x = document.createElement('button');
+      x.type = 'button'; x.textContent = '\u2715'; x.setAttribute('aria-label', 'Close');
+      box.appendChild(v); box.appendChild(x);
+      document.body.appendChild(box);
+      x.addEventListener('click', function(){ box.close(); });
+      box.addEventListener('click', function(ev){ if(ev.target === box) box.close(); });
+      box.addEventListener('close', function(){ v.pause(); box.remove(); btn.focus(); });
+      box.showModal();
+      v.play().catch(function(){});
+    });
+  })();
+
+  /* -------- 언어 메뉴 — 바깥을 누르거나 Esc 로 닫는다 -------- */
+  (function(){
+    var d = document.querySelector('.lang-pop');
+    if(!d) return;
+    document.addEventListener('click', function(e){ if(!d.contains(e.target)) d.removeAttribute('open'); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') d.removeAttribute('open'); });
+  })();
+
   /* -------- Ambient card videos -------- */
   (function(){
     var vids = document.querySelectorAll('video[data-ambient]');

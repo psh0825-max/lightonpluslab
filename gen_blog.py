@@ -77,7 +77,7 @@ HEAD = """<!doctype html>
       <a href="contact.html">Contact</a>
     </nav>
     <a class="nav-cta" href="contact.html">
-      Launch Lab
+      제작 의뢰
       <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 17L17 7M7 7h10v10" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
     <button class="hamburger" id="hamburger" aria-label="메뉴" aria-expanded="false">
@@ -92,7 +92,7 @@ HEAD = """<!doctype html>
   <a href="blog.html">Blog</a>
   <a href="about.html">Studio</a>
   <a href="contact.html">Contact</a>
-  <a href="contact.html" style="color:var(--purple);font-weight:600">Launch Lab →</a>
+  <a href="contact.html" style="color:var(--purple);font-weight:600">제작 의뢰 →</a>
 </nav>
 
 <main id="main">
@@ -2389,7 +2389,7 @@ export const runtime = 'nodejs';</code></pre>
 },
 ]
 
-FALLBACK_OGIMG = "https://lightonpluslab.com/hero-apps.jpg"
+FALLBACK_OGIMG = "https://lightonpluslab.com/img/og-ko.jpg"
 HOME_CARD_COUNT = 3
 
 def _newest_first(articles):
@@ -2656,6 +2656,17 @@ def enforce_unpublished():
 LASTMOD_STATE = "_lastmod.json"
 
 
+def _lastmod_body(html):
+    """날짜 판정에 쓸 본문. 모든 페이지가 함께 쓰는 머리글과 애셋 스탬프는 뺀다.
+
+    머리글의 버튼 하나를 고쳐도 글 스무 편이 전부 "오늘 바뀜"이 되기 때문이다.
+    """
+    import re as _re
+    html = _re.sub(r"\?v=[0-9a-f]+", "", html)
+    html = _re.sub(r'<header class="nav">.*?</header>|<nav class="mobile-menu".*?</nav>', "", html, flags=_re.S)
+    return _re.sub(r'<meta (?:property|name)="(?:og|twitter):image[^>]*>|lightonpluslab\.com/(?:hero-apps|img/og-ko)\.jpg', "", html)
+
+
 def resolve_lastmod(seed):
     """내용이 실제로 바뀐 날을 lastmod 로 쓴다.
 
@@ -2684,7 +2695,7 @@ def resolve_lastmod(seed):
         if not os.path.exists(path):
             raise SystemExit("sitemap: %s 가 없다" % path)
         with io.open(path, encoding="utf-8") as f:
-            body = _re.sub(r"\?v=[0-9a-f]+", "", f.read())
+            body = _lastmod_body(f.read())
         digest = hashlib.sha1(body.encode("utf-8")).hexdigest()
         prev = state.get(page)
         if prev is None:
@@ -2793,6 +2804,6 @@ with io.open("feed.xml", "w", encoding="utf-8") as f:
 print("feed.xml")
 
 enforce_unpublished()
-import build_i18n; build_i18n.build()
+import build_i18n; build_i18n.build(); build_i18n.mark_ko_only_pages(skip=UNPUBLISHED)
 stamp_asset_versions()
 write_sitemap()
